@@ -1,0 +1,28 @@
+# RetailPulse Configuration
+DATA_RAW_PATH = "data/raw"
+DATA_PROCESSED_PATH = "data/processed"
+MODELS_PATH = "models"
+LOGS_PATH = "logs"
+
+# Forecasting
+FORECAST_HORIZON_DAYS = 30
+MAPE_THRESHOLD = 12.0
+LSTM_EPOCHS = 50
+LSTM_HIDDEN_SIZE = 64
+LSTM_SEQUENCE_LEN = 30
+
+# Segmentation
+N_CLUSTERS_MIN = 4
+N_CLUSTERS_MAX = 10
+
+# Churn
+CHURN_DAYS_THRESHOLD = 90
+AUC_THRESHOLD = 0.88
+
+# Inventory
+SAFETY_STOCK_MULTIPLIER = 1.5
+LEAD_TIME_DAYS = 7
+
+# MLflow
+MLFLOW_EXPERIMENT_NAME = "RetailPulse"
+MLFLOW_TRACKING_URI = "mlruns"

@@ -1,0 +1,2001 @@
+customer_id,recency,frequency,monetary,R_score,F_score,M_score,RFM_score,cluster,segment,region,loyalty_tier,age
+CUST00001,51,35,1144757.83,1,1,2,4,1,Potential Loyalists,North,Bronze,30
+CUST00002,16,53,2610274.63,2,4,5,11,0,Champions,West,Silver,39
+CUST00003,15,42,1166420.3900000001,2,1,2,5,2,Loyal Customers,South,Bronze,60
+CUST00004,19,52,1675298.33,2,3,4,9,0,Champions,East,Bronze,54
+CUST00005,1,52,1358581.33,5,3,3,11,2,Loyal Customers,South,Silver,50
+CUST00006,4,30,659528.37,5,1,1,7,2,Loyal Customers,Central,Platinum,20
+CUST00007,25,42,839643.55,2,1,1,4,2,Loyal Customers,East,Silver,36
+CUST00008,1,61,2327073.7800000003,5,5,5,15,0,Champions,South,Gold,40
+CUST00009,27,53,1618108.72,1,4,4,9,0,Champions,East,Platinum,46
+CUST00010,44,54,1693755.1099999999,1,4,4,9,1,Potential Loyalists,North,Bronze,47
+CUST00011,68,38,1191459.74,1,1,2,4,1,Potential Loyalists,West,Bronze,56
+CUST00012,43,47,908516.02,1,2,1,4,1,Potential Loyalists,South,Silver,61
+CUST00013,1,56,1327532.2,5,4,2,11,0,Champions,Central,Gold,64
+CUST00014,4,39,1254111.52,5,1,2,8,2,Loyal Customers,North,Silver,42
+CUST00015,23,55,2072467.13,2,4,5,11,0,Champions,South,Platinum,54
+CUST00016,38,41,1319011.28,1,1,2,4,1,Potential Loyalists,North,Bronze,64
+CUST00017,24,65,1461237.95,2,5,3,10,0,Champions,Central,Bronze,25
+CUST00018,1,60,899155.98,5,5,1,11,2,Loyal Customers,South,Silver,59
+CUST00019,2,53,1924451.1900000002,5,4,5,14,0,Champions,Central,Bronze,33
+CUST00020,33,43,590079.41,1,1,1,3,2,Loyal Customers,East,Bronze,25
+CUST00021,5,52,1230694.87,4,3,2,9,2,Loyal Customers,Central,Bronze,18
+CUST00022,1,47,1899945.68,5,2,5,12,0,Champions,East,Bronze,61
+CUST00023,11,40,876370.71,3,1,1,5,2,Loyal Customers,South,Silver,22
+CUST00024,12,59,2356583.1,3,5,5,13,0,Champions,East,Gold,20
+CUST00025,11,49,1233465.6,3,3,2,8,2,Loyal Customers,South,Gold,18
+CUST00026,29,60,2312094.0300000003,1,5,5,11,0,Champions,South,Silver,21
+CUST00027,3,45,1904431.98,5,2,5,12,2,Loyal Customers,West,Bronze,57
+CUST00028,2,51,1337920.1,5,3,3,11,2,Loyal Customers,South,Silver,52
+CUST00029,8,56,1441134.67,4,4,3,11,0,Champions,East,Bronze,49
+CUST00030,74,44,1530715.72,1,1,3,5,1,Potential Loyalists,West,Bronze,59
+CUST00031,14,53,1491726.97,3,4,3,10,0,Champions,West,Bronze,51
+CUST00032,10,47,3315358.47,3,2,5,10,0,Champions,South,Gold,60
+CUST00033,18,43,1906402.1800000002,2,1,5,8,2,Loyal Customers,Central,Gold,42
+CUST00034,19,34,1370308.56,2,1,3,6,2,Loyal Customers,Central,Silver,27
+CUST00035,1,51,1958254.17,5,3,5,13,0,Champions,West,Silver,38
+CUST00036,9,50,878827.41,4,3,1,8,2,Loyal Customers,South,Bronze,63
+CUST00037,4,60,2483856.98,5,5,5,15,0,Champions,Central,Silver,56
+CUST00038,1,41,1238069.73,5,1,2,8,2,Loyal Customers,South,Silver,44
+CUST00039,5,42,1071841.61,4,1,1,6,2,Loyal Customers,South,Bronze,44
+CUST00040,10,58,1316044.1,3,5,2,10,0,Champions,West,Bronze,19
+CUST00041,17,58,1559226.3,2,5,3,10,0,Champions,West,Gold,58
+CUST00042,39,49,1232859.85,1,3,2,6,1,Potential Loyalists,North,Silver,65
+CUST00043,28,47,886036.6,1,2,1,4,2,Loyal Customers,Central,Gold,30
+CUST00044,3,50,1450149.06,5,3,3,11,2,Loyal Customers,Central,Gold,26
+CUST00045,59,50,1749679.75,1,3,4,8,1,Potential Loyalists,Central,Platinum,69
+CUST00046,8,39,2120190.76,4,1,5,10,2,Loyal Customers,East,Bronze,53
+CUST00047,4,57,1192201.55,5,5,2,12,0,Champions,South,Bronze,39
+CUST00048,2,53,1137841.94,5,4,2,11,2,Loyal Customers,West,Bronze,59
+CUST00049,5,49,1546344.73,4,3,3,10,2,Loyal Customers,Central,Bronze,43
+CUST00050,1,50,1220590.66,5,3,2,10,2,Loyal Customers,North,Silver,29
+CUST00051,1,43,1217687.14,5,1,2,8,2,Loyal Customers,Central,Silver,34
+CUST00052,42,43,1487329.18,1,1,3,5,1,Potential Loyalists,South,Silver,31
+CUST00053,1,56,1598231.82,5,4,4,13,0,Champions,South,Bronze,31
+CUST00054,15,51,1298805.28,2,3,2,7,2,Loyal Customers,West,Gold,51
+CUST00055,29,49,1380559.29,1,3,3,7,1,Potential Loyalists,East,Bronze,37
+CUST00056,17,60,1952596.09,2,5,5,12,0,Champions,West,Bronze,28
+CUST00057,8,47,1094697.73,4,2,2,8,2,Loyal Customers,Central,Silver,33
+CUST00058,25,61,2110137.39,2,5,5,12,0,Champions,North,Silver,68
+CUST00059,6,47,764150.5,4,2,1,7,2,Loyal Customers,West,Bronze,48
+CUST00060,35,51,1530292.28,1,3,3,7,1,Potential Loyalists,East,Bronze,23
+CUST00061,23,49,2675756.76,2,3,5,10,0,Champions,West,Silver,36
+CUST00062,11,48,1322039.37,3,2,2,7,2,Loyal Customers,South,Bronze,54
+CUST00063,2,56,1539783.33,5,4,3,12,0,Champions,Central,Bronze,21
+CUST00064,21,61,1007023.41,2,5,1,8,0,Champions,Central,Silver,64
+CUST00065,23,59,1600047.82,2,5,4,11,0,Champions,Central,Bronze,21
+CUST00066,14,44,941644.62,3,1,1,5,2,Loyal Customers,Central,Bronze,37
+CUST00067,18,53,647104.09,2,4,1,7,2,Loyal Customers,Central,Bronze,27
+CUST00068,11,49,803343.6799999999,3,3,1,7,2,Loyal Customers,Central,Platinum,41
+CUST00069,36,52,2768673.99,1,3,5,9,0,Champions,North,Platinum,52
+CUST00070,7,60,1828740.7,4,5,4,13,0,Champions,East,Bronze,43
+CUST00071,7,43,935486.97,4,1,1,6,2,Loyal Customers,Central,Bronze,54
+CUST00072,6,58,1816004.6300000001,4,5,4,13,0,Champions,East,Bronze,55
+CUST00073,8,45,1071500.26,4,2,1,7,2,Loyal Customers,Central,Bronze,38
+CUST00074,40,52,1791982.29,1,3,4,8,1,Potential Loyalists,West,Silver,57
+CUST00075,69,47,1755287.7,1,2,4,7,1,Potential Loyalists,Central,Silver,56
+CUST00076,9,54,2116902.6,4,4,5,13,0,Champions,South,Bronze,38
+CUST00077,2,63,2035229.67,5,5,5,15,0,Champions,North,Bronze,27
+CUST00078,6,49,779470.6,4,3,1,8,2,Loyal Customers,West,Bronze,55
+CUST00079,7,45,977086.14,4,2,1,7,2,Loyal Customers,West,Bronze,63
+CUST00080,21,51,1639107.78,2,3,4,9,0,Champions,South,Bronze,21
+CUST00081,39,45,1599906.1300000001,1,2,4,7,1,Potential Loyalists,Central,Silver,62
+CUST00082,1,53,1965043.72,5,4,5,14,0,Champions,North,Silver,37
+CUST00083,8,40,1347107.19,4,1,3,8,2,Loyal Customers,West,Silver,34
+CUST00084,2,56,2313010.06,5,4,5,14,0,Champions,North,Bronze,24
+CUST00085,30,44,1852207.98,1,1,4,6,1,Potential Loyalists,West,Silver,21
+CUST00086,3,42,1182570.8800000001,5,1,2,8,2,Loyal Customers,Central,Bronze,46
+CUST00087,3,42,1807995.68,5,1,4,10,2,Loyal Customers,West,Bronze,31
+CUST00088,7,58,2083977.08,4,5,5,14,0,Champions,West,Silver,20
+CUST00089,17,46,815294.98,2,2,1,5,2,Loyal Customers,East,Bronze,41
+CUST00090,11,51,1561644.25,3,3,3,9,0,Champions,Central,Silver,54
+CUST00091,17,41,866635.66,2,1,1,4,2,Loyal Customers,South,Silver,33
+CUST00092,13,68,1610201.75,3,5,4,12,0,Champions,South,Gold,69
+CUST00093,1,46,1244532.71,5,2,2,9,2,Loyal Customers,Central,Platinum,21
+CUST00094,21,46,892039.73,2,2,1,5,2,Loyal Customers,South,Bronze,41
+CUST00095,10,42,1445848.35,3,1,3,7,2,Loyal Customers,Central,Platinum,51
+CUST00096,37,40,1055775.02,1,1,1,3,1,Potential Loyalists,South,Silver,47
+CUST00097,37,45,1371974.64,1,2,3,6,1,Potential Loyalists,East,Silver,35
+CUST00098,4,52,1614578.19,5,3,4,12,0,Champions,South,Bronze,36
+CUST00099,9,53,1592876.67,4,4,4,12,0,Champions,West,Gold,48
+CUST00100,5,47,2114316.07,4,2,5,11,0,Champions,Central,Bronze,36
+CUST00101,3,54,1914739.97,5,4,5,14,0,Champions,North,Gold,66
+CUST00102,27,58,1807748.78,1,5,4,10,0,Champions,North,Bronze,63
+CUST00103,21,47,1212903.49,2,2,2,6,2,Loyal Customers,Central,Silver,36
+CUST00104,10,41,797899.12,3,1,1,5,2,Loyal Customers,East,Bronze,39
+CUST00105,9,51,2175023.44,4,3,5,12,0,Champions,South,Bronze,41
+CUST00106,9,41,653250.17,4,1,1,6,2,Loyal Customers,East,Bronze,62
+CUST00107,13,45,601430.39,3,2,1,6,2,Loyal Customers,North,Bronze,29
+CUST00108,10,59,1464838.02,3,5,3,11,0,Champions,Central,Bronze,47
+CUST00109,11,56,754001.46,3,4,1,8,2,Loyal Customers,Central,Bronze,55
+CUST00110,19,59,1564704.2,2,5,3,10,0,Champions,East,Silver,48
+CUST00111,11,49,805610.14,3,3,1,7,2,Loyal Customers,East,Gold,53
+CUST00112,11,59,1839672.6400000001,3,5,4,12,0,Champions,South,Silver,36
+CUST00113,1,63,1888411.19,5,5,5,15,0,Champions,West,Bronze,65
+CUST00114,40,51,1269602.29,1,3,2,6,1,Potential Loyalists,West,Bronze,62
+CUST00115,9,57,1151772.38,4,5,2,11,0,Champions,South,Bronze,53
+CUST00116,2,58,2059382.89,5,5,5,15,0,Champions,West,Gold,47
+CUST00117,11,45,1295886.88,3,2,2,7,2,Loyal Customers,North,Gold,66
+CUST00118,18,54,1666309.9000000001,2,4,4,10,0,Champions,West,Bronze,50
+CUST00119,12,57,1783419.4100000001,3,5,4,12,0,Champions,South,Bronze,35
+CUST00120,7,48,1259714.48,4,2,2,8,2,Loyal Customers,West,Gold,69
+CUST00121,1,41,1075019.24,5,1,1,7,2,Loyal Customers,Central,Gold,66
+CUST00122,12,56,1587050.08,3,4,4,11,0,Champions,East,Gold,45
+CUST00123,11,47,1226883.27,3,2,2,7,2,Loyal Customers,North,Gold,64
+CUST00124,24,44,1310250.19,2,1,2,5,2,Loyal Customers,Central,Bronze,28
+CUST00125,18,52,1485664.82,2,3,3,8,0,Champions,Central,Bronze,62
+CUST00126,9,49,2016208.6,4,3,5,12,0,Champions,South,Bronze,50
+CUST00127,74,54,2136364.82,1,4,5,10,1,Potential Loyalists,East,Bronze,34
+CUST00128,1,50,1380900.62,5,3,3,11,2,Loyal Customers,East,Bronze,23
+CUST00129,13,54,3121758.01,3,4,5,12,0,Champions,North,Silver,21
+CUST00130,6,56,1634919.02,4,4,4,12,0,Champions,South,Bronze,37
+CUST00131,21,61,1687151.0,2,5,4,11,0,Champions,North,Bronze,65
+CUST00132,58,43,1435225.59,1,1,3,5,1,Potential Loyalists,West,Bronze,64
+CUST00133,10,56,2043648.01,3,4,5,12,0,Champions,Central,Bronze,44
+CUST00134,21,41,765959.56,2,1,1,4,2,Loyal Customers,North,Bronze,32
+CUST00135,4,57,1190411.67,5,5,2,12,0,Champions,Central,Gold,23
+CUST00136,10,50,1547707.43,3,3,3,9,2,Loyal Customers,South,Gold,64
+CUST00137,4,54,874155.11,5,4,1,10,2,Loyal Customers,West,Bronze,31
+CUST00138,42,43,1394481.1099999999,1,1,3,5,1,Potential Loyalists,South,Silver,28
+CUST00139,4,56,1258434.56,5,4,2,11,0,Champions,West,Bronze,56
+CUST00140,12,47,1102903.59,3,2,2,7,2,Loyal Customers,West,Silver,26
+CUST00141,3,51,1994853.66,5,3,5,13,0,Champions,Central,Bronze,43
+CUST00142,17,56,1510388.05,2,4,3,9,0,Champions,South,Bronze,33
+CUST00143,1,57,1528174.3900000001,5,5,3,13,0,Champions,South,Gold,22
+CUST00144,28,49,951081.49,1,3,1,5,2,Loyal Customers,North,Bronze,69
+CUST00145,24,43,1468441.49,2,1,3,6,2,Loyal Customers,South,Bronze,27
+CUST00146,8,49,1338507.51,4,3,3,10,2,Loyal Customers,North,Bronze,67
+CUST00147,8,50,721399.27,4,3,1,8,2,Loyal Customers,East,Bronze,20
+CUST00148,13,55,1729580.32,3,4,4,11,0,Champions,East,Bronze,30
+CUST00149,14,49,1934796.55,3,3,5,11,0,Champions,East,Gold,60
+CUST00150,13,66,2165176.94,3,5,5,13,0,Champions,South,Silver,66
+CUST00151,58,52,1958135.4,1,3,5,9,1,Potential Loyalists,South,Silver,47
+CUST00152,27,50,1265472.86,1,3,2,6,2,Loyal Customers,North,Bronze,62
+CUST00153,6,51,918093.0,4,3,1,8,2,Loyal Customers,West,Bronze,23
+CUST00154,3,45,973265.98,5,2,1,8,2,Loyal Customers,North,Bronze,34
+CUST00155,12,51,945902.75,3,3,1,7,2,Loyal Customers,East,Bronze,62
+CUST00156,4,58,2291409.94,5,5,5,15,0,Champions,North,Silver,68
+CUST00157,34,56,1489606.44,1,4,3,8,1,Potential Loyalists,West,Bronze,36
+CUST00158,38,44,1486953.8699999999,1,1,3,5,1,Potential Loyalists,South,Gold,59
+CUST00159,23,45,1688761.05,2,2,4,8,2,Loyal Customers,North,Bronze,52
+CUST00160,26,52,873333.8,1,3,1,5,2,Loyal Customers,East,Bronze,63
+CUST00161,21,42,1180280.1600000001,2,1,2,5,2,Loyal Customers,East,Bronze,43
+CUST00162,23,59,2365790.85,2,5,5,12,0,Champions,South,Bronze,68
+CUST00163,10,45,1607084.24,3,2,4,9,2,Loyal Customers,North,Bronze,22
+CUST00164,16,60,2482951.52,2,5,5,12,0,Champions,West,Bronze,46
+CUST00165,7,63,1839874.73,4,5,4,13,0,Champions,South,Bronze,54
+CUST00166,49,46,766741.51,1,2,1,4,1,Potential Loyalists,North,Silver,37
+CUST00167,11,48,1270307.52,3,2,2,7,2,Loyal Customers,Central,Silver,66
+CUST00168,16,51,1159730.95,2,3,2,7,2,Loyal Customers,East,Bronze,38
+CUST00169,7,63,1707640.8399999999,4,5,4,13,0,Champions,West,Bronze,27
+CUST00170,12,44,1342532.73,3,1,3,7,2,Loyal Customers,West,Silver,22
+CUST00171,13,59,3202862.71,3,5,5,13,0,Champions,West,Platinum,53
+CUST00172,17,49,1446243.54,2,3,3,8,2,Loyal Customers,East,Silver,23
+CUST00173,13,60,1576465.2,3,5,3,11,0,Champions,North,Bronze,43
+CUST00174,3,48,1594538.3699999999,5,2,4,11,2,Loyal Customers,South,Silver,21
+CUST00175,7,49,959856.9400000001,4,3,1,8,2,Loyal Customers,North,Silver,56
+CUST00176,5,51,893628.15,4,3,1,8,2,Loyal Customers,South,Bronze,56
+CUST00177,4,51,1792769.33,5,3,4,12,0,Champions,West,Gold,67
+CUST00178,22,46,1152039.34,2,2,2,6,2,Loyal Customers,North,Bronze,52
+CUST00179,17,55,1613555.8,2,4,4,10,0,Champions,West,Platinum,18
+CUST00180,35,49,911309.14,1,3,1,5,1,Potential Loyalists,Central,Silver,41
+CUST00181,16,51,2196281.93,2,3,5,10,0,Champions,West,Silver,53
+CUST00182,6,45,1540246.79,4,2,3,9,2,Loyal Customers,West,Silver,23
+CUST00183,11,47,1348515.3,3,2,3,8,2,Loyal Customers,South,Bronze,58
+CUST00184,13,54,1343387.56,3,4,3,10,0,Champions,Central,Silver,63
+CUST00185,5,49,1002088.92,4,3,1,8,2,Loyal Customers,West,Gold,61
+CUST00186,2,50,2372993.7399999998,5,3,5,13,0,Champions,West,Silver,48
+CUST00187,4,53,1814137.42,5,4,4,13,0,Champions,Central,Gold,37
+CUST00188,11,48,1155756.68,3,2,2,7,2,Loyal Customers,Central,Gold,41
+CUST00189,1,57,1630490.23,5,5,4,14,0,Champions,North,Platinum,42
+CUST00190,23,60,1586483.43,2,5,4,11,0,Champions,South,Silver,53
+CUST00191,9,49,2983005.47,4,3,5,12,0,Champions,Central,Silver,38
+CUST00192,6,48,787975.68,4,2,1,7,2,Loyal Customers,Central,Bronze,47
+CUST00193,7,55,2683167.86,4,4,5,13,0,Champions,East,Silver,41
+CUST00194,18,61,1987412.72,2,5,5,12,0,Champions,Central,Bronze,61
+CUST00195,3,40,635736.59,5,1,1,7,2,Loyal Customers,South,Bronze,59
+CUST00196,35,47,1437274.1400000001,1,2,3,6,1,Potential Loyalists,West,Bronze,47
+CUST00197,8,58,1963011.39,4,5,5,14,0,Champions,West,Gold,39
+CUST00198,4,49,2112798.76,5,3,5,13,0,Champions,West,Gold,45
+CUST00199,6,39,1505287.1,4,1,3,8,2,Loyal Customers,West,Silver,24
+CUST00200,28,48,1942819.2,1,2,5,8,1,Potential Loyalists,East,Bronze,52
+CUST00201,11,55,1732597.78,3,4,4,11,0,Champions,Central,Silver,45
+CUST00202,3,39,731586.99,5,1,1,7,2,Loyal Customers,West,Silver,31
+CUST00203,27,36,1260712.18,1,1,2,4,2,Loyal Customers,North,Bronze,27
+CUST00204,34,36,661848.1699999999,1,1,1,3,2,Loyal Customers,West,Bronze,33
+CUST00205,4,54,1129503.07,5,4,2,11,2,Loyal Customers,Central,Bronze,33
+CUST00206,23,45,931915.76,2,2,1,5,2,Loyal Customers,West,Silver,48
+CUST00207,11,50,1618740.55,3,3,4,10,0,Champions,East,Silver,59
+CUST00208,12,61,1731183.6,3,5,4,12,0,Champions,South,Bronze,42
+CUST00209,55,49,1829188.14,1,3,4,8,1,Potential Loyalists,South,Platinum,30
+CUST00210,49,44,1232792.13,1,1,2,4,1,Potential Loyalists,Central,Bronze,23
+CUST00211,38,42,1499557.59,1,1,3,5,1,Potential Loyalists,South,Bronze,61
+CUST00212,18,46,1464279.2,2,2,3,7,2,Loyal Customers,South,Bronze,26
+CUST00213,33,56,2235774.79,1,4,5,10,0,Champions,North,Bronze,62
+CUST00214,8,57,2000749.77,4,5,5,14,0,Champions,Central,Bronze,53
+CUST00215,3,52,1024264.37,5,4,1,10,2,Loyal Customers,Central,Bronze,60
+CUST00216,9,40,1790826.4100000001,4,1,4,9,2,Loyal Customers,South,Silver,37
+CUST00217,1,39,1418343.03,5,1,3,9,2,Loyal Customers,South,Bronze,35
+CUST00218,6,56,1844966.95,4,4,4,12,0,Champions,South,Silver,60
+CUST00219,6,69,2194094.77,4,5,5,14,0,Champions,East,Silver,38
+CUST00220,13,60,1825396.78,3,5,4,12,0,Champions,West,Bronze,21
+CUST00221,7,41,1135703.34,4,1,2,7,2,Loyal Customers,East,Silver,67
+CUST00222,1,43,1397012.54,5,1,3,9,2,Loyal Customers,Central,Bronze,50
+CUST00223,11,56,1004880.61,3,4,1,8,2,Loyal Customers,North,Gold,44
+CUST00224,33,50,1536438.8800000001,1,3,3,7,1,Potential Loyalists,West,Gold,24
+CUST00225,4,54,1734063.67,5,4,4,13,0,Champions,North,Bronze,23
+CUST00226,10,57,1690463.8,3,5,4,12,0,Champions,Central,Gold,32
+CUST00227,4,36,1474115.26,5,1,3,9,2,Loyal Customers,Central,Silver,35
+CUST00228,13,57,1497650.59,3,5,3,11,0,Champions,North,Gold,49
+CUST00229,8,52,1703382.87,4,4,4,12,0,Champions,North,Silver,28
+CUST00230,4,56,1977694.04,5,4,5,14,0,Champions,North,Bronze,37
+CUST00231,4,62,2058245.5,5,5,5,15,0,Champions,Central,Gold,41
+CUST00232,1,47,1210884.75,5,2,2,9,2,Loyal Customers,South,Bronze,32
+CUST00233,30,47,1523374.29,1,2,3,6,1,Potential Loyalists,North,Bronze,65
+CUST00234,9,49,1010031.34,4,3,1,8,2,Loyal Customers,West,Bronze,24
+CUST00235,1,57,1813084.37,5,5,4,14,0,Champions,Central,Bronze,38
+CUST00236,29,50,1952315.17,1,3,5,9,0,Champions,East,Silver,59
+CUST00237,1,68,1913219.34,5,5,5,15,0,Champions,East,Silver,43
+CUST00238,4,53,1751882.8,5,4,4,13,0,Champions,West,Gold,61
+CUST00239,33,37,1101578.43,1,1,2,4,1,Potential Loyalists,South,Bronze,31
+CUST00240,9,47,867856.98,4,2,1,7,2,Loyal Customers,North,Platinum,54
+CUST00241,34,46,1364993.78,1,2,3,6,1,Potential Loyalists,Central,Gold,38
+CUST00242,22,70,2138071.59,2,5,5,12,0,Champions,North,Bronze,35
+CUST00243,1,51,1838135.53,5,3,4,12,0,Champions,Central,Bronze,22
+CUST00244,21,53,1208715.54,2,4,2,8,2,Loyal Customers,East,Gold,20
+CUST00245,24,52,1710841.54,2,4,4,10,0,Champions,North,Silver,40
+CUST00246,20,53,1610555.87,2,4,4,10,0,Champions,West,Silver,43
+CUST00247,6,51,946849.39,4,3,1,8,2,Loyal Customers,South,Silver,54
+CUST00248,13,49,1425872.08,3,3,3,9,2,Loyal Customers,West,Bronze,41
+CUST00249,19,67,1815059.09,2,5,4,11,0,Champions,South,Bronze,66
+CUST00250,4,48,1245236.94,5,2,2,9,2,Loyal Customers,North,Silver,36
+CUST00251,28,50,1674658.69,1,3,4,8,1,Potential Loyalists,North,Bronze,68
+CUST00252,15,52,985839.9500000001,2,4,1,7,2,Loyal Customers,South,Silver,42
+CUST00253,10,51,1213126.99,3,3,2,8,2,Loyal Customers,East,Gold,38
+CUST00254,70,51,1188743.8,1,3,2,6,1,Potential Loyalists,Central,Silver,29
+CUST00255,8,46,1085822.56,4,2,2,8,2,Loyal Customers,West,Platinum,58
+CUST00256,19,55,1705742.53,2,4,4,10,0,Champions,West,Bronze,50
+CUST00257,13,42,1401459.05,3,1,3,7,2,Loyal Customers,West,Silver,67
+CUST00258,6,55,2358623.93,4,4,5,13,0,Champions,North,Silver,21
+CUST00259,9,50,1510484.2,4,3,3,10,2,Loyal Customers,West,Platinum,59
+CUST00260,17,61,2250236.5,2,5,5,12,0,Champions,Central,Silver,24
+CUST00261,9,58,1314146.08,4,5,2,11,0,Champions,Central,Bronze,39
+CUST00262,22,36,1189750.7,2,1,2,5,2,Loyal Customers,South,Platinum,50
+CUST00263,14,47,1552877.3900000001,3,2,3,8,2,Loyal Customers,North,Silver,34
+CUST00264,6,64,1697453.23,4,5,4,13,0,Champions,Central,Bronze,41
+CUST00265,15,57,1694511.94,2,5,4,11,0,Champions,East,Silver,51
+CUST00266,18,55,1467693.31,2,4,3,9,0,Champions,North,Gold,45
+CUST00267,11,56,1441818.81,3,4,3,10,0,Champions,North,Silver,60
+CUST00268,3,50,841592.51,5,3,1,9,2,Loyal Customers,Central,Bronze,58
+CUST00269,9,41,973112.88,4,1,1,6,2,Loyal Customers,East,Gold,56
+CUST00270,9,58,1664626.83,4,5,4,13,0,Champions,South,Silver,39
+CUST00271,4,62,1746902.37,5,5,4,14,0,Champions,Central,Silver,66
+CUST00272,9,49,1789418.3299999998,4,3,4,11,0,Champions,East,Bronze,34
+CUST00273,13,48,1996049.85,3,2,5,10,0,Champions,North,Bronze,51
+CUST00274,8,62,1481435.21,4,5,3,12,0,Champions,East,Silver,23
+CUST00275,6,53,1831979.46,4,4,4,12,0,Champions,North,Gold,63
+CUST00276,6,38,1177649.6199999999,4,1,2,7,2,Loyal Customers,Central,Bronze,23
+CUST00277,43,48,1076357.3800000001,1,2,1,4,1,Potential Loyalists,Central,Bronze,51
+CUST00278,36,45,1158844.7,1,2,2,5,1,Potential Loyalists,West,Bronze,18
+CUST00279,25,53,966865.61,2,4,1,7,2,Loyal Customers,West,Silver,27
+CUST00280,5,53,1025665.5700000001,4,4,1,9,2,Loyal Customers,West,Bronze,38
+CUST00281,10,44,1014587.11,3,1,1,5,2,Loyal Customers,Central,Bronze,22
+CUST00282,9,54,2263596.16,4,4,5,13,0,Champions,South,Bronze,19
+CUST00283,3,48,1688145.29,5,2,4,11,2,Loyal Customers,Central,Silver,39
+CUST00284,13,60,975702.26,3,5,1,9,0,Champions,East,Bronze,65
+CUST00285,39,49,968059.1100000001,1,3,1,5,1,Potential Loyalists,Central,Bronze,19
+CUST00286,4,41,1869243.1,5,1,4,10,2,Loyal Customers,Central,Gold,27
+CUST00287,4,52,1448426.17,5,4,3,12,2,Loyal Customers,North,Bronze,51
+CUST00288,3,47,1089082.45,5,2,2,9,2,Loyal Customers,North,Bronze,33
+CUST00289,3,50,1179373.73,5,3,2,10,2,Loyal Customers,North,Gold,65
+CUST00290,9,54,1833100.52,4,4,4,12,0,Champions,Central,Bronze,68
+CUST00291,6,51,1161649.37,4,3,2,9,2,Loyal Customers,South,Silver,56
+CUST00292,2,51,1126390.65,5,3,2,10,2,Loyal Customers,East,Bronze,39
+CUST00293,62,54,1997807.9200000002,1,4,5,10,1,Potential Loyalists,East,Silver,29
+CUST00294,11,50,825324.95,3,3,1,7,2,Loyal Customers,South,Bronze,41
+CUST00295,1,45,1996919.63,5,2,5,12,0,Champions,South,Gold,64
+CUST00296,11,50,1427755.46,3,3,3,9,2,Loyal Customers,East,Bronze,57
+CUST00297,23,50,1263770.26,2,3,2,7,2,Loyal Customers,West,Bronze,55
+CUST00298,5,50,1392003.7,4,3,3,10,2,Loyal Customers,North,Silver,27
+CUST00299,12,50,2202371.7,3,3,5,11,0,Champions,North,Platinum,52
+CUST00300,38,57,2038829.16,1,5,5,11,0,Champions,East,Bronze,68
+CUST00301,16,56,1991860.95,2,4,5,11,0,Champions,South,Gold,66
+CUST00302,8,52,1537158.82,4,4,3,11,0,Champions,West,Bronze,49
+CUST00303,34,43,861185.74,1,1,1,3,1,Potential Loyalists,East,Silver,24
+CUST00304,6,53,2373363.86,4,4,5,13,0,Champions,North,Bronze,38
+CUST00305,4,38,1435847.89,5,1,3,9,2,Loyal Customers,Central,Silver,37
+CUST00306,7,55,1972665.5899999999,4,4,5,13,0,Champions,South,Bronze,43
+CUST00307,1,46,1137779.5999999999,5,2,2,9,2,Loyal Customers,Central,Bronze,21
+CUST00308,3,35,1098714.17,5,1,2,8,2,Loyal Customers,East,Bronze,63
+CUST00309,8,53,2182709.67,4,4,5,13,0,Champions,North,Bronze,69
+CUST00310,9,38,1830828.02,4,1,4,9,2,Loyal Customers,West,Gold,39
+CUST00311,14,42,858918.67,3,1,1,5,2,Loyal Customers,Central,Platinum,32
+CUST00312,44,59,2543243.75,1,5,5,11,0,Champions,West,Silver,57
+CUST00313,23,45,2059512.44,2,2,5,9,0,Champions,North,Bronze,38
+CUST00314,4,56,1497405.26,5,5,3,13,0,Champions,Central,Bronze,32
+CUST00315,19,51,1299126.49,2,3,2,7,2,Loyal Customers,West,Silver,39
+CUST00316,5,43,1678652.01,4,1,4,9,2,Loyal Customers,West,Platinum,69
+CUST00317,37,41,1640575.74,1,1,4,6,1,Potential Loyalists,Central,Bronze,45
+CUST00318,13,51,1867047.04,3,3,4,10,0,Champions,North,Gold,31
+CUST00319,13,34,1175172.32,3,1,2,6,2,Loyal Customers,West,Platinum,44
+CUST00320,5,51,2862056.52,4,3,5,12,0,Champions,East,Gold,58
+CUST00321,18,65,1521708.3900000001,2,5,3,10,0,Champions,Central,Bronze,57
+CUST00322,14,46,1068509.59,3,2,1,6,2,Loyal Customers,South,Bronze,45
+CUST00323,11,46,1594863.96,3,2,4,9,2,Loyal Customers,South,Bronze,43
+CUST00324,21,62,1321762.35,2,5,2,9,0,Champions,North,Silver,66
+CUST00325,9,51,1209738.41,4,3,2,9,2,Loyal Customers,East,Bronze,19
+CUST00326,25,52,1523281.94,2,4,3,9,0,Champions,West,Bronze,42
+CUST00327,18,41,1525551.82,2,1,3,6,2,Loyal Customers,South,Silver,20
+CUST00328,70,44,957755.26,1,1,1,3,1,Potential Loyalists,North,Bronze,25
+CUST00329,11,47,1059427.83,3,2,1,6,2,Loyal Customers,East,Bronze,61
+CUST00330,1,48,1599344.02,5,2,4,11,2,Loyal Customers,East,Silver,50
+CUST00331,2,47,940780.58,5,2,1,8,2,Loyal Customers,North,Silver,59
+CUST00332,4,46,955826.11,5,2,1,8,2,Loyal Customers,North,Silver,69
+CUST00333,33,50,1644629.32,1,3,4,8,1,Potential Loyalists,West,Bronze,52
+CUST00334,24,50,1641169.58,2,3,4,9,0,Champions,North,Silver,23
+CUST00335,17,49,1356674.88,2,3,3,8,2,Loyal Customers,West,Silver,56
+CUST00336,3,52,1283713.45,5,4,2,11,2,Loyal Customers,West,Bronze,69
+CUST00337,9,48,1473673.16,4,2,3,9,2,Loyal Customers,Central,Silver,40
+CUST00338,7,50,2118502.78,4,3,5,12,0,Champions,East,Bronze,42
+CUST00339,1,47,1264938.51,5,2,2,9,2,Loyal Customers,East,Bronze,67
+CUST00340,25,48,1688742.32,2,2,4,8,1,Potential Loyalists,East,Bronze,60
+CUST00341,1,54,1902421.72,5,4,5,14,0,Champions,Central,Bronze,36
+CUST00342,7,53,1205023.7,4,4,2,10,2,Loyal Customers,West,Bronze,22
+CUST00343,14,45,1903294.84,3,2,5,10,2,Loyal Customers,West,Gold,68
+CUST00344,10,46,1379440.47,3,2,3,8,2,Loyal Customers,North,Bronze,28
+CUST00345,4,40,1664248.87,5,1,4,10,2,Loyal Customers,Central,Platinum,29
+CUST00346,3,55,1460775.53,5,4,3,12,0,Champions,North,Silver,27
+CUST00347,6,56,1698782.97,4,5,4,13,0,Champions,Central,Bronze,25
+CUST00348,21,53,2005196.19,2,4,5,11,0,Champions,North,Bronze,41
+CUST00349,71,31,583704.62,1,1,1,3,1,Potential Loyalists,South,Silver,45
+CUST00350,2,43,951312.74,5,1,1,7,2,Loyal Customers,East,Silver,58
+CUST00351,42,42,1709068.72,1,1,4,6,1,Potential Loyalists,East,Bronze,53
+CUST00352,17,57,1280481.02,2,5,2,9,0,Champions,West,Bronze,54
+CUST00353,18,52,1509446.46,2,4,3,9,0,Champions,South,Silver,38
+CUST00354,3,61,2340773.39,5,5,5,15,0,Champions,East,Bronze,25
+CUST00355,15,46,1512030.39,2,2,3,7,2,Loyal Customers,West,Gold,26
+CUST00356,11,48,1417418.25,3,2,3,8,2,Loyal Customers,South,Silver,64
+CUST00357,17,45,1305986.23,2,2,2,6,2,Loyal Customers,East,Bronze,32
+CUST00358,24,43,1045261.24,2,1,1,4,2,Loyal Customers,North,Bronze,65
+CUST00359,3,55,1891545.3399999999,5,4,5,14,0,Champions,Central,Bronze,63
+CUST00360,21,52,1049455.54,2,4,1,7,2,Loyal Customers,South,Gold,57
+CUST00361,12,37,1205788.1300000001,3,1,2,6,2,Loyal Customers,West,Bronze,35
+CUST00362,14,47,1141226.16,3,2,2,7,2,Loyal Customers,South,Bronze,59
+CUST00363,2,50,1108344.73,5,3,2,10,2,Loyal Customers,West,Silver,37
+CUST00364,5,51,1237264.83,4,3,2,9,2,Loyal Customers,South,Bronze,23
+CUST00365,40,52,1445763.03,1,4,3,8,1,Potential Loyalists,West,Bronze,29
+CUST00366,3,50,772598.75,5,3,1,9,2,Loyal Customers,East,Gold,19
+CUST00367,6,50,1247631.48,4,3,2,9,2,Loyal Customers,North,Bronze,24
+CUST00368,2,43,1744779.53,5,1,4,10,2,Loyal Customers,East,Gold,33
+CUST00369,21,46,1006547.84,2,2,1,5,2,Loyal Customers,North,Gold,20
+CUST00370,5,45,1477289.73,4,2,3,9,2,Loyal Customers,East,Bronze,62
+CUST00371,10,41,1197844.89,3,1,2,6,2,Loyal Customers,East,Bronze,20
+CUST00372,5,48,1556023.67,4,2,3,9,2,Loyal Customers,South,Bronze,44
+CUST00373,4,43,1309833.17,5,1,2,8,2,Loyal Customers,Central,Silver,67
+CUST00374,29,42,1163297.54,1,1,2,4,2,Loyal Customers,West,Bronze,60
+CUST00375,18,62,2011829.32,2,5,5,12,0,Champions,West,Platinum,57
+CUST00376,37,53,2805829.05,1,4,5,10,0,Champions,West,Silver,55
+CUST00377,14,47,1671283.03,3,2,4,9,2,Loyal Customers,North,Bronze,50
+CUST00378,4,56,1252938.18,5,5,2,12,0,Champions,West,Silver,45
+CUST00379,3,55,1317471.79,5,4,2,11,0,Champions,West,Bronze,18
+CUST00380,33,50,1892638.15,1,3,5,9,1,Potential Loyalists,South,Gold,25
+CUST00381,13,56,2512788.46,3,5,5,13,0,Champions,East,Silver,54
+CUST00382,27,36,1363944.6099999999,1,1,3,5,2,Loyal Customers,West,Bronze,49
+CUST00383,45,56,2065512.6400000001,1,5,5,11,1,Potential Loyalists,Central,Bronze,65
+CUST00384,17,55,1532334.68,2,4,3,9,0,Champions,West,Gold,60
+CUST00385,1,51,2196808.09,5,3,5,13,0,Champions,North,Silver,54
+CUST00386,5,45,1769668.52,4,2,4,10,2,Loyal Customers,North,Platinum,21
+CUST00387,53,48,1151084.79,1,2,2,5,1,Potential Loyalists,North,Bronze,47
+CUST00388,28,46,1483806.64,1,2,3,6,1,Potential Loyalists,West,Bronze,23
+CUST00389,3,43,705603.47,5,1,1,7,2,Loyal Customers,South,Bronze,63
+CUST00390,5,51,2055307.85,4,3,5,12,0,Champions,Central,Silver,36
+CUST00391,3,46,1298163.48,5,2,2,9,2,Loyal Customers,West,Bronze,49
+CUST00392,4,47,1772648.2,5,2,4,11,2,Loyal Customers,South,Bronze,26
+CUST00393,17,57,982801.66,2,5,1,8,2,Loyal Customers,South,Silver,29
+CUST00394,72,40,1404453.91,1,1,3,5,1,Potential Loyalists,West,Silver,28
+CUST00395,18,49,1490389.46,2,3,3,8,2,Loyal Customers,West,Bronze,63
+CUST00396,14,63,2943922.46,3,5,5,13,0,Champions,South,Bronze,33
+CUST00397,3,41,1270204.97,5,1,2,8,2,Loyal Customers,South,Silver,18
+CUST00398,15,51,1186537.87,2,3,2,7,2,Loyal Customers,South,Bronze,62
+CUST00399,12,41,1033424.6799999999,3,1,1,5,2,Loyal Customers,West,Bronze,38
+CUST00400,16,47,1357968.99,2,2,3,7,2,Loyal Customers,South,Bronze,47
+CUST00401,10,50,1164317.77,3,3,2,8,2,Loyal Customers,North,Silver,30
+CUST00402,10,53,1728799.46,3,4,4,11,0,Champions,West,Gold,51
+CUST00403,10,40,656935.62,3,1,1,5,2,Loyal Customers,North,Bronze,21
+CUST00404,39,51,2251172.47,1,3,5,9,1,Potential Loyalists,East,Bronze,45
+CUST00405,8,50,1445154.61,4,3,3,10,2,Loyal Customers,West,Gold,55
+CUST00406,16,47,1342930.04,2,2,3,7,2,Loyal Customers,East,Platinum,48
+CUST00407,13,44,1407610.06,3,1,3,7,2,Loyal Customers,South,Silver,44
+CUST00408,5,54,1169935.78,4,4,2,10,2,Loyal Customers,South,Platinum,22
+CUST00409,11,42,809296.24,3,1,1,5,2,Loyal Customers,Central,Silver,42
+CUST00410,5,47,1563834.47,4,2,3,9,2,Loyal Customers,South,Silver,20
+CUST00411,35,45,1367474.32,1,2,3,6,1,Potential Loyalists,East,Bronze,50
+CUST00412,35,57,2782718.27,1,5,5,11,0,Champions,South,Bronze,21
+CUST00413,5,54,1778659.42,4,4,4,12,0,Champions,West,Bronze,42
+CUST00414,12,58,1488325.62,3,5,3,11,0,Champions,South,Gold,37
+CUST00415,29,44,1122490.5,1,1,2,4,2,Loyal Customers,Central,Gold,51
+CUST00416,4,44,982347.72,5,1,1,7,2,Loyal Customers,South,Silver,43
+CUST00417,20,48,856646.09,2,2,1,5,2,Loyal Customers,East,Bronze,22
+CUST00418,31,50,2045620.89,1,3,5,9,0,Champions,East,Bronze,52
+CUST00419,8,46,1255643.69,4,2,2,8,2,Loyal Customers,South,Bronze,45
+CUST00420,10,45,1411425.81,3,2,3,8,2,Loyal Customers,East,Bronze,46
+CUST00421,10,48,943874.7999999999,3,2,1,6,2,Loyal Customers,East,Silver,26
+CUST00422,5,47,1753168.18,4,2,4,10,2,Loyal Customers,Central,Gold,69
+CUST00423,5,56,1688975.25,4,5,4,13,0,Champions,West,Bronze,55
+CUST00424,4,56,1678629.53,5,5,4,14,0,Champions,Central,Bronze,67
+CUST00425,51,45,2381151.53,1,2,5,8,1,Potential Loyalists,North,Silver,23
+CUST00426,8,50,903224.42,4,3,1,8,2,Loyal Customers,Central,Bronze,36
+CUST00427,19,46,774157.46,2,2,1,5,2,Loyal Customers,South,Gold,61
+CUST00428,30,39,928432.12,1,1,1,3,2,Loyal Customers,West,Bronze,28
+CUST00429,27,57,1793897.08,1,5,4,10,0,Champions,South,Bronze,19
+CUST00430,24,51,973260.65,2,3,1,6,2,Loyal Customers,North,Bronze,64
+CUST00431,6,56,1352918.21,4,5,3,12,0,Champions,West,Bronze,61
+CUST00432,5,50,1081583.43,4,3,1,8,2,Loyal Customers,East,Silver,61
+CUST00433,4,47,1180220.69,5,2,2,9,2,Loyal Customers,Central,Bronze,26
+CUST00434,21,50,1768501.86,2,3,4,9,0,Champions,South,Bronze,38
+CUST00435,15,58,1997606.09,2,5,5,12,0,Champions,North,Bronze,41
+CUST00436,14,45,566889.89,3,2,1,6,2,Loyal Customers,East,Bronze,51
+CUST00437,47,50,974656.04,1,3,1,5,1,Potential Loyalists,Central,Bronze,39
+CUST00438,4,45,1218401.81,5,2,2,9,2,Loyal Customers,East,Silver,20
+CUST00439,4,57,1895363.3900000001,5,5,5,15,0,Champions,Central,Silver,29
+CUST00440,17,48,1148878.24,2,2,2,6,2,Loyal Customers,West,Gold,45
+CUST00441,13,49,1708596.8900000001,3,3,4,10,0,Champions,East,Bronze,47
+CUST00442,2,47,1249578.57,5,2,2,9,2,Loyal Customers,East,Bronze,43
+CUST00443,4,50,1347376.4,5,3,3,11,2,Loyal Customers,East,Bronze,65
+CUST00444,5,47,1313944.1199999999,4,2,2,8,2,Loyal Customers,West,Bronze,38
+CUST00445,9,52,1469738.6400000001,4,4,3,11,0,Champions,North,Silver,45
+CUST00446,5,44,830420.65,4,1,1,6,2,Loyal Customers,Central,Gold,43
+CUST00447,17,34,924539.59,2,1,1,4,2,Loyal Customers,East,Silver,50
+CUST00448,8,64,1122792.46,4,5,2,11,0,Champions,West,Bronze,38
+CUST00449,37,48,1095972.21,1,2,2,5,1,Potential Loyalists,North,Bronze,52
+CUST00450,56,45,935375.4,1,2,1,4,1,Potential Loyalists,Central,Gold,69
+CUST00451,28,48,983653.34,1,2,1,4,2,Loyal Customers,West,Bronze,51
+CUST00452,23,49,1459238.07,2,3,3,8,2,Loyal Customers,Central,Bronze,58
+CUST00453,7,50,1119294.82,4,3,2,9,2,Loyal Customers,East,Platinum,68
+CUST00454,12,45,1202808.08,3,2,2,7,2,Loyal Customers,North,Silver,64
+CUST00455,12,55,2712327.42,3,4,5,12,0,Champions,West,Silver,35
+CUST00456,14,38,851550.62,3,1,1,5,2,Loyal Customers,North,Bronze,28
+CUST00457,3,46,1231143.75,5,2,2,9,2,Loyal Customers,East,Bronze,40
+CUST00458,32,47,1044434.09,1,2,1,4,1,Potential Loyalists,North,Bronze,65
+CUST00459,24,45,1690423.8599999999,2,2,4,8,2,Loyal Customers,North,Silver,39
+CUST00460,15,54,863008.55,2,4,1,7,2,Loyal Customers,South,Bronze,34
+CUST00461,32,43,1177397.85,1,1,2,4,1,Potential Loyalists,North,Gold,22
+CUST00462,22,45,1427852.8599999999,2,2,3,7,2,Loyal Customers,Central,Gold,61
+CUST00463,7,44,918071.68,4,1,1,6,2,Loyal Customers,West,Silver,28
+CUST00464,5,49,761144.9,4,3,1,8,2,Loyal Customers,South,Bronze,47
+CUST00465,6,54,1324459.33,4,4,2,10,2,Loyal Customers,West,Bronze,32
+CUST00466,9,48,2189275.22,4,2,5,11,0,Champions,West,Silver,44
+CUST00467,20,53,1986743.28,2,4,5,11,0,Champions,East,Silver,52
+CUST00468,42,33,647787.83,1,1,1,3,1,Potential Loyalists,East,Silver,50
+CUST00469,6,45,1582066.28,4,2,3,9,2,Loyal Customers,South,Bronze,37
+CUST00470,2,47,1226513.8800000001,5,2,2,9,2,Loyal Customers,East,Silver,33
+CUST00471,14,54,1201321.74,3,4,2,9,2,Loyal Customers,East,Silver,51
+CUST00472,7,51,1021522.73,4,3,1,8,2,Loyal Customers,East,Bronze,19
+CUST00473,27,40,1318451.8099999998,1,1,2,4,2,Loyal Customers,West,Silver,52
+CUST00474,6,53,1998864.58,4,4,5,13,0,Champions,South,Silver,57
+CUST00475,10,46,1599746.55,3,2,4,9,2,Loyal Customers,West,Bronze,45
+CUST00476,18,52,1336989.34,2,4,3,9,2,Loyal Customers,Central,Bronze,64
+CUST00477,23,37,1089981.54,2,1,2,5,2,Loyal Customers,West,Silver,56
+CUST00478,3,38,1822361.8099999998,5,1,4,10,2,Loyal Customers,Central,Bronze,23
+CUST00479,3,51,1217694.94,5,3,2,10,2,Loyal Customers,North,Silver,26
+CUST00480,1,57,1671365.54,5,5,4,14,0,Champions,North,Silver,37
+CUST00481,21,59,1702486.58,2,5,4,11,0,Champions,Central,Gold,18
+CUST00482,2,42,955987.83,5,1,1,7,2,Loyal Customers,Central,Silver,25
+CUST00483,4,57,1987037.3699999999,5,5,5,15,0,Champions,West,Bronze,40
+CUST00484,11,42,1206600.33,3,1,2,6,2,Loyal Customers,Central,Bronze,20
+CUST00485,10,42,1220021.04,3,1,2,6,2,Loyal Customers,South,Gold,21
+CUST00486,6,58,1997679.1900000002,4,5,5,14,0,Champions,North,Bronze,42
+CUST00487,10,53,1507505.54,3,4,3,10,0,Champions,North,Silver,64
+CUST00488,5,52,2286050.89,4,4,5,13,0,Champions,Central,Silver,55
+CUST00489,4,57,1530254.1,5,5,3,13,0,Champions,East,Bronze,32
+CUST00490,45,51,803419.97,1,3,1,5,1,Potential Loyalists,East,Bronze,38
+CUST00491,3,56,758787.48,5,5,1,11,2,Loyal Customers,Central,Silver,52
+CUST00492,29,50,2029626.56,1,3,5,9,0,Champions,South,Gold,63
+CUST00493,17,45,1682063.16,2,2,4,8,2,Loyal Customers,East,Bronze,69
+CUST00494,3,61,804148.87,5,5,1,11,2,Loyal Customers,Central,Gold,31
+CUST00495,11,50,1177582.17,3,3,2,8,2,Loyal Customers,South,Silver,53
+CUST00496,21,42,1208920.79,2,1,2,5,2,Loyal Customers,South,Platinum,29
+CUST00497,5,54,2683397.71,4,4,5,13,0,Champions,West,Bronze,34
+CUST00498,30,45,2383320.17,1,2,5,8,0,Champions,South,Bronze,56
+CUST00499,3,51,1504152.52,5,3,3,11,2,Loyal Customers,East,Gold,26
+CUST00500,6,52,1171253.79,4,4,2,10,2,Loyal Customers,East,Gold,52
+CUST00501,4,50,2235297.93,5,3,5,13,0,Champions,Central,Bronze,30
+CUST00502,17,51,1795088.33,2,3,4,9,0,Champions,Central,Silver,32
+CUST00503,25,53,2332957.08,2,4,5,11,0,Champions,South,Gold,35
+CUST00504,16,49,1547286.28,2,3,3,8,2,Loyal Customers,North,Bronze,68
+CUST00505,4,62,2864980.94,5,5,5,15,0,Champions,West,Silver,50
+CUST00506,25,56,1481015.81,2,5,3,10,0,Champions,North,Gold,23
+CUST00507,40,44,1355954.62,1,1,3,5,1,Potential Loyalists,South,Bronze,44
+CUST00508,15,58,1595887.47,2,5,4,11,0,Champions,South,Bronze,40
+CUST00509,2,54,1554960.3599999999,5,4,3,12,0,Champions,North,Silver,44
+CUST00510,20,42,1448695.26,2,1,3,6,2,Loyal Customers,West,Bronze,51
+CUST00511,21,53,2139973.02,2,4,5,11,0,Champions,North,Bronze,63
+CUST00512,17,55,1685501.91,2,4,4,10,0,Champions,Central,Platinum,55
+CUST00513,33,43,1244920.92,1,1,2,4,1,Potential Loyalists,East,Silver,31
+CUST00514,76,58,1170608.03,1,5,2,8,1,Potential Loyalists,Central,Gold,53
+CUST00515,74,50,1181177.37,1,3,2,6,1,Potential Loyalists,East,Gold,25
+CUST00516,53,44,2079936.49,1,1,5,7,1,Potential Loyalists,South,Bronze,52
+CUST00517,9,49,1004660.15,4,3,1,8,2,Loyal Customers,West,Bronze,36
+CUST00518,9,53,1478802.73,4,4,3,11,0,Champions,North,Bronze,47
+CUST00519,32,51,1268351.19,1,3,2,6,1,Potential Loyalists,West,Bronze,31
+CUST00520,28,56,1859670.94,1,5,4,10,0,Champions,North,Silver,37
+CUST00521,9,57,1924859.33,4,5,5,14,0,Champions,Central,Silver,66
+CUST00522,17,56,2299299.77,2,5,5,12,0,Champions,Central,Bronze,42
+CUST00523,16,51,1503633.27,2,3,3,8,2,Loyal Customers,North,Bronze,57
+CUST00524,6,36,1048161.39,4,1,1,6,2,Loyal Customers,West,Bronze,41
+CUST00525,13,62,1275441.18,3,5,2,10,0,Champions,North,Silver,31
+CUST00526,24,47,1220353.68,2,2,2,6,2,Loyal Customers,South,Bronze,43
+CUST00527,5,36,1158443.07,4,1,2,7,2,Loyal Customers,Central,Bronze,55
+CUST00528,14,59,1600360.81,3,5,4,12,0,Champions,South,Silver,40
+CUST00529,1,45,876537.53,5,2,1,8,2,Loyal Customers,Central,Bronze,39
+CUST00530,2,52,2215493.22,5,4,5,14,0,Champions,Central,Bronze,65
+CUST00531,29,63,1589282.57,1,5,4,10,0,Champions,East,Silver,36
+CUST00532,3,64,1726766.12,5,5,4,14,0,Champions,South,Bronze,63
+CUST00533,18,52,1677999.44,2,4,4,10,0,Champions,South,Silver,68
+CUST00534,33,42,1907676.08,1,1,5,7,1,Potential Loyalists,East,Bronze,20
+CUST00535,18,59,1773060.6,2,5,4,11,0,Champions,West,Bronze,59
+CUST00536,47,31,1609689.68,1,1,4,6,1,Potential Loyalists,South,Bronze,36
+CUST00537,19,40,799876.45,2,1,1,4,2,Loyal Customers,North,Gold,26
+CUST00538,14,50,1717989.61,3,3,4,10,0,Champions,East,Silver,45
+CUST00539,2,51,1301254.02,5,3,2,10,2,Loyal Customers,South,Platinum,37
+CUST00540,3,63,2667956.35,5,5,5,15,0,Champions,West,Silver,62
+CUST00541,12,48,1909735.7,3,2,5,10,0,Champions,South,Silver,24
+CUST00542,13,57,1188944.27,3,5,2,10,0,Champions,Central,Bronze,31
+CUST00543,16,58,1129120.72,2,5,2,9,0,Champions,North,Bronze,26
+CUST00544,3,48,1384669.36,5,2,3,10,2,Loyal Customers,East,Bronze,36
+CUST00545,22,59,1611146.18,2,5,4,11,0,Champions,Central,Bronze,64
+CUST00546,4,43,1286103.67,5,1,2,8,2,Loyal Customers,West,Bronze,69
+CUST00547,23,58,2151522.74,2,5,5,12,0,Champions,Central,Bronze,31
+CUST00548,1,48,722797.51,5,2,1,8,2,Loyal Customers,Central,Bronze,55
+CUST00549,11,53,2101990.74,3,4,5,12,0,Champions,West,Bronze,53
+CUST00550,14,52,1079141.59,3,4,1,8,2,Loyal Customers,Central,Bronze,57
+CUST00551,55,62,2359842.8,1,5,5,11,1,Potential Loyalists,East,Silver,34
+CUST00552,53,49,1835745.85,1,3,4,8,1,Potential Loyalists,South,Gold,47
+CUST00553,6,49,1251616.93,4,3,2,9,2,Loyal Customers,Central,Bronze,26
+CUST00554,16,57,2001065.9100000001,2,5,5,12,0,Champions,East,Bronze,50
+CUST00555,55,41,1348292.4,1,1,3,5,1,Potential Loyalists,South,Bronze,69
+CUST00556,5,50,2063600.17,4,3,5,12,0,Champions,South,Gold,42
+CUST00557,43,44,1557990.67,1,1,3,5,1,Potential Loyalists,Central,Bronze,31
+CUST00558,24,49,1196139.3800000001,2,3,2,7,2,Loyal Customers,East,Silver,28
+CUST00559,25,43,1556038.99,2,1,3,6,2,Loyal Customers,Central,Bronze,52
+CUST00560,22,43,1517482.61,2,1,3,6,2,Loyal Customers,West,Bronze,58
+CUST00561,10,49,1315091.35,3,3,2,8,2,Loyal Customers,South,Bronze,31
+CUST00562,3,49,1335955.35,5,3,2,10,2,Loyal Customers,Central,Bronze,47
+CUST00563,40,57,1001784.09,1,5,1,7,1,Potential Loyalists,South,Gold,58
+CUST00564,14,46,1450828.62,3,2,3,8,2,Loyal Customers,East,Bronze,21
+CUST00565,27,47,1323419.51,1,2,2,5,2,Loyal Customers,North,Silver,21
+CUST00566,19,54,1387392.1300000001,2,4,3,9,0,Champions,Central,Silver,45
+CUST00567,41,53,2012894.43,1,4,5,10,1,Potential Loyalists,Central,Silver,25
+CUST00568,12,52,1616741.77,3,4,4,11,0,Champions,South,Bronze,19
+CUST00569,8,44,968665.34,4,1,1,6,2,Loyal Customers,East,Bronze,58
+CUST00570,2,67,1196269.87,5,5,2,12,0,Champions,West,Bronze,63
+CUST00571,1,48,836470.95,5,2,1,8,2,Loyal Customers,East,Bronze,39
+CUST00572,3,61,1440019.19,5,5,3,13,0,Champions,Central,Silver,58
+CUST00573,2,56,1917745.1,5,5,5,15,0,Champions,West,Bronze,33
+CUST00574,7,44,1181659.79,4,1,2,7,2,Loyal Customers,East,Silver,46
+CUST00575,2,53,1877014.67,5,4,4,13,0,Champions,North,Bronze,66
+CUST00576,17,46,1602746.3800000001,2,2,4,8,2,Loyal Customers,South,Gold,65
+CUST00577,9,50,1724390.8,4,3,4,11,0,Champions,East,Bronze,47
+CUST00578,9,52,1569538.23,4,4,3,11,0,Champions,East,Bronze,29
+CUST00579,69,50,1269952.5,1,3,2,6,1,Potential Loyalists,North,Gold,52
+CUST00580,5,48,1382628.25,4,2,3,9,2,Loyal Customers,Central,Bronze,28
+CUST00581,6,52,1396218.42,4,4,3,11,2,Loyal Customers,South,Platinum,63
+CUST00582,7,48,1263153.48,4,2,2,8,2,Loyal Customers,East,Bronze,67
+CUST00583,4,52,1839649.19,5,4,4,13,0,Champions,West,Bronze,38
+CUST00584,50,62,1214883.84,1,5,2,8,1,Potential Loyalists,East,Silver,38
+CUST00585,6,52,1750164.53,4,4,4,12,0,Champions,South,Gold,22
+CUST00586,3,55,1253276.28,5,4,2,11,2,Loyal Customers,East,Bronze,65
+CUST00587,15,51,1134103.55,2,3,2,7,2,Loyal Customers,North,Gold,37
+CUST00588,13,55,1797662.0,3,4,4,11,0,Champions,East,Silver,54
+CUST00589,9,61,2233010.93,4,5,5,14,0,Champions,East,Gold,20
+CUST00590,1,61,1922521.55,5,5,5,15,0,Champions,West,Bronze,61
+CUST00591,6,43,1190389.74,4,1,2,7,2,Loyal Customers,North,Bronze,50
+CUST00592,31,43,1307343.98,1,1,2,4,1,Potential Loyalists,North,Gold,26
+CUST00593,11,39,1451506.73,3,1,3,7,2,Loyal Customers,East,Gold,26
+CUST00594,23,42,1300132.27,2,1,2,5,2,Loyal Customers,West,Bronze,21
+CUST00595,11,46,627972.03,3,2,1,6,2,Loyal Customers,East,Bronze,52
+CUST00596,1,47,1234666.57,5,2,2,9,2,Loyal Customers,East,Bronze,34
+CUST00597,2,57,1507980.2,5,5,3,13,0,Champions,South,Silver,51
+CUST00598,8,55,1971496.98,4,4,5,13,0,Champions,South,Bronze,41
+CUST00599,11,44,1270461.43,3,1,2,6,2,Loyal Customers,West,Bronze,49
+CUST00600,34,46,1906923.57,1,2,5,8,1,Potential Loyalists,Central,Bronze,18
+CUST00601,13,52,1746250.02,3,4,4,11,0,Champions,South,Silver,25
+CUST00602,11,42,1807126.86,3,1,4,8,2,Loyal Customers,Central,Bronze,62
+CUST00603,2,54,1613559.34,5,4,4,13,0,Champions,North,Bronze,40
+CUST00604,2,52,2025906.4200000002,5,4,5,14,0,Champions,South,Silver,64
+CUST00605,6,52,1083529.84,4,4,1,9,2,Loyal Customers,South,Silver,57
+CUST00606,3,58,2281993.45,5,5,5,15,0,Champions,West,Bronze,29
+CUST00607,8,46,1523311.41,4,2,3,9,2,Loyal Customers,Central,Bronze,29
+CUST00608,10,38,1037763.47,3,1,1,5,2,Loyal Customers,South,Silver,63
+CUST00609,5,45,1176043.76,4,2,2,8,2,Loyal Customers,South,Gold,64
+CUST00610,31,49,1297922.78,1,3,2,6,1,Potential Loyalists,West,Silver,32
+CUST00611,12,45,702501.0,3,2,1,6,2,Loyal Customers,West,Gold,58
+CUST00612,15,53,1396032.19,2,4,3,9,0,Champions,Central,Silver,36
+CUST00613,3,43,983889.52,5,1,1,7,2,Loyal Customers,North,Silver,43
+CUST00614,8,76,1960535.04,4,5,5,14,0,Champions,North,Bronze,69
+CUST00615,21,49,1018474.49,2,3,1,6,2,Loyal Customers,East,Bronze,46
+CUST00616,29,42,2231085.9899999998,1,1,5,7,1,Potential Loyalists,South,Bronze,39
+CUST00617,10,41,1143876.81,3,1,2,6,2,Loyal Customers,Central,Bronze,57
+CUST00618,10,46,1603994.45,3,2,4,9,2,Loyal Customers,South,Silver,38
+CUST00619,19,47,1414654.69,2,2,3,7,2,Loyal Customers,Central,Bronze,68
+CUST00620,33,52,1585517.14,1,4,3,8,1,Potential Loyalists,Central,Silver,55
+CUST00621,3,57,1720534.34,5,5,4,14,0,Champions,Central,Bronze,37
+CUST00622,9,52,793938.76,4,4,1,9,2,Loyal Customers,South,Bronze,46
+CUST00623,6,52,1720690.93,4,4,4,12,0,Champions,West,Platinum,68
+CUST00624,6,62,2110700.09,4,5,5,14,0,Champions,South,Bronze,21
+CUST00625,1,41,1073223.31,5,1,1,7,2,Loyal Customers,Central,Bronze,24
+CUST00626,41,41,851470.08,1,1,1,3,1,Potential Loyalists,East,Bronze,45
+CUST00627,25,41,1217715.89,2,1,2,5,2,Loyal Customers,North,Gold,45
+CUST00628,13,45,848677.35,3,2,1,6,2,Loyal Customers,Central,Bronze,21
+CUST00629,24,52,2245708.38,2,4,5,11,0,Champions,East,Silver,39
+CUST00630,2,53,1523151.7,5,4,3,12,0,Champions,West,Bronze,29
+CUST00631,2,60,1960247.17,5,5,5,15,0,Champions,Central,Silver,62
+CUST00632,8,51,2133558.3,4,3,5,12,0,Champions,East,Bronze,20
+CUST00633,5,36,581618.3,4,1,1,6,2,Loyal Customers,Central,Silver,39
+CUST00634,22,51,1428706.22,2,3,3,8,2,Loyal Customers,South,Gold,61
+CUST00635,31,44,694419.6900000001,1,1,1,3,2,Loyal Customers,East,Silver,19
+CUST00636,12,52,903266.03,3,4,1,8,2,Loyal Customers,South,Silver,41
+CUST00637,11,39,1008536.26,3,1,1,5,2,Loyal Customers,South,Silver,51
+CUST00638,16,37,1099266.95,2,1,2,5,2,Loyal Customers,East,Silver,44
+CUST00639,46,38,933341.83,1,1,1,3,1,Potential Loyalists,North,Bronze,58
+CUST00640,17,54,1535202.51,2,4,3,9,0,Champions,East,Silver,18
+CUST00641,7,42,1311790.55,4,1,2,7,2,Loyal Customers,North,Bronze,25
+CUST00642,19,48,2170155.33,2,2,5,9,0,Champions,Central,Bronze,40
+CUST00643,10,63,1532297.05,3,5,3,11,0,Champions,Central,Bronze,55
+CUST00644,6,56,2243991.77,4,5,5,14,0,Champions,East,Bronze,23
+CUST00645,14,62,1612392.38,3,5,4,12,0,Champions,Central,Bronze,39
+CUST00646,3,51,1022170.46,5,3,1,9,2,Loyal Customers,West,Silver,42
+CUST00647,17,47,1720567.8499999999,2,2,4,8,2,Loyal Customers,South,Bronze,35
+CUST00648,10,39,1024704.72,3,1,1,5,2,Loyal Customers,South,Bronze,34
+CUST00649,2,52,1642812.12,5,4,4,13,0,Champions,North,Silver,29
+CUST00650,6,49,981673.54,4,3,1,8,2,Loyal Customers,Central,Bronze,23
+CUST00651,10,51,1311803.8800000001,3,3,2,8,2,Loyal Customers,North,Silver,43
+CUST00652,5,51,1890446.04,4,3,5,12,0,Champions,South,Silver,44
+CUST00653,43,33,1162473.29,1,1,2,4,1,Potential Loyalists,South,Platinum,25
+CUST00654,5,53,1497393.72,4,4,3,11,0,Champions,Central,Silver,36
+CUST00655,10,56,1330957.31,3,5,2,10,0,Champions,West,Bronze,59
+CUST00656,5,56,2151191.5100000002,4,5,5,14,0,Champions,West,Bronze,18
+CUST00657,30,52,1400121.03,1,4,3,8,1,Potential Loyalists,Central,Bronze,46
+CUST00658,4,46,1361476.98,5,2,3,10,2,Loyal Customers,Central,Gold,62
+CUST00659,2,42,1096103.18,5,1,2,8,2,Loyal Customers,North,Bronze,66
+CUST00660,14,42,1364455.3800000001,3,1,3,7,2,Loyal Customers,Central,Bronze,52
+CUST00661,1,49,1604430.1199999999,5,3,4,12,2,Loyal Customers,West,Bronze,57
+CUST00662,6,46,2064597.57,4,2,5,11,0,Champions,Central,Gold,31
+CUST00663,7,45,1857062.6199999999,4,2,4,10,2,Loyal Customers,North,Bronze,52
+CUST00664,27,42,1323868.12,1,1,2,4,2,Loyal Customers,North,Platinum,65
+CUST00665,42,40,923648.27,1,1,1,3,1,Potential Loyalists,North,Bronze,62
+CUST00666,25,46,1467688.9000000001,2,2,3,7,2,Loyal Customers,North,Bronze,37
+CUST00667,17,42,871606.24,2,1,1,4,2,Loyal Customers,East,Bronze,66
+CUST00668,10,50,1059578.72,3,3,1,7,2,Loyal Customers,Central,Gold,30
+CUST00669,2,45,891732.95,5,2,1,8,2,Loyal Customers,South,Gold,55
+CUST00670,3,54,2034452.35,5,4,5,14,0,Champions,Central,Bronze,66
+CUST00671,2,36,809281.66,5,1,1,7,2,Loyal Customers,East,Bronze,63
+CUST00672,1,51,1839725.72,5,3,4,12,0,Champions,North,Silver,66
+CUST00673,11,53,1499673.22,3,4,3,10,0,Champions,East,Bronze,25
+CUST00674,56,56,1638554.85,1,5,4,10,1,Potential Loyalists,West,Bronze,60
+CUST00675,23,51,1702852.3199999998,2,3,4,9,0,Champions,West,Bronze,37
+CUST00676,26,52,1037266.7,1,4,1,6,2,Loyal Customers,Central,Bronze,50
+CUST00677,4,52,1575207.96,5,4,3,12,0,Champions,Central,Bronze,43
+CUST00678,21,59,1937428.56,2,5,5,12,0,Champions,South,Bronze,56
+CUST00679,6,54,2107952.36,4,4,5,13,0,Champions,South,Bronze,38
+CUST00680,15,56,896903.99,2,5,1,8,2,Loyal Customers,West,Gold,66
+CUST00681,47,47,1748258.49,1,2,4,7,1,Potential Loyalists,North,Bronze,59
+CUST00682,8,54,1534083.92,4,4,3,11,0,Champions,East,Silver,60
+CUST00683,3,52,1255163.91,5,4,2,11,2,Loyal Customers,South,Bronze,58
+CUST00684,3,46,1504615.58,5,2,3,10,2,Loyal Customers,South,Silver,26
+CUST00685,14,38,1348592.32,3,1,3,7,2,Loyal Customers,North,Bronze,41
+CUST00686,6,43,747418.11,4,1,1,6,2,Loyal Customers,North,Silver,54
+CUST00687,9,41,1400888.93,4,1,3,8,2,Loyal Customers,Central,Bronze,66
+CUST00688,36,53,1466102.46,1,4,3,8,1,Potential Loyalists,East,Gold,58
+CUST00689,3,53,1654484.51,5,4,4,13,0,Champions,North,Bronze,34
+CUST00690,21,54,1614889.17,2,4,4,10,0,Champions,South,Bronze,41
+CUST00691,15,44,869160.25,2,1,1,4,2,Loyal Customers,South,Platinum,38
+CUST00692,33,33,592067.25,1,1,1,3,2,Loyal Customers,West,Silver,68
+CUST00693,8,43,1100311.41,4,1,2,7,2,Loyal Customers,North,Bronze,56
+CUST00694,26,48,1466694.0,1,2,3,6,2,Loyal Customers,Central,Gold,58
+CUST00695,10,58,2011469.44,3,5,5,13,0,Champions,East,Bronze,56
+CUST00696,1,57,1129615.14,5,5,2,12,2,Loyal Customers,Central,Bronze,30
+CUST00697,12,43,894095.92,3,1,1,5,2,Loyal Customers,South,Platinum,28
+CUST00698,10,61,1683426.6700000002,3,5,4,12,0,Champions,Central,Bronze,63
+CUST00699,20,48,1403909.54,2,2,3,7,2,Loyal Customers,South,Gold,36
+CUST00700,12,57,1504474.84,3,5,3,11,0,Champions,South,Bronze,28
+CUST00701,3,47,1798708.12,5,2,4,11,0,Champions,South,Silver,30
+CUST00702,17,48,1022408.0700000001,2,2,1,5,2,Loyal Customers,South,Silver,63
+CUST00703,3,49,1366298.83,5,3,3,11,2,Loyal Customers,South,Platinum,62
+CUST00704,43,42,1319129.01,1,1,2,4,1,Potential Loyalists,West,Silver,18
+CUST00705,7,35,627450.75,4,1,1,6,2,Loyal Customers,Central,Bronze,57
+CUST00706,26,53,1897093.91,1,4,5,10,0,Champions,West,Silver,61
+CUST00707,25,46,873574.23,2,2,1,5,2,Loyal Customers,West,Bronze,36
+CUST00708,2,55,1138041.5,5,4,2,11,2,Loyal Customers,North,Silver,29
+CUST00709,32,51,924950.86,1,3,1,5,1,Potential Loyalists,North,Gold,25
+CUST00710,38,61,2721695.62,1,5,5,11,0,Champions,North,Bronze,25
+CUST00711,62,52,841860.59,1,4,1,6,1,Potential Loyalists,East,Silver,62
+CUST00712,11,46,1159247.21,3,2,2,7,2,Loyal Customers,North,Bronze,29
+CUST00713,15,47,797482.11,2,2,1,5,2,Loyal Customers,Central,Bronze,65
+CUST00714,15,57,1951046.37,2,5,5,12,0,Champions,West,Bronze,50
+CUST00715,31,45,872115.59,1,2,1,4,2,Loyal Customers,Central,Silver,62
+CUST00716,12,56,1182377.51,3,5,2,10,2,Loyal Customers,North,Bronze,43
+CUST00717,1,50,1440099.46,5,3,3,11,2,Loyal Customers,East,Silver,56
+CUST00718,8,70,2008575.49,4,5,5,14,0,Champions,East,Bronze,45
+CUST00719,35,48,1604847.83,1,2,4,7,1,Potential Loyalists,West,Silver,22
+CUST00720,54,45,1716632.3800000001,1,2,4,7,1,Potential Loyalists,Central,Bronze,25
+CUST00721,7,55,1818342.89,4,4,4,12,0,Champions,South,Gold,42
+CUST00722,3,50,1674904.22,5,3,4,12,0,Champions,Central,Bronze,44
+CUST00723,9,59,2264913.72,4,5,5,14,0,Champions,North,Silver,63
+CUST00724,3,50,1101820.47,5,3,2,10,2,Loyal Customers,South,Bronze,40
+CUST00725,10,52,1877901.43,3,4,4,11,0,Champions,East,Silver,47
+CUST00726,63,45,2245952.19,1,2,5,8,1,Potential Loyalists,West,Bronze,62
+CUST00727,2,55,1744585.1099999999,5,4,4,13,0,Champions,West,Silver,64
+CUST00728,38,49,1554210.4400000002,1,3,3,7,1,Potential Loyalists,East,Bronze,40
+CUST00729,21,63,2199140.52,2,5,5,12,0,Champions,North,Silver,66
+CUST00730,5,40,1279761.82,4,1,2,7,2,Loyal Customers,East,Bronze,64
+CUST00731,41,49,1360052.86,1,3,3,7,1,Potential Loyalists,North,Bronze,37
+CUST00732,11,53,1598775.33,3,4,4,11,0,Champions,South,Bronze,35
+CUST00733,35,58,2007249.3900000001,1,5,5,11,0,Champions,East,Bronze,35
+CUST00734,6,50,1121589.46,4,3,2,9,2,Loyal Customers,North,Bronze,19
+CUST00735,33,30,579592.2000000001,1,1,1,3,2,Loyal Customers,South,Gold,21
+CUST00736,2,56,1431300.5,5,5,3,13,0,Champions,East,Platinum,47
+CUST00737,24,49,1947956.1300000001,2,3,5,10,0,Champions,West,Silver,50
+CUST00738,3,58,1549899.44,5,5,3,13,0,Champions,East,Bronze,53
+CUST00739,10,39,909268.29,3,1,1,5,2,Loyal Customers,Central,Bronze,35
+CUST00740,6,59,1358480.0,4,5,3,12,0,Champions,East,Silver,54
+CUST00741,8,63,2635202.74,4,5,5,14,0,Champions,Central,Bronze,36
+CUST00742,5,58,1754287.84,4,5,4,13,0,Champions,South,Gold,64
+CUST00743,29,46,2138276.02,1,2,5,8,1,Potential Loyalists,East,Bronze,45
+CUST00744,46,49,1649153.76,1,3,4,8,1,Potential Loyalists,South,Platinum,57
+CUST00745,1,51,2352078.31,5,3,5,13,0,Champions,South,Bronze,37
+CUST00746,10,55,1091100.47,3,4,2,9,2,Loyal Customers,North,Silver,66
+CUST00747,3,42,1084092.39,5,1,1,7,2,Loyal Customers,South,Bronze,50
+CUST00748,7,55,2465453.29,4,4,5,13,0,Champions,South,Gold,29
+CUST00749,30,54,1384419.18,1,4,3,8,1,Potential Loyalists,East,Bronze,68
+CUST00750,13,43,1409973.2100000002,3,1,3,7,2,Loyal Customers,East,Silver,32
+CUST00751,19,59,1099290.84,2,5,2,9,0,Champions,West,Gold,58
+CUST00752,15,50,1508908.96,2,3,3,8,2,Loyal Customers,North,Bronze,56
+CUST00753,7,62,1781123.96,4,5,4,13,0,Champions,South,Bronze,19
+CUST00754,101,52,1007556.68,1,4,1,6,1,Potential Loyalists,North,Bronze,46
+CUST00755,1,58,1193197.57,5,5,2,12,0,Champions,Central,Bronze,58
+CUST00756,2,54,956937.46,5,4,1,10,2,Loyal Customers,South,Bronze,27
+CUST00757,13,49,1941998.19,3,3,5,11,0,Champions,North,Bronze,19
+CUST00758,39,42,953738.2000000001,1,1,1,3,1,Potential Loyalists,West,Bronze,68
+CUST00759,3,44,1471988.56,5,1,3,9,2,Loyal Customers,West,Silver,28
+CUST00760,3,50,1658700.25,5,3,4,12,0,Champions,South,Silver,30
+CUST00761,69,48,1071459.2,1,2,1,4,1,Potential Loyalists,Central,Bronze,27
+CUST00762,12,61,1715155.27,3,5,4,12,0,Champions,West,Gold,31
+CUST00763,11,55,1971466.8599999999,3,4,5,12,0,Champions,West,Gold,35
+CUST00764,3,62,2191248.91,5,5,5,15,0,Champions,Central,Silver,68
+CUST00765,3,51,1263653.11,5,3,2,10,2,Loyal Customers,North,Bronze,26
+CUST00766,6,56,2495063.36,4,5,5,14,0,Champions,West,Bronze,56
+CUST00767,36,40,966701.43,1,1,1,3,1,Potential Loyalists,East,Silver,45
+CUST00768,14,57,893580.3300000001,3,5,1,9,2,Loyal Customers,West,Silver,20
+CUST00769,15,37,955401.27,2,1,1,4,2,Loyal Customers,North,Bronze,37
+CUST00770,21,47,895978.67,2,2,1,5,2,Loyal Customers,North,Silver,23
+CUST00771,4,52,1851023.17,5,4,4,13,0,Champions,South,Bronze,44
+CUST00772,29,55,1354780.89,1,4,3,8,1,Potential Loyalists,East,Bronze,19
+CUST00773,18,50,973401.27,2,3,1,6,2,Loyal Customers,North,Silver,46
+CUST00774,12,48,1296358.8800000001,3,2,2,7,2,Loyal Customers,Central,Silver,55
+CUST00775,35,53,1819793.94,1,4,4,9,1,Potential Loyalists,East,Bronze,20
+CUST00776,35,49,1393509.78,1,3,3,7,1,Potential Loyalists,East,Silver,33
+CUST00777,1,50,1323685.59,5,3,2,10,2,Loyal Customers,Central,Gold,47
+CUST00778,7,52,1278418.69,4,4,2,10,2,Loyal Customers,West,Silver,57
+CUST00779,5,60,1515060.17,4,5,3,12,0,Champions,Central,Silver,19
+CUST00780,10,54,1610690.17,3,4,4,11,0,Champions,Central,Bronze,34
+CUST00781,4,51,969278.49,5,3,1,9,2,Loyal Customers,West,Bronze,58
+CUST00782,17,33,665240.21,2,1,1,4,2,Loyal Customers,West,Bronze,29
+CUST00783,4,47,1354390.74,5,2,3,10,2,Loyal Customers,West,Silver,52
+CUST00784,51,45,1061782.36,1,2,1,4,1,Potential Loyalists,West,Silver,60
+CUST00785,13,49,1405720.38,3,3,3,9,2,Loyal Customers,West,Bronze,18
+CUST00786,2,47,1081915.51,5,2,1,8,2,Loyal Customers,Central,Bronze,62
+CUST00787,4,51,1563939.8,5,3,3,11,0,Champions,South,Bronze,32
+CUST00788,28,59,2255617.29,1,5,5,11,0,Champions,South,Bronze,43
+CUST00789,11,45,1664522.04,3,2,4,9,2,Loyal Customers,North,Gold,54
+CUST00790,7,49,1000591.51,4,3,1,8,2,Loyal Customers,South,Silver,38
+CUST00791,16,53,1331948.32,2,4,2,8,2,Loyal Customers,South,Bronze,66
+CUST00792,19,54,1556596.17,2,4,3,9,0,Champions,Central,Silver,48
+CUST00793,1,54,1650183.95,5,4,4,13,0,Champions,West,Silver,42
+CUST00794,24,56,1988532.03,2,5,5,12,0,Champions,West,Silver,40
+CUST00795,43,57,2017797.98,1,5,5,11,1,Potential Loyalists,Central,Bronze,41
+CUST00796,25,40,972922.12,2,1,1,4,2,Loyal Customers,South,Bronze,55
+CUST00797,9,46,930035.0900000001,4,2,1,7,2,Loyal Customers,Central,Bronze,45
+CUST00798,21,57,1740664.3,2,5,4,11,0,Champions,North,Gold,38
+CUST00799,19,42,948198.93,2,1,1,4,2,Loyal Customers,West,Silver,60
+CUST00800,3,44,1438557.77,5,1,3,9,2,Loyal Customers,East,Silver,35
+CUST00801,2,56,2684499.5,5,5,5,15,0,Champions,North,Bronze,53
+CUST00802,7,60,3074623.13,4,5,5,14,0,Champions,North,Bronze,52
+CUST00803,7,49,2179665.95,4,3,5,12,0,Champions,Central,Bronze,62
+CUST00804,11,51,1159762.84,3,3,2,8,2,Loyal Customers,South,Platinum,26
+CUST00805,14,38,805370.88,3,1,1,5,2,Loyal Customers,West,Bronze,55
+CUST00806,15,66,1677926.48,2,5,4,11,0,Champions,East,Bronze,47
+CUST00807,22,47,1892642.1,2,2,5,9,0,Champions,North,Platinum,61
+CUST00808,6,49,1154214.49,4,3,2,9,2,Loyal Customers,East,Silver,51
+CUST00809,6,57,2244383.72,4,5,5,14,0,Champions,South,Silver,49
+CUST00810,15,39,661518.47,2,1,1,4,2,Loyal Customers,South,Bronze,20
+CUST00811,4,53,1700517.9,5,4,4,13,0,Champions,East,Silver,20
+CUST00812,23,51,1672762.74,2,3,4,9,0,Champions,West,Bronze,45
+CUST00813,46,42,1451925.19,1,1,3,5,1,Potential Loyalists,South,Silver,61
+CUST00814,11,68,1822815.35,3,5,4,12,0,Champions,East,Bronze,32
+CUST00815,9,52,1914331.41,4,4,5,13,0,Champions,North,Bronze,58
+CUST00816,36,39,817886.89,1,1,1,3,1,Potential Loyalists,East,Silver,40
+CUST00817,26,52,950739.0800000001,1,4,1,6,2,Loyal Customers,East,Silver,57
+CUST00818,20,42,984874.2,2,1,1,4,2,Loyal Customers,Central,Silver,28
+CUST00819,10,55,1617935.59,3,4,4,11,0,Champions,South,Bronze,65
+CUST00820,7,47,1042314.58,4,2,1,7,2,Loyal Customers,West,Bronze,49
+CUST00821,12,45,1159183.43,3,2,2,7,2,Loyal Customers,West,Silver,53
+CUST00822,12,48,1219944.44,3,2,2,7,2,Loyal Customers,Central,Silver,50
+CUST00823,5,38,1331349.6400000001,4,1,2,7,2,Loyal Customers,West,Platinum,41
+CUST00824,45,54,1584886.51,1,4,3,8,1,Potential Loyalists,East,Silver,56
+CUST00825,16,55,1210965.83,2,4,2,8,2,Loyal Customers,Central,Bronze,51
+CUST00826,22,46,1199027.47,2,2,2,6,2,Loyal Customers,North,Gold,45
+CUST00827,11,40,864814.38,3,1,1,5,2,Loyal Customers,South,Bronze,54
+CUST00828,39,43,1059613.19,1,1,1,3,1,Potential Loyalists,South,Bronze,24
+CUST00829,9,44,1019752.83,4,1,1,6,2,Loyal Customers,South,Bronze,21
+CUST00830,18,52,1877814.52,2,4,4,10,0,Champions,East,Bronze,54
+CUST00831,25,50,1277657.15,2,3,2,7,2,Loyal Customers,North,Silver,18
+CUST00832,28,42,1359833.2,1,1,3,5,2,Loyal Customers,Central,Silver,18
+CUST00833,21,65,1766386.07,2,5,4,11,0,Champions,Central,Silver,64
+CUST00834,43,45,1534139.88,1,2,3,6,1,Potential Loyalists,South,Bronze,37
+CUST00835,60,46,1692137.17,1,2,4,7,1,Potential Loyalists,North,Bronze,36
+CUST00836,4,60,2371076.52,5,5,5,15,0,Champions,North,Bronze,46
+CUST00837,25,52,1288779.09,2,4,2,8,2,Loyal Customers,North,Silver,27
+CUST00838,9,47,927607.02,4,2,1,7,2,Loyal Customers,West,Bronze,35
+CUST00839,10,48,627764.98,3,2,1,6,2,Loyal Customers,West,Gold,45
+CUST00840,9,55,1718119.3800000001,4,4,4,12,0,Champions,South,Bronze,52
+CUST00841,29,55,1233672.0999999999,1,4,2,7,1,Potential Loyalists,North,Bronze,60
+CUST00842,31,53,1500250.48,1,4,3,8,1,Potential Loyalists,North,Silver,64
+CUST00843,19,49,1365186.66,2,3,3,8,2,Loyal Customers,Central,Gold,48
+CUST00844,17,55,1770887.5,2,4,4,10,0,Champions,Central,Bronze,44
+CUST00845,7,53,1106212.48,4,4,2,10,2,Loyal Customers,South,Silver,28
+CUST00846,1,76,2123031.84,5,5,5,15,0,Champions,North,Platinum,66
+CUST00847,67,55,1644181.68,1,4,4,9,1,Potential Loyalists,South,Platinum,66
+CUST00848,26,52,1566622.2,1,4,3,8,0,Champions,Central,Silver,55
+CUST00849,17,44,1600924.32,2,1,4,7,2,Loyal Customers,Central,Silver,22
+CUST00850,9,49,1038318.41,4,3,1,8,2,Loyal Customers,West,Bronze,25
+CUST00851,30,51,1091545.91,1,3,2,6,1,Potential Loyalists,South,Gold,51
+CUST00852,54,48,1215021.74,1,2,2,5,1,Potential Loyalists,South,Bronze,65
+CUST00853,5,57,1188714.91,4,5,2,11,0,Champions,North,Platinum,69
+CUST00854,29,38,1186953.59,1,1,2,4,2,Loyal Customers,North,Bronze,29
+CUST00855,11,56,967792.82,3,5,1,9,2,Loyal Customers,West,Bronze,55
+CUST00856,1,47,1745394.27,5,2,4,11,2,Loyal Customers,East,Silver,18
+CUST00857,17,42,1601090.45,2,1,4,7,2,Loyal Customers,East,Bronze,48
+CUST00858,21,48,1400042.24,2,2,3,7,2,Loyal Customers,East,Bronze,21
+CUST00859,17,46,1428600.02,2,2,3,7,2,Loyal Customers,South,Silver,66
+CUST00860,61,47,964841.76,1,2,1,4,1,Potential Loyalists,South,Silver,62
+CUST00861,4,56,1371432.9000000001,5,5,3,13,0,Champions,Central,Silver,67
+CUST00862,6,52,1090084.53,4,4,2,10,2,Loyal Customers,South,Bronze,22
+CUST00863,31,62,2184379.95,1,5,5,11,0,Champions,South,Silver,47
+CUST00864,69,39,1149487.93,1,1,2,4,1,Potential Loyalists,South,Bronze,41
+CUST00865,48,64,1221528.7,1,5,2,8,1,Potential Loyalists,West,Bronze,20
+CUST00866,2,46,1617674.71,5,2,4,11,2,Loyal Customers,South,Silver,28
+CUST00867,4,48,818066.43,5,2,1,8,2,Loyal Customers,North,Gold,62
+CUST00868,11,40,1028265.53,3,1,1,5,2,Loyal Customers,North,Bronze,21
+CUST00869,17,53,1406101.3900000001,2,4,3,9,0,Champions,Central,Silver,43
+CUST00870,10,43,789905.25,3,1,1,5,2,Loyal Customers,West,Bronze,44
+CUST00871,3,54,1266151.02,5,4,2,11,2,Loyal Customers,North,Bronze,63
+CUST00872,21,42,1300223.21,2,1,2,5,2,Loyal Customers,West,Bronze,60
+CUST00873,7,53,1571352.53,4,4,3,11,0,Champions,West,Platinum,44
+CUST00874,55,43,1737208.42,1,1,4,6,1,Potential Loyalists,Central,Gold,59
+CUST00875,24,56,1871237.27,2,5,4,11,0,Champions,West,Silver,68
+CUST00876,15,43,884216.13,2,1,1,4,2,Loyal Customers,South,Silver,67
+CUST00877,3,59,2762743.67,5,5,5,15,0,Champions,West,Silver,23
+CUST00878,6,63,1762712.71,4,5,4,13,0,Champions,Central,Bronze,32
+CUST00879,6,47,1529112.49,4,2,3,9,2,Loyal Customers,Central,Bronze,47
+CUST00880,30,53,1645128.55,1,4,4,9,1,Potential Loyalists,Central,Bronze,59
+CUST00881,27,34,1227603.79,1,1,2,4,2,Loyal Customers,North,Silver,54
+CUST00882,7,57,1838437.87,4,5,4,13,0,Champions,South,Gold,54
+CUST00883,1,55,2244073.84,5,4,5,14,0,Champions,North,Bronze,59
+CUST00884,18,53,1970762.27,2,4,5,11,0,Champions,East,Bronze,54
+CUST00885,2,44,768321.69,5,1,1,7,2,Loyal Customers,South,Bronze,52
+CUST00886,14,41,1107517.0,3,1,2,6,2,Loyal Customers,West,Gold,40
+CUST00887,10,46,1358315.41,3,2,3,8,2,Loyal Customers,Central,Bronze,23
+CUST00888,1,50,702568.4,5,3,1,9,2,Loyal Customers,East,Bronze,21
+CUST00889,9,41,1308500.29,4,1,2,7,2,Loyal Customers,South,Silver,35
+CUST00890,10,52,2585523.29,3,4,5,12,0,Champions,North,Silver,26
+CUST00891,27,41,836971.74,1,1,1,3,2,Loyal Customers,Central,Bronze,66
+CUST00892,17,51,1352944.77,2,3,3,8,2,Loyal Customers,North,Bronze,46
+CUST00893,7,51,1778615.92,4,3,4,11,0,Champions,South,Silver,30
+CUST00894,14,37,947497.64,3,1,1,5,2,Loyal Customers,South,Bronze,64
+CUST00895,16,40,1593250.17,2,1,4,7,2,Loyal Customers,East,Platinum,69
+CUST00896,42,47,1119926.94,1,2,2,5,1,Potential Loyalists,West,Silver,34
+CUST00897,7,56,1416957.96,4,5,3,12,0,Champions,North,Bronze,62
+CUST00898,12,54,1149682.08,3,4,2,9,2,Loyal Customers,East,Bronze,49
+CUST00899,9,50,929950.51,4,3,1,8,2,Loyal Customers,Central,Bronze,65
+CUST00900,24,63,2767547.39,2,5,5,12,0,Champions,West,Bronze,39
+CUST00901,8,52,1549432.8699999999,4,4,3,11,0,Champions,East,Gold,21
+CUST00902,11,51,1056158.91,3,3,1,7,2,Loyal Customers,North,Gold,22
+CUST00903,6,59,2176432.69,4,5,5,14,0,Champions,South,Bronze,54
+CUST00904,6,58,1260085.93,4,5,2,11,0,Champions,Central,Bronze,58
+CUST00905,31,58,2006085.26,1,5,5,11,0,Champions,North,Bronze,66
+CUST00906,9,50,2366127.21,4,3,5,12,0,Champions,West,Bronze,30
+CUST00907,1,48,1803494.03,5,2,4,11,0,Champions,West,Silver,51
+CUST00908,7,54,1998179.23,4,4,5,13,0,Champions,South,Bronze,62
+CUST00909,13,42,1342446.69,3,1,3,7,2,Loyal Customers,South,Platinum,39
+CUST00910,4,65,2457667.33,5,5,5,15,0,Champions,Central,Bronze,40
+CUST00911,17,49,1339440.01,2,3,3,8,2,Loyal Customers,Central,Silver,68
+CUST00912,24,47,1182508.35,2,2,2,6,2,Loyal Customers,South,Gold,20
+CUST00913,12,45,1697257.2,3,2,4,9,2,Loyal Customers,South,Bronze,59
+CUST00914,5,57,1715117.64,4,5,4,13,0,Champions,West,Bronze,51
+CUST00915,6,70,1364298.3699999999,4,5,3,12,0,Champions,South,Bronze,49
+CUST00916,15,49,1512493.8900000001,2,3,3,8,2,Loyal Customers,East,Bronze,62
+CUST00917,11,53,1641140.3,3,4,4,11,0,Champions,North,Platinum,68
+CUST00918,2,67,2274327.06,5,5,5,15,0,Champions,South,Gold,66
+CUST00919,12,50,1634130.07,3,3,4,10,0,Champions,Central,Gold,38
+CUST00920,17,46,988508.8099999999,2,2,1,5,2,Loyal Customers,East,Gold,63
+CUST00921,15,44,1949328.8599999999,2,1,5,8,2,Loyal Customers,Central,Bronze,61
+CUST00922,7,52,2134591.0100000002,4,4,5,13,0,Champions,East,Gold,38
+CUST00923,4,57,1828358.87,5,5,4,14,0,Champions,South,Platinum,61
+CUST00924,11,63,1503867.35,3,5,3,11,0,Champions,North,Bronze,28
+CUST00925,33,53,1714247.46,1,4,4,9,1,Potential Loyalists,Central,Bronze,56
+CUST00926,4,51,1963684.78,5,3,5,13,0,Champions,East,Silver,21
+CUST00927,3,49,1285281.83,5,3,2,10,2,Loyal Customers,West,Bronze,68
+CUST00928,6,56,1439756.49,4,5,3,12,0,Champions,South,Bronze,18
+CUST00929,4,45,1970583.54,5,2,5,12,0,Champions,North,Gold,45
+CUST00930,17,43,939582.97,2,1,1,4,2,Loyal Customers,South,Gold,41
+CUST00931,10,48,825253.5,3,2,1,6,2,Loyal Customers,West,Bronze,52
+CUST00932,3,40,1436214.5,5,1,3,9,2,Loyal Customers,North,Bronze,30
+CUST00933,43,63,1640741.64,1,5,4,10,1,Potential Loyalists,West,Gold,64
+CUST00934,10,55,1395074.81,3,4,3,10,0,Champions,South,Silver,51
+CUST00935,14,54,1143695.06,3,4,2,9,2,Loyal Customers,East,Bronze,28
+CUST00936,30,56,1798044.85,1,5,4,10,0,Champions,South,Silver,53
+CUST00937,10,46,1455615.72,3,2,3,8,2,Loyal Customers,South,Gold,68
+CUST00938,7,50,1794501.68,4,3,4,11,0,Champions,South,Gold,34
+CUST00939,12,66,1966171.16,3,5,5,13,0,Champions,Central,Bronze,52
+CUST00940,8,46,1175357.17,4,2,2,8,2,Loyal Customers,West,Bronze,35
+CUST00941,10,46,1600453.8800000001,3,2,4,9,2,Loyal Customers,West,Gold,57
+CUST00942,1,44,1716857.74,5,1,4,10,2,Loyal Customers,West,Bronze,39
+CUST00943,10,53,1521644.68,3,4,3,10,0,Champions,Central,Silver,41
+CUST00944,7,40,1327395.8,4,1,2,7,2,Loyal Customers,East,Bronze,36
+CUST00945,20,52,1761521.01,2,4,4,10,0,Champions,South,Bronze,54
+CUST00946,3,57,2679331.25,5,5,5,15,0,Champions,East,Bronze,56
+CUST00947,39,54,1485346.75,1,4,3,8,1,Potential Loyalists,Central,Bronze,38
+CUST00948,15,53,1880924.66,2,4,5,11,0,Champions,West,Gold,25
+CUST00949,49,47,2030617.33,1,2,5,8,1,Potential Loyalists,South,Bronze,45
+CUST00950,1,55,1589834.82,5,4,4,13,0,Champions,North,Gold,22
+CUST00951,8,54,1643882.1300000001,4,4,4,12,0,Champions,North,Gold,34
+CUST00952,19,43,961241.9899999999,2,1,1,4,2,Loyal Customers,East,Bronze,54
+CUST00953,13,51,1803525.27,3,3,4,10,0,Champions,West,Silver,53
+CUST00954,20,47,2127303.47,2,2,5,9,0,Champions,North,Bronze,36
+CUST00955,17,51,1277996.32,2,3,2,7,2,Loyal Customers,East,Silver,44
+CUST00956,9,45,1710957.8800000001,4,2,4,10,2,Loyal Customers,Central,Silver,51
+CUST00957,1,56,1397025.3800000001,5,5,3,13,0,Champions,East,Bronze,28
+CUST00958,19,51,1533468.29,2,3,3,8,0,Champions,East,Bronze,62
+CUST00959,15,44,1744182.6099999999,2,1,4,7,2,Loyal Customers,East,Silver,64
+CUST00960,10,49,1448449.12,3,3,3,9,2,Loyal Customers,South,Gold,29
+CUST00961,3,39,1152557.96,5,1,2,8,2,Loyal Customers,East,Bronze,38
+CUST00962,41,35,1536134.71,1,1,3,5,1,Potential Loyalists,East,Silver,28
+CUST00963,18,45,846056.42,2,2,1,5,2,Loyal Customers,South,Bronze,56
+CUST00964,19,48,1076355.74,2,2,1,5,2,Loyal Customers,South,Gold,45
+CUST00965,9,53,1426191.2,4,4,3,11,0,Champions,Central,Bronze,22
+CUST00966,10,43,1845575.97,3,1,4,8,2,Loyal Customers,West,Silver,34
+CUST00967,45,53,2245837.06,1,4,5,10,1,Potential Loyalists,North,Bronze,37
+CUST00968,2,47,1105434.46,5,2,2,9,2,Loyal Customers,North,Silver,58
+CUST00969,11,46,1064899.39,3,2,1,6,2,Loyal Customers,East,Gold,63
+CUST00970,10,55,828301.01,3,4,1,8,2,Loyal Customers,Central,Silver,29
+CUST00971,33,48,1358908.52,1,2,3,6,1,Potential Loyalists,East,Silver,23
+CUST00972,8,50,1476322.1300000001,4,3,3,10,2,Loyal Customers,North,Silver,34
+CUST00973,13,54,1500891.56,3,4,3,10,0,Champions,South,Gold,68
+CUST00974,3,46,692788.87,5,2,1,8,2,Loyal Customers,West,Silver,36
+CUST00975,62,46,1784671.1300000001,1,2,4,7,1,Potential Loyalists,Central,Gold,43
+CUST00976,4,50,1282138.2,5,3,2,10,2,Loyal Customers,South,Silver,65
+CUST00977,32,44,1037328.82,1,1,1,3,1,Potential Loyalists,West,Silver,61
+CUST00978,27,50,1314390.33,1,3,2,6,2,Loyal Customers,Central,Bronze,61
+CUST00979,11,57,2242088.06,3,5,5,13,0,Champions,Central,Silver,69
+CUST00980,4,52,1431151.83,5,4,3,12,2,Loyal Customers,North,Bronze,49
+CUST00981,21,58,1410901.76,2,5,3,10,0,Champions,South,Gold,23
+CUST00982,39,47,907171.52,1,2,1,4,1,Potential Loyalists,Central,Silver,53
+CUST00983,14,54,1789589.1,3,4,4,11,0,Champions,Central,Platinum,55
+CUST00984,2,42,1521543.99,5,1,3,9,2,Loyal Customers,West,Bronze,28
+CUST00985,2,49,1005214.9400000001,5,3,1,9,2,Loyal Customers,North,Bronze,50
+CUST00986,29,49,2064069.69,1,3,5,9,0,Champions,East,Gold,41
+CUST00987,9,46,1657739.6,4,2,4,10,2,Loyal Customers,North,Bronze,40
+CUST00988,3,48,1339288.81,5,2,3,10,2,Loyal Customers,East,Bronze,32
+CUST00989,28,47,857707.28,1,2,1,4,2,Loyal Customers,South,Gold,44
+CUST00990,1,56,1689791.36,5,5,4,14,0,Champions,South,Silver,28
+CUST00991,1,40,1080297.36,5,1,1,7,2,Loyal Customers,Central,Bronze,68
+CUST00992,2,55,1532009.96,5,4,3,12,0,Champions,South,Gold,67
+CUST00993,17,57,1383195.49,2,5,3,10,0,Champions,Central,Bronze,34
+CUST00994,21,50,1647440.16,2,3,4,9,0,Champions,North,Gold,68
+CUST00995,12,44,1679954.32,3,1,4,8,2,Loyal Customers,South,Bronze,31
+CUST00996,3,44,1398864.73,5,1,3,9,2,Loyal Customers,North,Silver,44
+CUST00997,22,43,595189.69,2,1,1,4,2,Loyal Customers,North,Bronze,35
+CUST00998,23,48,1424059.3499999999,2,2,3,7,2,Loyal Customers,South,Silver,45
+CUST00999,4,50,1517113.52,5,3,3,11,2,Loyal Customers,North,Bronze,68
+CUST01000,29,41,1910654.73,1,1,5,7,1,Potential Loyalists,South,Gold,64
+CUST01001,7,48,1039326.05,4,2,1,7,2,Loyal Customers,South,Bronze,64
+CUST01002,2,49,2442324.75,5,3,5,13,0,Champions,South,Bronze,21
+CUST01003,3,49,1269867.18,5,3,2,10,2,Loyal Customers,East,Silver,24
+CUST01004,3,48,1680663.63,5,2,4,11,2,Loyal Customers,North,Bronze,62
+CUST01005,21,44,1817168.31,2,1,4,7,2,Loyal Customers,West,Bronze,52
+CUST01006,3,51,1415114.05,5,3,3,11,2,Loyal Customers,South,Bronze,65
+CUST01007,33,46,855319.1,1,2,1,4,1,Potential Loyalists,North,Bronze,26
+CUST01008,5,56,1814126.49,4,5,4,13,0,Champions,Central,Bronze,25
+CUST01009,29,51,1163140.95,1,3,2,6,1,Potential Loyalists,South,Bronze,69
+CUST01010,5,47,1249307.29,4,2,2,8,2,Loyal Customers,South,Bronze,62
+CUST01011,9,59,1309411.8,4,5,2,11,0,Champions,West,Silver,34
+CUST01012,4,58,1540061.16,5,5,3,13,0,Champions,East,Silver,34
+CUST01013,2,48,1347133.07,5,2,3,10,2,Loyal Customers,East,Bronze,66
+CUST01014,31,61,1813879.37,1,5,4,10,0,Champions,South,Platinum,50
+CUST01015,17,40,789539.69,2,1,1,4,2,Loyal Customers,North,Gold,49
+CUST01016,25,37,508136.52,2,1,1,4,2,Loyal Customers,Central,Bronze,25
+CUST01017,4,60,1729643.54,5,5,4,14,0,Champions,Central,Bronze,36
+CUST01018,15,45,945260.37,2,2,1,5,2,Loyal Customers,North,Gold,55
+CUST01019,4,45,1621292.69,5,2,4,11,2,Loyal Customers,South,Bronze,20
+CUST01020,61,46,1059929.03,1,2,1,4,1,Potential Loyalists,Central,Bronze,22
+CUST01021,10,47,1088069.21,3,2,2,7,2,Loyal Customers,East,Bronze,30
+CUST01022,10,41,1111324.04,3,1,2,6,2,Loyal Customers,North,Silver,64
+CUST01023,6,53,2216712.66,4,4,5,13,0,Champions,West,Bronze,63
+CUST01024,17,54,1209522.75,2,4,2,8,2,Loyal Customers,South,Silver,48
+CUST01025,2,44,1137291.51,5,1,2,8,2,Loyal Customers,North,Silver,33
+CUST01026,13,65,1808382.25,3,5,4,12,0,Champions,Central,Silver,67
+CUST01027,4,62,2598091.38,5,5,5,15,0,Champions,South,Gold,49
+CUST01028,24,45,1331151.93,2,2,2,6,2,Loyal Customers,East,Bronze,39
+CUST01029,2,40,1039875.01,5,1,1,7,2,Loyal Customers,South,Silver,46
+CUST01030,2,51,1242728.3,5,3,2,10,2,Loyal Customers,South,Bronze,39
+CUST01031,24,45,1075097.35,2,2,1,5,2,Loyal Customers,East,Bronze,60
+CUST01032,4,38,399505.03,5,1,1,7,2,Loyal Customers,East,Bronze,20
+CUST01033,7,43,1341166.2,4,1,3,8,2,Loyal Customers,South,Bronze,27
+CUST01034,40,50,1732590.01,1,3,4,8,1,Potential Loyalists,East,Bronze,59
+CUST01035,7,48,1489238.14,4,2,3,9,2,Loyal Customers,North,Bronze,38
+CUST01036,29,39,1055625.35,1,1,1,3,2,Loyal Customers,East,Bronze,33
+CUST01037,4,52,1469788.43,5,4,3,12,0,Champions,East,Silver,29
+CUST01038,15,52,1537050.44,2,4,3,9,0,Champions,South,Bronze,19
+CUST01039,14,71,2114684.67,3,5,5,13,0,Champions,North,Silver,58
+CUST01040,9,58,1837033.84,4,5,4,13,0,Champions,West,Bronze,41
+CUST01041,18,53,1502841.0799999998,2,4,3,9,0,Champions,West,Bronze,52
+CUST01042,2,59,1920366.9000000001,5,5,5,15,0,Champions,Central,Bronze,47
+CUST01043,1,71,2181015.83,5,5,5,15,0,Champions,East,Bronze,47
+CUST01044,30,35,958276.28,1,1,1,3,2,Loyal Customers,East,Silver,64
+CUST01045,7,55,2068470.92,4,4,5,13,0,Champions,North,Bronze,52
+CUST01046,15,50,996798.7,2,3,1,6,2,Loyal Customers,West,Platinum,36
+CUST01047,30,38,1200849.7,1,1,2,4,2,Loyal Customers,Central,Platinum,67
+CUST01048,32,57,1508733.9,1,5,3,9,1,Potential Loyalists,North,Bronze,25
+CUST01049,49,48,1798589.62,1,2,4,7,1,Potential Loyalists,East,Silver,43
+CUST01050,14,44,870782.3099999999,3,1,1,5,2,Loyal Customers,West,Bronze,66
+CUST01051,25,44,1292234.23,2,1,2,5,2,Loyal Customers,Central,Silver,57
+CUST01052,15,48,1578354.6,2,2,3,7,2,Loyal Customers,South,Silver,24
+CUST01053,9,40,709350.26,4,1,1,6,2,Loyal Customers,West,Bronze,47
+CUST01054,39,55,1293690.6199999999,1,4,2,7,1,Potential Loyalists,Central,Bronze,24
+CUST01055,4,43,1301455.42,5,1,2,8,2,Loyal Customers,North,Bronze,20
+CUST01056,5,46,1353775.08,4,2,3,9,2,Loyal Customers,South,Bronze,18
+CUST01057,8,50,1035279.12,4,3,1,8,2,Loyal Customers,Central,Silver,53
+CUST01058,12,57,1071329.51,3,5,1,9,2,Loyal Customers,Central,Bronze,42
+CUST01059,5,58,1992540.23,4,5,5,14,0,Champions,East,Bronze,54
+CUST01060,18,52,1541053.18,2,4,3,9,0,Champions,West,Bronze,18
+CUST01061,25,51,1460916.4300000002,2,3,3,8,2,Loyal Customers,East,Silver,32
+CUST01062,13,49,2536079.19,3,3,5,11,0,Champions,South,Bronze,54
+CUST01063,4,39,1208822.79,5,1,2,8,2,Loyal Customers,Central,Silver,30
+CUST01064,10,42,1694472.8,3,1,4,8,2,Loyal Customers,East,Silver,57
+CUST01065,12,40,1855259.44,3,1,4,8,2,Loyal Customers,West,Silver,25
+CUST01066,1,57,2199720.7800000003,5,5,5,15,0,Champions,South,Silver,22
+CUST01067,17,53,1883706.8599999999,2,4,5,11,0,Champions,North,Bronze,26
+CUST01068,2,49,2169557.1,5,3,5,13,0,Champions,East,Bronze,18
+CUST01069,20,55,1684269.91,2,4,4,10,0,Champions,South,Silver,53
+CUST01070,24,41,1323501.1,2,1,2,5,2,Loyal Customers,North,Platinum,52
+CUST01071,6,54,2217937.29,4,4,5,13,0,Champions,East,Silver,19
+CUST01072,16,55,1612012.59,2,4,4,10,0,Champions,South,Bronze,57
+CUST01073,23,61,1597129.3900000001,2,5,4,11,0,Champions,South,Bronze,40
+CUST01074,15,48,889485.8300000001,2,2,1,5,2,Loyal Customers,East,Platinum,26
+CUST01075,22,50,1764042.37,2,3,4,9,0,Champions,South,Bronze,51
+CUST01076,41,40,960112.06,1,1,1,3,1,Potential Loyalists,Central,Bronze,63
+CUST01077,31,52,2119051.5100000002,1,4,5,10,0,Champions,East,Bronze,31
+CUST01078,4,53,624950.52,5,4,1,10,2,Loyal Customers,South,Platinum,21
+CUST01079,3,46,1525697.21,5,2,3,10,2,Loyal Customers,North,Bronze,47
+CUST01080,28,54,2246296.69,1,4,5,10,0,Champions,North,Bronze,48
+CUST01081,19,50,1304068.89,2,3,2,7,2,Loyal Customers,Central,Silver,55
+CUST01082,13,42,977446.15,3,1,1,5,2,Loyal Customers,East,Bronze,28
+CUST01083,20,40,900519.08,2,1,1,4,2,Loyal Customers,South,Gold,52
+CUST01084,6,55,1186649.78,4,4,2,10,2,Loyal Customers,South,Silver,25
+CUST01085,3,40,1653765.21,5,1,4,10,2,Loyal Customers,North,Bronze,20
+CUST01086,2,41,798088.0,5,1,1,7,2,Loyal Customers,Central,Gold,31
+CUST01087,19,41,940585.91,2,1,1,4,2,Loyal Customers,North,Platinum,30
+CUST01088,1,55,1278931.92,5,4,2,11,0,Champions,North,Bronze,62
+CUST01089,40,60,2083491.1500000001,1,5,5,11,0,Champions,Central,Bronze,49
+CUST01090,9,43,1096651.52,4,1,2,7,2,Loyal Customers,East,Gold,51
+CUST01091,41,37,1699887.41,1,1,4,6,1,Potential Loyalists,South,Bronze,62
+CUST01092,22,58,1810320.58,2,5,4,11,0,Champions,East,Gold,36
+CUST01093,4,52,760712.25,5,4,1,10,2,Loyal Customers,West,Gold,55
+CUST01094,25,36,1351019.92,2,1,3,6,2,Loyal Customers,West,Bronze,33
+CUST01095,6,55,1741913.91,4,4,4,12,0,Champions,West,Platinum,19
+CUST01096,2,52,1426772.75,5,4,3,12,2,Loyal Customers,Central,Bronze,57
+CUST01097,8,58,2232813.69,4,5,5,14,0,Champions,North,Silver,34
+CUST01098,14,62,2095936.38,3,5,5,13,0,Champions,East,Bronze,51
+CUST01099,11,71,2769383.04,3,5,5,13,0,Champions,South,Gold,59
+CUST01100,2,43,753374.03,5,1,1,7,2,Loyal Customers,West,Silver,33
+CUST01101,6,42,1132018.89,4,1,2,7,2,Loyal Customers,East,Silver,55
+CUST01102,11,55,1233020.73,3,4,2,9,2,Loyal Customers,West,Gold,19
+CUST01103,13,62,1777116.5899999999,3,5,4,12,0,Champions,West,Silver,19
+CUST01104,1,51,1844874.77,5,3,4,12,0,Champions,South,Bronze,43
+CUST01105,5,64,2982183.87,4,5,5,14,0,Champions,Central,Gold,30
+CUST01106,11,56,1147802.17,3,5,2,10,2,Loyal Customers,North,Silver,64
+CUST01107,5,45,693160.26,4,2,1,7,2,Loyal Customers,Central,Gold,48
+CUST01108,18,47,1762172.81,2,2,4,8,2,Loyal Customers,East,Gold,51
+CUST01109,12,45,1101412.66,3,2,2,7,2,Loyal Customers,Central,Bronze,56
+CUST01110,10,47,934372.6900000001,3,2,1,6,2,Loyal Customers,East,Bronze,20
+CUST01111,5,47,1089310.32,4,2,2,8,2,Loyal Customers,East,Bronze,25
+CUST01112,2,41,866740.54,5,1,1,7,2,Loyal Customers,North,Silver,40
+CUST01113,19,52,1166564.04,2,4,2,8,2,Loyal Customers,South,Bronze,31
+CUST01114,31,37,861477.22,1,1,1,3,2,Loyal Customers,North,Silver,44
+CUST01115,190,43,1527880.0,1,1,3,5,1,Potential Loyalists,Central,Bronze,46
+CUST01116,35,62,1661138.1199999999,1,5,4,10,0,Champions,East,Bronze,56
+CUST01117,5,51,1943068.07,4,3,5,12,0,Champions,West,Bronze,56
+CUST01118,1,52,1154077.89,5,4,2,11,2,Loyal Customers,West,Bronze,18
+CUST01119,21,44,593376.92,2,1,1,4,2,Loyal Customers,East,Silver,34
+CUST01120,7,43,1273838.43,4,1,2,7,2,Loyal Customers,North,Bronze,58
+CUST01121,1,49,900951.47,5,3,1,9,2,Loyal Customers,South,Bronze,47
+CUST01122,17,53,1334538.81,2,4,2,8,2,Loyal Customers,North,Bronze,30
+CUST01123,3,50,1425644.09,5,3,3,11,2,Loyal Customers,East,Silver,38
+CUST01124,6,63,1458152.06,4,5,3,12,0,Champions,East,Gold,36
+CUST01125,13,65,1831292.7,3,5,4,12,0,Champions,South,Bronze,36
+CUST01126,2,50,887829.44,5,3,1,9,2,Loyal Customers,Central,Silver,42
+CUST01127,9,48,690715.41,4,2,1,7,2,Loyal Customers,Central,Bronze,39
+CUST01128,12,54,1546481.01,3,4,3,10,0,Champions,South,Bronze,48
+CUST01129,3,48,1269464.59,5,2,2,9,2,Loyal Customers,Central,Silver,34
+CUST01130,22,60,2214748.56,2,5,5,12,0,Champions,West,Bronze,40
+CUST01131,23,48,1578952.94,2,2,3,7,2,Loyal Customers,Central,Silver,49
+CUST01132,2,54,1960888.6199999999,5,4,5,14,0,Champions,Central,Bronze,27
+CUST01133,28,51,2466476.58,1,3,5,9,0,Champions,Central,Platinum,27
+CUST01134,15,51,1425104.25,2,3,3,8,2,Loyal Customers,West,Bronze,53
+CUST01135,14,44,1146278.97,3,1,2,6,2,Loyal Customers,Central,Silver,25
+CUST01136,13,58,1782148.93,3,5,4,12,0,Champions,West,Gold,69
+CUST01137,11,62,1759219.34,3,5,4,12,0,Champions,South,Bronze,37
+CUST01138,1,63,2187619.67,5,5,5,15,0,Champions,North,Bronze,49
+CUST01139,14,54,2126266.1,3,4,5,12,0,Champions,South,Bronze,67
+CUST01140,5,50,1611375.78,4,3,4,11,0,Champions,North,Silver,31
+CUST01141,7,59,1748437.19,4,5,4,13,0,Champions,South,Bronze,67
+CUST01142,13,60,1597652.24,3,5,4,12,0,Champions,North,Bronze,45
+CUST01143,40,59,1729610.97,1,5,4,10,1,Potential Loyalists,North,Silver,63
+CUST01144,38,40,1329553.46,1,1,2,4,1,Potential Loyalists,East,Bronze,69
+CUST01145,11,60,2623497.66,3,5,5,13,0,Champions,North,Silver,41
+CUST01146,11,68,1996135.6,3,5,5,13,0,Champions,North,Bronze,32
+CUST01147,4,57,2194364.24,5,5,5,15,0,Champions,East,Bronze,39
+CUST01148,7,51,1796590.2,4,3,4,11,0,Champions,Central,Silver,47
+CUST01149,18,54,1656695.27,2,4,4,10,0,Champions,Central,Silver,21
+CUST01150,31,47,1452990.67,1,2,3,6,1,Potential Loyalists,East,Bronze,30
+CUST01151,1,45,2186736.11,5,2,5,12,0,Champions,West,Bronze,40
+CUST01152,3,42,942846.89,5,1,1,7,2,Loyal Customers,North,Bronze,25
+CUST01153,12,59,3089356.38,3,5,5,13,0,Champions,North,Bronze,35
+CUST01154,25,54,1199224.47,2,4,2,8,2,Loyal Customers,East,Bronze,29
+CUST01155,1,68,1846985.6700000002,5,5,4,14,0,Champions,East,Bronze,48
+CUST01156,13,49,811636.74,3,3,1,7,2,Loyal Customers,West,Silver,31
+CUST01157,4,54,2286748.0500000003,5,4,5,14,0,Champions,Central,Silver,51
+CUST01158,35,53,1446928.41,1,4,3,8,1,Potential Loyalists,South,Bronze,35
+CUST01159,4,45,1526724.52,5,2,3,10,2,Loyal Customers,Central,Bronze,51
+CUST01160,41,41,1169314.42,1,1,2,4,1,Potential Loyalists,North,Bronze,28
+CUST01161,6,46,1455546.06,4,2,3,9,2,Loyal Customers,East,Silver,58
+CUST01162,5,36,1047823.13,4,1,1,6,2,Loyal Customers,West,Gold,29
+CUST01163,2,62,2075008.34,5,5,5,15,0,Champions,Central,Silver,66
+CUST01164,12,48,1045573.84,3,2,1,6,2,Loyal Customers,West,Silver,32
+CUST01165,4,36,1250845.66,5,1,2,8,2,Loyal Customers,Central,Gold,48
+CUST01166,16,47,1070386.39,2,2,1,5,2,Loyal Customers,North,Bronze,66
+CUST01167,4,46,1762963.25,5,2,4,11,2,Loyal Customers,South,Bronze,46
+CUST01168,23,53,1035744.74,2,4,1,7,2,Loyal Customers,West,Silver,43
+CUST01169,38,49,1620230.96,1,3,4,8,1,Potential Loyalists,West,Bronze,35
+CUST01170,15,55,1733293.3099999998,2,4,4,10,0,Champions,South,Silver,49
+CUST01171,2,53,1096818.13,5,4,2,11,2,Loyal Customers,West,Silver,39
+CUST01172,9,58,930705.74,4,5,1,10,2,Loyal Customers,West,Silver,55
+CUST01173,11,50,878543.67,3,3,1,7,2,Loyal Customers,Central,Bronze,34
+CUST01174,10,42,1197845.44,3,1,2,6,2,Loyal Customers,Central,Silver,40
+CUST01175,17,55,1791846.59,2,4,4,10,0,Champions,South,Silver,41
+CUST01176,16,46,1656061.56,2,2,4,8,2,Loyal Customers,North,Gold,67
+CUST01177,22,48,1755543.5999999999,2,2,4,8,0,Champions,West,Silver,25
+CUST01178,6,49,1346145.5,4,3,3,10,2,Loyal Customers,North,Platinum,58
+CUST01179,2,45,740567.72,5,2,1,8,2,Loyal Customers,South,Bronze,23
+CUST01180,2,45,1560624.1,5,2,3,10,2,Loyal Customers,South,Bronze,22
+CUST01181,36,49,1178151.19,1,3,2,6,1,Potential Loyalists,Central,Bronze,61
+CUST01182,3,46,844147.41,5,2,1,8,2,Loyal Customers,West,Bronze,46
+CUST01183,3,43,1447280.3,5,1,3,9,2,Loyal Customers,East,Gold,45
+CUST01184,13,55,1277767.29,3,4,2,9,0,Champions,South,Platinum,28
+CUST01185,24,56,1663329.33,2,5,4,11,0,Champions,West,Bronze,18
+CUST01186,2,44,794162.55,5,1,1,7,2,Loyal Customers,North,Bronze,60
+CUST01187,17,57,2267689.21,2,5,5,12,0,Champions,Central,Bronze,36
+CUST01188,39,65,2210539.1,1,5,5,11,0,Champions,North,Gold,26
+CUST01189,35,49,1306156.44,1,3,2,6,1,Potential Loyalists,South,Bronze,44
+CUST01190,23,52,1562344.9,2,4,3,9,0,Champions,South,Bronze,51
+CUST01191,7,51,1697931.8599999999,4,3,4,11,0,Champions,North,Bronze,61
+CUST01192,55,47,1587554.94,1,2,4,7,1,Potential Loyalists,South,Bronze,21
+CUST01193,8,60,1635244.58,4,5,4,13,0,Champions,West,Gold,53
+CUST01194,12,37,893245.68,3,1,1,5,2,Loyal Customers,South,Bronze,35
+CUST01195,4,38,1835569.11,5,1,4,10,2,Loyal Customers,Central,Bronze,32
+CUST01196,8,56,1951705.03,4,5,5,14,0,Champions,West,Bronze,68
+CUST01197,7,52,1203119.35,4,4,2,10,2,Loyal Customers,East,Bronze,30
+CUST01198,15,53,1779143.26,2,4,4,10,0,Champions,South,Silver,36
+CUST01199,12,55,1627905.25,3,4,4,11,0,Champions,South,Bronze,66
+CUST01200,8,67,2365718.92,4,5,5,14,0,Champions,Central,Bronze,23
+CUST01201,8,56,1703571.5,4,5,4,13,0,Champions,Central,Gold,65
+CUST01202,17,58,1362767.72,2,5,3,10,0,Champions,North,Bronze,29
+CUST01203,7,48,2566272.18,4,2,5,11,0,Champions,North,Silver,68
+CUST01204,8,43,1497867.04,4,1,3,8,2,Loyal Customers,North,Bronze,54
+CUST01205,1,52,2017961.2,5,4,5,14,0,Champions,Central,Bronze,34
+CUST01206,3,52,926542.4,5,4,1,10,2,Loyal Customers,North,Silver,40
+CUST01207,12,49,553850.98,3,3,1,7,2,Loyal Customers,North,Gold,43
+CUST01208,5,49,1554362.55,4,3,3,10,2,Loyal Customers,East,Silver,46
+CUST01209,17,53,1031656.87,2,4,1,7,2,Loyal Customers,North,Bronze,50
+CUST01210,3,52,1039358.97,5,4,1,10,2,Loyal Customers,South,Bronze,44
+CUST01211,24,60,1878048.63,2,5,5,12,0,Champions,Central,Bronze,42
+CUST01212,14,55,1829568.43,3,4,4,11,0,Champions,West,Silver,27
+CUST01213,12,44,964954.56,3,1,1,5,2,Loyal Customers,East,Silver,64
+CUST01214,28,66,1137867.27,1,5,2,8,0,Champions,Central,Bronze,40
+CUST01215,8,37,1087722.92,4,1,2,7,2,Loyal Customers,Central,Silver,38
+CUST01216,2,61,1037762.81,5,5,1,11,0,Champions,South,Silver,38
+CUST01217,4,52,1317620.67,5,4,2,11,2,Loyal Customers,North,Bronze,60
+CUST01218,4,49,1682631.39,5,3,4,12,0,Champions,South,Silver,30
+CUST01219,2,51,1096054.8,5,3,2,10,2,Loyal Customers,North,Bronze,54
+CUST01220,17,43,830375.67,2,1,1,4,2,Loyal Customers,North,Bronze,50
+CUST01221,1,38,751320.39,5,1,1,7,2,Loyal Customers,Central,Platinum,41
+CUST01222,11,47,1885533.25,3,2,5,10,0,Champions,North,Bronze,61
+CUST01223,6,54,2492016.6999999997,4,4,5,13,0,Champions,East,Bronze,28
+CUST01224,2,42,2066752.29,5,1,5,11,2,Loyal Customers,East,Silver,34
+CUST01225,34,48,1620447.3,1,2,4,7,1,Potential Loyalists,East,Platinum,21
+CUST01226,28,54,1711382.62,1,4,4,9,0,Champions,Central,Platinum,64
+CUST01227,4,57,1596877.35,5,5,4,14,0,Champions,South,Silver,42
+CUST01228,10,53,1188616.69,3,4,2,9,2,Loyal Customers,West,Bronze,47
+CUST01229,8,53,816148.13,4,4,1,9,2,Loyal Customers,North,Gold,26
+CUST01230,59,46,1705588.56,1,2,4,7,1,Potential Loyalists,West,Silver,38
+CUST01231,17,40,1338408.44,2,1,3,6,2,Loyal Customers,South,Bronze,37
+CUST01232,1,49,1910358.27,5,3,5,13,0,Champions,South,Gold,36
+CUST01233,11,42,1217701.6500000001,3,1,2,6,2,Loyal Customers,Central,Bronze,36
+CUST01234,4,52,1810212.21,5,4,4,13,0,Champions,East,Bronze,29
+CUST01235,44,49,1288860.01,1,3,2,6,1,Potential Loyalists,East,Gold,54
+CUST01236,34,42,551239.1,1,1,1,3,2,Loyal Customers,South,Silver,59
+CUST01237,35,62,2512827.31,1,5,5,11,0,Champions,Central,Bronze,34
+CUST01238,3,50,1351140.1300000001,5,3,3,11,2,Loyal Customers,Central,Bronze,54
+CUST01239,16,42,1470828.45,2,1,3,6,2,Loyal Customers,North,Silver,65
+CUST01240,17,44,1238870.5999999999,2,1,2,5,2,Loyal Customers,East,Bronze,56
+CUST01241,4,58,1898700.1,5,5,5,15,0,Champions,South,Bronze,45
+CUST01242,4,50,994300.67,5,3,1,9,2,Loyal Customers,West,Silver,58
+CUST01243,4,51,1657168.73,5,3,4,12,0,Champions,East,Gold,52
+CUST01244,3,58,2066501.56,5,5,5,15,0,Champions,North,Silver,64
+CUST01245,44,58,1842107.21,1,5,4,10,1,Potential Loyalists,Central,Silver,65
+CUST01246,4,60,2135346.05,5,5,5,15,0,Champions,South,Silver,35
+CUST01247,13,49,1094286.75,3,3,2,8,2,Loyal Customers,East,Silver,31
+CUST01248,7,58,1537026.93,4,5,3,12,0,Champions,West,Bronze,52
+CUST01249,5,37,945892.0,4,1,1,6,2,Loyal Customers,North,Gold,61
+CUST01250,5,42,1285540.96,4,1,2,7,2,Loyal Customers,North,Bronze,58
+CUST01251,11,57,1430953.2,3,5,3,11,0,Champions,East,Bronze,24
+CUST01252,2,68,2436097.66,5,5,5,15,0,Champions,West,Bronze,58
+CUST01253,5,51,1287437.6300000001,4,3,2,9,2,Loyal Customers,North,Silver,30
+CUST01254,16,40,1026135.08,2,1,1,4,2,Loyal Customers,South,Bronze,35
+CUST01255,12,35,1208508.8,3,1,2,6,2,Loyal Customers,North,Bronze,54
+CUST01256,40,59,1667522.3800000001,1,5,4,10,1,Potential Loyalists,West,Silver,30
+CUST01257,1,52,1402168.15,5,4,3,12,2,Loyal Customers,Central,Gold,53
+CUST01258,64,48,2385667.67,1,2,5,8,1,Potential Loyalists,Central,Silver,48
+CUST01259,30,46,2257032.85,1,2,5,8,1,Potential Loyalists,East,Bronze,19
+CUST01260,35,49,1821783.34,1,3,4,8,1,Potential Loyalists,West,Bronze,33
+CUST01261,2,51,1639733.43,5,3,4,12,0,Champions,North,Silver,26
+CUST01262,6,46,1314564.24,4,2,2,8,2,Loyal Customers,North,Bronze,26
+CUST01263,18,44,1074333.79,2,1,1,4,2,Loyal Customers,Central,Silver,55
+CUST01264,23,53,1948900.02,2,4,5,11,0,Champions,Central,Bronze,28
+CUST01265,12,36,1649492.01,3,1,4,8,2,Loyal Customers,South,Gold,39
+CUST01266,59,50,1677503.87,1,3,4,8,1,Potential Loyalists,Central,Bronze,50
+CUST01267,18,60,1466744.75,2,5,3,10,0,Champions,South,Bronze,53
+CUST01268,16,45,970279.1900000001,2,2,1,5,2,Loyal Customers,North,Gold,62
+CUST01269,29,52,1375567.65,1,4,3,8,1,Potential Loyalists,South,Bronze,40
+CUST01270,43,60,1793023.9,1,5,4,10,1,Potential Loyalists,South,Bronze,62
+CUST01271,17,59,2248617.23,2,5,5,12,0,Champions,East,Gold,62
+CUST01272,26,37,1081829.3800000001,1,1,1,3,2,Loyal Customers,Central,Bronze,51
+CUST01273,6,56,2185713.79,4,5,5,14,0,Champions,South,Bronze,26
+CUST01274,10,38,817873.02,3,1,1,5,2,Loyal Customers,North,Bronze,41
+CUST01275,18,47,911204.58,2,2,1,5,2,Loyal Customers,West,Bronze,25
+CUST01276,2,52,1366522.78,5,4,3,12,2,Loyal Customers,South,Bronze,24
+CUST01277,12,37,2026918.32,3,1,5,9,2,Loyal Customers,Central,Silver,53
+CUST01278,39,43,1541286.25,1,1,3,5,1,Potential Loyalists,East,Silver,35
+CUST01279,9,53,1612803.5,4,4,4,12,0,Champions,North,Bronze,20
+CUST01280,28,56,1401072.64,1,5,3,9,0,Champions,East,Bronze,45
+CUST01281,29,26,643855.54,1,1,1,3,2,Loyal Customers,West,Gold,23
+CUST01282,4,41,1944103.1700000002,5,1,5,11,2,Loyal Customers,South,Platinum,61
+CUST01283,7,45,1022226.22,4,2,1,7,2,Loyal Customers,South,Bronze,61
+CUST01284,11,47,1406212.8,3,2,3,8,2,Loyal Customers,Central,Gold,38
+CUST01285,11,49,1612085.1,3,3,4,10,2,Loyal Customers,South,Silver,45
+CUST01286,4,48,1681598.52,5,2,4,11,2,Loyal Customers,North,Bronze,57
+CUST01287,18,53,2445680.86,2,4,5,11,0,Champions,West,Bronze,18
+CUST01288,10,41,2337314.3600000003,3,1,5,9,0,Champions,East,Bronze,53
+CUST01289,44,57,2075907.5,1,5,5,11,1,Potential Loyalists,West,Gold,38
+CUST01290,31,51,1358526.87,1,3,3,7,1,Potential Loyalists,South,Silver,60
+CUST01291,68,50,1014108.35,1,3,1,5,1,Potential Loyalists,East,Silver,52
+CUST01292,5,51,777716.45,4,3,1,8,2,Loyal Customers,Central,Bronze,30
+CUST01293,5,55,1644695.27,4,4,4,12,0,Champions,West,Silver,66
+CUST01294,25,57,1972890.38,2,5,5,12,0,Champions,East,Silver,27
+CUST01295,38,53,2092136.5599999998,1,4,5,10,1,Potential Loyalists,East,Gold,61
+CUST01296,10,53,1150416.7,3,4,2,9,2,Loyal Customers,East,Bronze,64
+CUST01297,10,58,1623617.86,3,5,4,12,0,Champions,North,Silver,27
+CUST01298,1,42,1261666.08,5,1,2,8,2,Loyal Customers,West,Bronze,63
+CUST01299,11,53,1141546.39,3,4,2,9,2,Loyal Customers,East,Silver,30
+CUST01300,11,50,1446165.61,3,3,3,9,2,Loyal Customers,West,Silver,54
+CUST01301,11,56,1685975.9200000002,3,5,4,12,0,Champions,East,Bronze,55
+CUST01302,4,39,1379940.94,5,1,3,9,2,Loyal Customers,Central,Silver,41
+CUST01303,7,44,1395851.66,4,1,3,8,2,Loyal Customers,Central,Bronze,19
+CUST01304,37,50,1176987.63,1,3,2,6,1,Potential Loyalists,Central,Gold,39
+CUST01305,7,63,1710074.6199999999,4,5,4,13,0,Champions,South,Bronze,34
+CUST01306,10,46,1126525.95,3,2,2,7,2,Loyal Customers,East,Silver,53
+CUST01307,1,46,1022854.69,5,2,1,8,2,Loyal Customers,South,Gold,31
+CUST01308,11,66,1709070.6,3,5,4,12,0,Champions,West,Bronze,27
+CUST01309,9,51,1129460.79,4,3,2,9,2,Loyal Customers,South,Silver,52
+CUST01310,1,45,1706521.42,5,2,4,11,2,Loyal Customers,West,Bronze,42
+CUST01311,17,48,864359.96,2,2,1,5,2,Loyal Customers,West,Bronze,20
+CUST01312,68,57,2080674.07,1,5,5,11,1,Potential Loyalists,West,Silver,64
+CUST01313,1,48,2240871.81,5,2,5,12,0,Champions,South,Silver,55
+CUST01314,48,47,1424899.26,1,2,3,6,1,Potential Loyalists,East,Gold,34
+CUST01315,2,38,1306083.3800000001,5,1,2,8,2,Loyal Customers,South,Gold,29
+CUST01316,40,44,1259401.31,1,1,2,4,1,Potential Loyalists,East,Silver,69
+CUST01317,11,48,1486983.78,3,2,3,8,2,Loyal Customers,East,Silver,41
+CUST01318,17,47,2184306.3,2,2,5,9,0,Champions,West,Gold,46
+CUST01319,67,52,1812742.45,1,4,4,9,1,Potential Loyalists,South,Bronze,60
+CUST01320,16,55,1816415.1,2,4,4,10,0,Champions,East,Bronze,42
+CUST01321,20,52,1320175.1,2,4,2,8,2,Loyal Customers,Central,Bronze,53
+CUST01322,4,54,1564536.32,5,4,3,12,0,Champions,East,Gold,43
+CUST01323,4,55,1995176.93,5,4,5,14,0,Champions,Central,Silver,55
+CUST01324,43,51,1543716.27,1,3,3,7,1,Potential Loyalists,South,Silver,18
+CUST01325,10,46,1836869.6199999999,3,2,4,9,2,Loyal Customers,South,Bronze,37
+CUST01326,8,54,1997437.8900000001,4,4,5,13,0,Champions,South,Platinum,45
+CUST01327,15,44,1080384.65,2,1,1,4,2,Loyal Customers,East,Bronze,33
+CUST01328,2,64,1983006.89,5,5,5,15,0,Champions,North,Silver,64
+CUST01329,4,42,2103506.9699999997,5,1,5,11,2,Loyal Customers,East,Bronze,34
+CUST01330,10,41,2678862.63,3,1,5,9,0,Champions,East,Bronze,57
+CUST01331,31,54,1157752.18,1,4,2,7,1,Potential Loyalists,West,Silver,45
+CUST01332,39,53,1964180.8900000001,1,4,5,10,1,Potential Loyalists,West,Platinum,29
+CUST01333,9,42,1541315.36,4,1,3,8,2,Loyal Customers,East,Bronze,44
+CUST01334,12,63,1276710.11,3,5,2,10,0,Champions,Central,Bronze,59
+CUST01335,6,41,1444681.17,4,1,3,8,2,Loyal Customers,West,Bronze,64
+CUST01336,53,52,1138236.64,1,4,2,7,1,Potential Loyalists,East,Bronze,47
+CUST01337,9,43,808092.35,4,1,1,6,2,Loyal Customers,North,Bronze,58
+CUST01338,35,56,2269451.61,1,5,5,11,0,Champions,Central,Silver,51
+CUST01339,10,45,1447240.34,3,2,3,8,2,Loyal Customers,South,Gold,54
+CUST01340,2,50,2410868.88,5,3,5,13,0,Champions,East,Bronze,23
+CUST01341,6,47,1232852.99,4,2,2,8,2,Loyal Customers,East,Silver,24
+CUST01342,3,45,903452.51,5,2,1,8,2,Loyal Customers,Central,Bronze,49
+CUST01343,15,45,1522511.5999999999,2,2,3,7,2,Loyal Customers,West,Bronze,49
+CUST01344,20,61,1136633.47,2,5,2,9,0,Champions,West,Bronze,42
+CUST01345,2,49,1606680.48,5,3,4,12,2,Loyal Customers,West,Silver,50
+CUST01346,5,60,810152.37,4,5,1,10,2,Loyal Customers,South,Bronze,24
+CUST01347,45,45,1597319.65,1,2,4,7,1,Potential Loyalists,Central,Bronze,69
+CUST01348,3,62,2513445.48,5,5,5,15,0,Champions,Central,Bronze,29
+CUST01349,26,59,1342083.19,1,5,3,9,0,Champions,West,Bronze,33
+CUST01350,9,51,769130.34,4,3,1,8,2,Loyal Customers,West,Bronze,33
+CUST01351,49,52,1655196.78,1,4,4,9,1,Potential Loyalists,North,Gold,60
+CUST01352,46,39,1162100.15,1,1,2,4,1,Potential Loyalists,North,Silver,53
+CUST01353,18,45,1166929.03,2,2,2,6,2,Loyal Customers,East,Gold,30
+CUST01354,21,53,1188992.17,2,4,2,8,2,Loyal Customers,East,Bronze,24
+CUST01355,27,45,670232.66,1,2,1,4,2,Loyal Customers,Central,Bronze,53
+CUST01356,10,48,1231103.16,3,2,2,7,2,Loyal Customers,Central,Bronze,64
+CUST01357,9,48,1714788.15,4,2,4,10,2,Loyal Customers,South,Bronze,68
+CUST01358,7,46,857619.17,4,2,1,7,2,Loyal Customers,South,Silver,26
+CUST01359,4,57,2134130.4499999997,5,5,5,15,0,Champions,North,Bronze,49
+CUST01360,24,56,1763389.54,2,5,4,11,0,Champions,East,Bronze,28
+CUST01361,20,54,2070900.97,2,4,5,11,0,Champions,North,Silver,25
+CUST01362,13,49,1108109.74,3,3,2,8,2,Loyal Customers,North,Bronze,50
+CUST01363,31,39,1820308.92,1,1,4,6,1,Potential Loyalists,East,Platinum,40
+CUST01364,11,55,1345630.47,3,4,3,10,0,Champions,South,Bronze,42
+CUST01365,2,49,1451475.8900000001,5,3,3,11,2,Loyal Customers,East,Silver,25
+CUST01366,5,49,1361616.71,4,3,3,10,2,Loyal Customers,West,Bronze,62
+CUST01367,7,50,1442355.75,4,3,3,10,2,Loyal Customers,West,Platinum,39
+CUST01368,24,55,1239976.75,2,4,2,8,2,Loyal Customers,West,Bronze,21
+CUST01369,17,51,1470545.34,2,3,3,8,2,Loyal Customers,Central,Silver,57
+CUST01370,6,53,2303907.68,4,4,5,13,0,Champions,South,Bronze,20
+CUST01371,14,48,1187053.58,3,2,2,7,2,Loyal Customers,South,Silver,46
+CUST01372,12,48,1697756.87,3,2,4,9,2,Loyal Customers,Central,Bronze,58
+CUST01373,9,57,1485152.7,4,5,3,12,0,Champions,North,Bronze,46
+CUST01374,25,52,1378201.46,2,4,3,9,2,Loyal Customers,West,Gold,51
+CUST01375,19,51,1324492.63,2,3,2,7,2,Loyal Customers,West,Platinum,51
+CUST01376,21,53,1253011.89,2,4,2,8,2,Loyal Customers,North,Bronze,45
+CUST01377,29,48,1193751.69,1,2,2,5,1,Potential Loyalists,East,Gold,30
+CUST01378,29,37,672983.44,1,1,1,3,2,Loyal Customers,East,Bronze,32
+CUST01379,28,51,1359229.59,1,3,3,7,1,Potential Loyalists,South,Gold,40
+CUST01380,12,53,1772275.94,3,4,4,11,0,Champions,Central,Silver,61
+CUST01381,18,47,2358760.93,2,2,5,9,0,Champions,South,Bronze,43
+CUST01382,9,52,1575895.08,4,4,3,11,0,Champions,East,Gold,21
+CUST01383,12,49,1660929.97,3,3,4,10,0,Champions,North,Gold,43
+CUST01384,2,54,2200845.44,5,4,5,14,0,Champions,South,Bronze,57
+CUST01385,2,49,1055967.29,5,3,1,9,2,Loyal Customers,West,Silver,26
+CUST01386,23,55,1519565.51,2,4,3,9,0,Champions,West,Bronze,22
+CUST01387,16,48,1077035.74,2,2,1,5,2,Loyal Customers,North,Gold,49
+CUST01388,4,48,1669099.78,5,2,4,11,2,Loyal Customers,East,Silver,37
+CUST01389,2,53,1090347.78,5,4,2,11,2,Loyal Customers,West,Bronze,67
+CUST01390,5,37,642225.7,4,1,1,6,2,Loyal Customers,West,Silver,28
+CUST01391,5,51,1133944.8800000001,4,3,2,9,2,Loyal Customers,Central,Silver,32
+CUST01392,13,49,1855213.74,3,3,4,10,0,Champions,South,Silver,49
+CUST01393,16,47,1580576.35,2,2,3,7,2,Loyal Customers,East,Bronze,45
+CUST01394,16,56,2020873.62,2,5,5,12,0,Champions,South,Bronze,39
+CUST01395,39,36,820894.2200000001,1,1,1,3,1,Potential Loyalists,East,Silver,58
+CUST01396,6,51,563188.85,4,3,1,8,2,Loyal Customers,West,Bronze,34
+CUST01397,4,59,1901871.37,5,5,5,15,0,Champions,Central,Bronze,43
+CUST01398,4,57,1589787.04,5,5,4,14,0,Champions,South,Silver,61
+CUST01399,7,35,808900.65,4,1,1,6,2,Loyal Customers,West,Bronze,24
+CUST01400,1,41,1628131.21,5,1,4,10,2,Loyal Customers,East,Silver,59
+CUST01401,12,40,1242261.76,3,1,2,6,2,Loyal Customers,South,Silver,43
+CUST01402,3,56,1532738.33,5,5,3,13,0,Champions,South,Silver,42
+CUST01403,11,52,1540950.17,3,4,3,10,0,Champions,West,Bronze,27
+CUST01404,37,46,611334.28,1,2,1,4,1,Potential Loyalists,South,Bronze,62
+CUST01405,12,38,1248265.83,3,1,2,6,2,Loyal Customers,Central,Bronze,36
+CUST01406,8,45,1445931.92,4,2,3,9,2,Loyal Customers,Central,Gold,28
+CUST01407,11,53,1067718.9,3,4,1,8,2,Loyal Customers,West,Bronze,30
+CUST01408,36,47,1367095.6300000001,1,2,3,6,1,Potential Loyalists,East,Platinum,25
+CUST01409,24,46,951250.19,2,2,1,5,2,Loyal Customers,West,Silver,57
+CUST01410,21,43,938526.4400000001,2,1,1,4,2,Loyal Customers,Central,Gold,21
+CUST01411,6,50,1902386.08,4,3,5,12,0,Champions,North,Bronze,64
+CUST01412,10,47,1681173.8699999999,3,2,4,9,2,Loyal Customers,North,Bronze,48
+CUST01413,35,48,1251730.21,1,2,2,5,1,Potential Loyalists,South,Gold,45
+CUST01414,11,54,1027385.7,3,4,1,8,2,Loyal Customers,South,Bronze,28
+CUST01415,5,44,1941999.57,4,1,5,10,2,Loyal Customers,North,Bronze,60
+CUST01416,24,60,1713819.37,2,5,4,11,0,Champions,Central,Bronze,18
+CUST01417,8,44,779735.99,4,1,1,6,2,Loyal Customers,South,Platinum,66
+CUST01418,2,71,2344471.6,5,5,5,15,0,Champions,West,Silver,64
+CUST01419,20,42,1376610.32,2,1,3,6,2,Loyal Customers,West,Silver,69
+CUST01420,14,43,2012148.68,3,1,5,9,2,Loyal Customers,Central,Silver,55
+CUST01421,68,50,952078.8400000001,1,3,1,5,1,Potential Loyalists,South,Bronze,41
+CUST01422,16,50,1696744.77,2,3,4,9,0,Champions,West,Silver,64
+CUST01423,18,45,1305203.65,2,2,2,6,2,Loyal Customers,South,Bronze,48
+CUST01424,1,50,2163827.9,5,3,5,13,0,Champions,South,Gold,58
+CUST01425,39,45,1445412.04,1,2,3,6,1,Potential Loyalists,West,Bronze,63
+CUST01426,23,45,1761712.31,2,2,4,8,2,Loyal Customers,North,Bronze,67
+CUST01427,5,63,1722262.08,4,5,4,13,0,Champions,West,Silver,43
+CUST01428,10,41,1069426.6199999999,3,1,1,5,2,Loyal Customers,Central,Bronze,66
+CUST01429,3,44,1307453.98,5,2,2,9,2,Loyal Customers,East,Silver,67
+CUST01430,19,58,2009244.48,2,5,5,12,0,Champions,West,Bronze,22
+CUST01431,3,42,942121.1,5,1,1,7,2,Loyal Customers,South,Bronze,37
+CUST01432,3,64,1617618.91,5,5,4,14,0,Champions,South,Bronze,69
+CUST01433,7,40,1045904.1,4,1,1,6,2,Loyal Customers,West,Silver,58
+CUST01434,8,51,2412950.7,4,3,5,12,0,Champions,East,Bronze,28
+CUST01435,3,49,2073673.98,5,3,5,13,0,Champions,West,Silver,50
+CUST01436,51,55,2239713.0100000002,1,4,5,10,1,Potential Loyalists,East,Bronze,67
+CUST01437,18,42,1114294.71,2,1,2,5,2,Loyal Customers,East,Bronze,55
+CUST01438,3,57,2054051.73,5,5,5,15,0,Champions,Central,Bronze,44
+CUST01439,4,51,2178191.71,5,3,5,13,0,Champions,South,Gold,51
+CUST01440,9,55,1834157.45,4,4,4,12,0,Champions,South,Silver,32
+CUST01441,4,53,1449281.76,5,4,3,12,0,Champions,East,Bronze,49
+CUST01442,2,52,1493845.18,5,4,3,12,0,Champions,South,Silver,38
+CUST01443,39,44,1359393.24,1,2,3,6,1,Potential Loyalists,North,Gold,63
+CUST01444,18,59,1793525.39,2,5,4,11,0,Champions,East,Bronze,22
+CUST01445,39,56,1672000.19,1,5,4,10,1,Potential Loyalists,South,Gold,23
+CUST01446,24,45,1334672.0,2,2,2,6,2,Loyal Customers,North,Bronze,55
+CUST01447,4,47,1006868.7999999999,5,2,1,8,2,Loyal Customers,Central,Gold,39
+CUST01448,4,59,2092514.99,5,5,5,15,0,Champions,South,Silver,35
+CUST01449,30,53,1924283.6400000001,1,4,5,10,0,Champions,North,Bronze,31
+CUST01450,2,67,2412644.79,5,5,5,15,0,Champions,West,Bronze,27
+CUST01451,7,58,1738109.9100000001,4,5,4,13,0,Champions,West,Platinum,63
+CUST01452,2,41,1543472.59,5,1,3,9,2,Loyal Customers,North,Silver,30
+CUST01453,1,52,1526628.03,5,4,3,12,0,Champions,East,Silver,48
+CUST01454,17,50,928958.28,2,3,1,6,2,Loyal Customers,East,Bronze,47
+CUST01455,1,47,926293.02,5,2,1,8,2,Loyal Customers,South,Bronze,20
+CUST01456,7,46,1377120.0,4,2,3,9,2,Loyal Customers,West,Bronze,47
+CUST01457,30,42,816780.76,1,1,1,3,2,Loyal Customers,East,Bronze,23
+CUST01458,5,56,2375429.56,4,5,5,14,0,Champions,East,Silver,46
+CUST01459,12,55,2327931.36,3,4,5,12,0,Champions,West,Gold,25
+CUST01460,6,38,1028769.8099999999,4,1,1,6,2,Loyal Customers,Central,Silver,61
+CUST01461,13,39,1797382.43,3,1,4,8,2,Loyal Customers,East,Bronze,62
+CUST01462,73,46,1252556.99,1,2,2,5,1,Potential Loyalists,North,Silver,60
+CUST01463,45,51,1290223.82,1,3,2,6,1,Potential Loyalists,South,Gold,61
+CUST01464,9,52,1640098.47,4,4,4,12,0,Champions,East,Silver,50
+CUST01465,39,43,783002.78,1,1,1,3,1,Potential Loyalists,East,Silver,34
+CUST01466,12,50,854220.3099999999,3,3,1,7,2,Loyal Customers,Central,Platinum,65
+CUST01467,7,56,1605499.3800000001,4,5,4,13,0,Champions,North,Silver,28
+CUST01468,26,41,1466655.32,1,1,3,5,2,Loyal Customers,South,Bronze,30
+CUST01469,3,59,1073778.1300000001,5,5,1,11,0,Champions,East,Bronze,67
+CUST01470,35,48,2186957.21,1,2,5,8,1,Potential Loyalists,South,Platinum,28
+CUST01471,2,43,1251832.4,5,1,2,8,2,Loyal Customers,West,Bronze,48
+CUST01472,3,51,1095936.34,5,3,2,10,2,Loyal Customers,East,Bronze,45
+CUST01473,12,41,1403171.47,3,1,3,7,2,Loyal Customers,East,Bronze,61
+CUST01474,16,51,2328416.13,2,3,5,10,0,Champions,West,Silver,23
+CUST01475,2,50,1227636.83,5,3,2,10,2,Loyal Customers,Central,Platinum,58
+CUST01476,4,49,1345900.11,5,3,3,11,2,Loyal Customers,East,Bronze,33
+CUST01477,3,35,759451.67,5,1,1,7,2,Loyal Customers,South,Silver,21
+CUST01478,27,41,1863059.11,1,1,4,6,1,Potential Loyalists,North,Gold,52
+CUST01479,25,52,1877336.25,2,4,4,10,0,Champions,South,Bronze,65
+CUST01480,24,48,1720383.35,2,2,4,8,0,Champions,Central,Bronze,43
+CUST01481,46,52,1740078.98,1,4,4,9,1,Potential Loyalists,North,Gold,29
+CUST01482,3,53,2254263.8,5,4,5,14,0,Champions,South,Bronze,28
+CUST01483,6,57,1030382.4199999999,4,5,1,10,2,Loyal Customers,South,Silver,54
+CUST01484,7,58,2057316.65,4,5,5,14,0,Champions,West,Silver,42
+CUST01485,1,51,886363.22,5,3,1,9,2,Loyal Customers,Central,Bronze,35
+CUST01486,5,51,1199996.11,4,3,2,9,2,Loyal Customers,West,Gold,36
+CUST01487,67,33,1155926.75,1,1,2,4,1,Potential Loyalists,North,Bronze,40
+CUST01488,18,60,2632425.7399999998,2,5,5,12,0,Champions,West,Bronze,55
+CUST01489,3,48,1234215.39,5,2,2,9,2,Loyal Customers,Central,Bronze,35
+CUST01490,1,59,1487977.24,5,5,3,13,0,Champions,East,Bronze,43
+CUST01491,20,55,2322892.88,2,4,5,11,0,Champions,East,Gold,23
+CUST01492,38,46,1198553.72,1,2,2,5,1,Potential Loyalists,North,Silver,21
+CUST01493,6,66,1737189.09,4,5,4,13,0,Champions,East,Gold,61
+CUST01494,2,40,1166379.53,5,1,2,8,2,Loyal Customers,West,Bronze,68
+CUST01495,11,46,1091152.76,3,2,2,7,2,Loyal Customers,North,Silver,46
+CUST01496,1,59,1569638.55,5,5,3,13,0,Champions,Central,Silver,51
+CUST01497,8,36,654985.43,4,1,1,6,2,Loyal Customers,North,Gold,34
+CUST01498,6,51,1594296.25,4,3,4,11,0,Champions,North,Silver,60
+CUST01499,38,40,1417915.05,1,1,3,5,1,Potential Loyalists,South,Bronze,60
+CUST01500,18,42,1502906.66,2,1,3,6,2,Loyal Customers,South,Bronze,33
+CUST01501,115,47,1281482.33,1,2,2,5,1,Potential Loyalists,North,Bronze,19
+CUST01502,2,43,603784.4299999999,5,1,1,7,2,Loyal Customers,East,Silver,51
+CUST01503,17,65,3172820.3200000003,2,5,5,12,0,Champions,South,Platinum,25
+CUST01504,6,58,2068951.1500000001,4,5,5,14,0,Champions,Central,Bronze,30
+CUST01505,66,47,1266676.06,1,2,2,5,1,Potential Loyalists,West,Bronze,59
+CUST01506,3,42,846704.3300000001,5,1,1,7,2,Loyal Customers,South,Bronze,25
+CUST01507,15,54,1359110.6,2,4,3,9,0,Champions,North,Silver,47
+CUST01508,2,62,1675181.15,5,5,4,14,0,Champions,East,Bronze,49
+CUST01509,1,61,1798385.18,5,5,4,14,0,Champions,West,Bronze,53
+CUST01510,7,57,3193403.16,4,5,5,14,0,Champions,South,Bronze,64
+CUST01511,31,59,1881218.15,1,5,5,11,0,Champions,East,Silver,47
+CUST01512,20,56,1432376.96,2,5,3,10,0,Champions,East,Silver,18
+CUST01513,5,56,1451682.56,4,5,3,12,0,Champions,East,Silver,60
+CUST01514,20,52,1651792.71,2,4,4,10,0,Champions,North,Bronze,56
+CUST01515,6,49,1137148.12,4,3,2,9,2,Loyal Customers,Central,Bronze,34
+CUST01516,34,67,1411355.13,1,5,3,9,0,Champions,East,Bronze,37
+CUST01517,37,36,1100838.86,1,1,2,4,1,Potential Loyalists,West,Bronze,41
+CUST01518,31,52,1032742.55,1,4,1,6,1,Potential Loyalists,South,Bronze,67
+CUST01519,2,42,1007951.04,5,1,1,7,2,Loyal Customers,West,Bronze,39
+CUST01520,1,48,840023.49,5,3,1,9,2,Loyal Customers,North,Silver,46
+CUST01521,15,51,1374556.98,2,3,3,8,2,Loyal Customers,North,Bronze,39
+CUST01522,3,38,1139427.82,5,1,2,8,2,Loyal Customers,West,Bronze,61
+CUST01523,14,52,2165258.59,3,4,5,12,0,Champions,Central,Gold,26
+CUST01524,26,43,737238.99,1,1,1,3,2,Loyal Customers,North,Silver,54
+CUST01525,13,53,1176180.19,3,4,2,9,2,Loyal Customers,North,Silver,27
+CUST01526,1,56,1159248.34,5,5,2,12,2,Loyal Customers,West,Gold,53
+CUST01527,9,44,1526429.04,4,2,3,9,2,Loyal Customers,North,Bronze,54
+CUST01528,2,52,1975993.41,5,4,5,14,0,Champions,Central,Silver,45
+CUST01529,4,42,607874.85,5,1,1,7,2,Loyal Customers,Central,Silver,45
+CUST01530,13,41,1341400.3599999999,3,1,3,7,2,Loyal Customers,Central,Bronze,59
+CUST01531,5,53,2010977.88,4,4,5,13,0,Champions,South,Bronze,60
+CUST01532,5,49,1686433.28,4,3,4,11,0,Champions,Central,Bronze,38
+CUST01533,18,39,1009494.4299999999,2,1,1,4,2,Loyal Customers,Central,Bronze,41
+CUST01534,3,45,2173462.93,5,2,5,12,0,Champions,South,Bronze,59
+CUST01535,67,61,1682415.32,1,5,4,10,1,Potential Loyalists,East,Bronze,57
+CUST01536,37,40,674756.7300000001,1,1,1,3,1,Potential Loyalists,North,Bronze,19
+CUST01537,24,57,2099963.79,2,5,5,12,0,Champions,Central,Bronze,25
+CUST01538,11,48,1280086.81,3,3,2,8,2,Loyal Customers,North,Bronze,65
+CUST01539,3,50,1523013.51,5,3,3,11,2,Loyal Customers,West,Bronze,44
+CUST01540,36,40,1470322.76,1,1,3,5,1,Potential Loyalists,North,Bronze,39
+CUST01541,10,48,1630644.5,3,3,4,10,2,Loyal Customers,South,Silver,54
+CUST01542,17,47,1878677.84,2,2,5,9,0,Champions,North,Bronze,44
+CUST01543,17,55,1583895.69,2,4,3,9,0,Champions,North,Gold,46
+CUST01544,8,48,1419389.28,4,3,3,10,2,Loyal Customers,North,Gold,20
+CUST01545,8,40,1037785.0700000001,4,1,1,6,2,Loyal Customers,East,Silver,61
+CUST01546,5,48,1569484.59,4,3,3,10,2,Loyal Customers,East,Silver,30
+CUST01547,14,55,1903934.3399999999,3,4,5,12,0,Champions,West,Bronze,62
+CUST01548,2,44,2386983.01,5,2,5,12,0,Champions,South,Bronze,27
+CUST01549,2,52,990201.43,5,4,1,10,2,Loyal Customers,North,Gold,53
+CUST01550,12,46,1822944.17,3,2,4,9,2,Loyal Customers,North,Bronze,26
+CUST01551,2,52,1997312.23,5,4,5,14,0,Champions,North,Gold,44
+CUST01552,18,52,1145675.99,2,4,2,8,2,Loyal Customers,North,Silver,51
+CUST01553,11,43,1422564.6199999999,3,1,3,7,2,Loyal Customers,East,Bronze,68
+CUST01554,19,43,946923.4400000001,2,1,1,4,2,Loyal Customers,West,Bronze,18
+CUST01555,7,61,1435024.25,4,5,3,12,0,Champions,Central,Silver,49
+CUST01556,1,53,1131106.1099999999,5,4,2,11,2,Loyal Customers,South,Bronze,42
+CUST01557,43,52,898585.7,1,4,1,6,1,Potential Loyalists,North,Bronze,46
+CUST01558,6,47,1349536.84,4,2,3,9,2,Loyal Customers,West,Silver,24
+CUST01559,3,60,2082640.3299999998,5,5,5,15,0,Champions,Central,Silver,66
+CUST01560,3,37,587697.1,5,1,1,7,2,Loyal Customers,West,Bronze,20
+CUST01561,25,62,1372185.3,2,5,3,10,0,Champions,East,Bronze,37
+CUST01562,3,54,2402933.25,5,4,5,14,0,Champions,Central,Gold,37
+CUST01563,11,47,1394040.92,3,2,3,8,2,Loyal Customers,West,Silver,47
+CUST01564,22,47,875894.4,2,2,1,5,2,Loyal Customers,East,Silver,52
+CUST01565,20,55,1220109.09,2,4,2,8,2,Loyal Customers,West,Platinum,52
+CUST01566,7,41,1620884.83,4,1,4,9,2,Loyal Customers,West,Bronze,66
+CUST01567,2,48,1187457.35,5,3,2,10,2,Loyal Customers,Central,Bronze,56
+CUST01568,5,43,1273065.44,4,1,2,7,2,Loyal Customers,East,Gold,44
+CUST01569,3,59,1907858.17,5,5,5,15,0,Champions,North,Silver,43
+CUST01570,3,66,1726030.58,5,5,4,14,0,Champions,South,Bronze,31
+CUST01571,4,36,836317.68,5,1,1,7,2,Loyal Customers,Central,Bronze,34
+CUST01572,19,48,1741324.5,2,3,4,9,0,Champions,East,Silver,35
+CUST01573,25,45,1669409.31,2,2,4,8,2,Loyal Customers,West,Bronze,62
+CUST01574,2,61,1629552.03,5,5,4,14,0,Champions,East,Gold,69
+CUST01575,1,58,1769713.44,5,5,4,14,0,Champions,South,Bronze,46
+CUST01576,46,49,1672499.44,1,3,4,8,1,Potential Loyalists,South,Bronze,37
+CUST01577,8,43,1501750.82,4,1,3,8,2,Loyal Customers,North,Bronze,44
+CUST01578,33,53,1693768.74,1,4,4,9,1,Potential Loyalists,North,Silver,35
+CUST01579,32,52,1607966.97,1,4,4,9,1,Potential Loyalists,South,Gold,21
+CUST01580,30,52,2173746.96,1,4,5,10,0,Champions,Central,Silver,18
+CUST01581,17,50,1242441.48,2,3,2,7,2,Loyal Customers,Central,Gold,67
+CUST01582,22,55,2125124.9899999998,2,4,5,11,0,Champions,West,Bronze,18
+CUST01583,2,61,2400492.7600000002,5,5,5,15,0,Champions,North,Bronze,43
+CUST01584,2,48,1239157.52,5,3,2,10,2,Loyal Customers,West,Gold,62
+CUST01585,1,55,1289934.6,5,4,2,11,0,Champions,North,Gold,37
+CUST01586,3,58,1524322.92,5,5,3,13,0,Champions,South,Gold,69
+CUST01587,57,50,1610027.47,1,3,4,8,1,Potential Loyalists,Central,Silver,40
+CUST01588,3,48,2082951.97,5,3,5,13,0,Champions,Central,Bronze,27
+CUST01589,2,54,1887906.94,5,4,5,14,0,Champions,South,Bronze,28
+CUST01590,43,57,1665912.61,1,5,4,10,1,Potential Loyalists,West,Gold,58
+CUST01591,15,44,1613797.1,2,2,4,8,2,Loyal Customers,West,Bronze,58
+CUST01592,28,50,1450965.96,1,3,3,7,1,Potential Loyalists,East,Bronze,22
+CUST01593,5,35,822861.46,4,1,1,6,2,Loyal Customers,North,Silver,18
+CUST01594,12,53,1271665.31,3,4,2,9,2,Loyal Customers,West,Bronze,34
+CUST01595,14,44,1536640.79,3,2,3,8,2,Loyal Customers,South,Gold,39
+CUST01596,29,54,1166654.0899999999,1,4,2,7,1,Potential Loyalists,West,Bronze,51
+CUST01597,24,52,1916290.2,2,4,5,11,0,Champions,Central,Silver,62
+CUST01598,6,55,1340693.72,4,4,3,11,0,Champions,North,Silver,58
+CUST01599,17,54,2456440.7,2,4,5,11,0,Champions,East,Silver,46
+CUST01600,7,48,1672203.54,4,3,4,11,2,Loyal Customers,North,Bronze,21
+CUST01601,11,54,1469695.29,3,4,3,10,0,Champions,Central,Bronze,22
+CUST01602,10,59,1571091.66,3,5,3,11,0,Champions,Central,Bronze,28
+CUST01603,4,39,1037102.9,5,1,1,7,2,Loyal Customers,Central,Bronze,68
+CUST01604,76,36,1360292.62,1,1,3,5,1,Potential Loyalists,Central,Silver,38
+CUST01605,10,37,1297797.3599999999,3,1,2,6,2,Loyal Customers,South,Bronze,52
+CUST01606,51,49,2054067.1199999999,1,3,5,9,1,Potential Loyalists,East,Bronze,29
+CUST01607,6,50,1526701.14,4,3,3,10,2,Loyal Customers,Central,Bronze,43
+CUST01608,6,41,1286524.63,4,1,2,7,2,Loyal Customers,Central,Silver,68
+CUST01609,6,48,1355989.98,4,3,3,10,2,Loyal Customers,West,Bronze,36
+CUST01610,8,53,948489.58,4,4,1,9,2,Loyal Customers,East,Gold,62
+CUST01611,9,46,1747872.0,4,2,4,10,2,Loyal Customers,North,Silver,24
+CUST01612,9,47,1261406.32,4,2,2,8,2,Loyal Customers,East,Silver,64
+CUST01613,3,46,1027636.61,5,2,1,8,2,Loyal Customers,East,Gold,24
+CUST01614,17,49,883457.2,2,3,1,6,2,Loyal Customers,East,Bronze,43
+CUST01615,2,52,1315440.54,5,4,2,11,2,Loyal Customers,Central,Gold,57
+CUST01616,45,63,1567120.46,1,5,3,9,1,Potential Loyalists,Central,Silver,22
+CUST01617,13,60,1975217.96,3,5,5,13,0,Champions,South,Gold,38
+CUST01618,5,44,1479705.69,4,2,3,9,2,Loyal Customers,North,Gold,31
+CUST01619,49,49,1276702.31,1,3,2,6,1,Potential Loyalists,West,Bronze,21
+CUST01620,1,47,1214878.27,5,2,2,9,2,Loyal Customers,East,Bronze,40
+CUST01621,4,56,1239632.78,5,5,2,12,0,Champions,North,Silver,59
+CUST01622,58,47,963505.22,1,2,1,4,1,Potential Loyalists,North,Silver,37
+CUST01623,1,44,1443694.9000000001,5,2,3,10,2,Loyal Customers,South,Bronze,32
+CUST01624,6,51,1468894.3,4,3,3,10,2,Loyal Customers,West,Bronze,67
+CUST01625,2,46,866223.71,5,2,1,8,2,Loyal Customers,East,Bronze,69
+CUST01626,17,51,1448041.01,2,3,3,8,2,Loyal Customers,West,Silver,62
+CUST01627,9,54,2607453.14,4,4,5,13,0,Champions,South,Platinum,46
+CUST01628,30,49,842241.31,1,3,1,5,2,Loyal Customers,Central,Silver,25
+CUST01629,7,39,1377056.19,4,1,3,8,2,Loyal Customers,North,Bronze,58
+CUST01630,27,46,1048939.99,1,2,1,4,2,Loyal Customers,East,Bronze,65
+CUST01631,26,56,1731103.8299999998,1,5,4,10,0,Champions,Central,Bronze,36
+CUST01632,1,43,694496.83,5,1,1,7,2,Loyal Customers,South,Bronze,65
+CUST01633,29,47,1377385.72,1,2,3,6,1,Potential Loyalists,West,Gold,56
+CUST01634,50,48,1958513.67,1,3,5,9,1,Potential Loyalists,North,Bronze,63
+CUST01635,5,57,2792710.46,4,5,5,14,0,Champions,East,Silver,45
+CUST01636,23,45,798178.79,2,2,1,5,2,Loyal Customers,Central,Gold,63
+CUST01637,27,44,587997.23,1,2,1,4,2,Loyal Customers,Central,Gold,44
+CUST01638,27,63,1583730.55,1,5,3,9,0,Champions,North,Bronze,21
+CUST01639,18,49,1678201.78,2,3,4,9,0,Champions,West,Bronze,32
+CUST01640,26,49,2034716.79,1,3,5,9,0,Champions,South,Bronze,52
+CUST01641,11,45,1281549.87,3,2,2,7,2,Loyal Customers,West,Silver,54
+CUST01642,51,49,1986933.83,1,3,5,9,1,Potential Loyalists,West,Platinum,18
+CUST01643,53,49,1395649.69,1,3,3,7,1,Potential Loyalists,West,Bronze,20
+CUST01644,10,36,1056667.79,3,1,1,5,2,Loyal Customers,North,Bronze,64
+CUST01645,7,44,1107624.75,4,2,2,8,2,Loyal Customers,North,Gold,41
+CUST01646,19,52,1420212.38,2,4,3,9,2,Loyal Customers,South,Silver,44
+CUST01647,3,33,1055201.85,5,1,1,7,2,Loyal Customers,West,Platinum,57
+CUST01648,5,51,2224866.58,4,3,5,12,0,Champions,North,Bronze,53
+CUST01649,8,50,1753210.45,4,3,4,11,0,Champions,South,Bronze,51
+CUST01650,3,47,2047968.8900000001,5,2,5,12,0,Champions,South,Bronze,46
+CUST01651,2,41,1238510.2,5,1,2,8,2,Loyal Customers,West,Bronze,41
+CUST01652,24,47,1844279.24,2,2,4,8,0,Champions,East,Silver,41
+CUST01653,3,41,1076708.71,5,1,1,7,2,Loyal Customers,West,Bronze,59
+CUST01654,43,39,852150.83,1,1,1,3,1,Potential Loyalists,East,Bronze,21
+CUST01655,11,51,1588217.04,3,3,4,10,0,Champions,South,Gold,20
+CUST01656,13,53,1642505.45,3,4,4,11,0,Champions,North,Bronze,51
+CUST01657,31,60,1553405.18,1,5,3,9,0,Champions,Central,Silver,66
+CUST01658,3,54,1707217.61,5,4,4,13,0,Champions,South,Bronze,40
+CUST01659,16,51,1792807.12,2,3,4,9,0,Champions,North,Gold,69
+CUST01660,8,48,1839059.63,4,3,4,11,0,Champions,South,Bronze,40
+CUST01661,43,37,1253956.55,1,1,2,4,1,Potential Loyalists,West,Silver,62
+CUST01662,5,40,1136080.85,4,1,2,7,2,Loyal Customers,East,Bronze,22
+CUST01663,5,50,1606199.67,4,3,4,11,0,Champions,South,Bronze,48
+CUST01664,13,55,993472.8099999999,3,4,1,8,2,Loyal Customers,North,Silver,58
+CUST01665,14,51,1168515.03,3,3,2,8,2,Loyal Customers,West,Bronze,23
+CUST01666,2,46,1443284.85,5,2,3,10,2,Loyal Customers,Central,Bronze,54
+CUST01667,1,33,709756.9800000001,5,1,1,7,2,Loyal Customers,West,Gold,27
+CUST01668,49,58,1579260.7,1,5,3,9,1,Potential Loyalists,East,Gold,57
+CUST01669,16,52,2301909.7,2,4,5,11,0,Champions,West,Bronze,24
+CUST01670,38,50,2038066.8399999999,1,3,5,9,1,Potential Loyalists,Central,Bronze,56
+CUST01671,22,46,1176546.67,2,2,2,6,2,Loyal Customers,North,Bronze,55
+CUST01672,1,47,1481489.33,5,2,3,10,2,Loyal Customers,South,Bronze,38
+CUST01673,32,45,715846.7,1,2,1,4,2,Loyal Customers,East,Platinum,37
+CUST01674,21,46,1958906.4100000001,2,2,5,9,0,Champions,Central,Silver,20
+CUST01675,10,51,2024968.43,3,3,5,11,0,Champions,East,Bronze,68
+CUST01676,2,51,1012653.88,5,3,1,9,2,Loyal Customers,West,Platinum,39
+CUST01677,2,52,1574653.71,5,4,3,12,0,Champions,East,Silver,64
+CUST01678,16,60,1996446.49,2,5,5,12,0,Champions,Central,Silver,21
+CUST01679,13,55,2712937.35,3,4,5,12,0,Champions,South,Bronze,45
+CUST01680,21,54,1331934.76,2,4,2,8,0,Champions,South,Bronze,29
+CUST01681,30,49,1202903.53,1,3,2,6,1,Potential Loyalists,East,Silver,55
+CUST01682,33,54,1991945.75,1,4,5,10,0,Champions,North,Bronze,68
+CUST01683,6,62,1764078.83,4,5,4,13,0,Champions,East,Bronze,53
+CUST01684,30,54,1922954.6500000001,1,4,5,10,0,Champions,West,Bronze,64
+CUST01685,54,41,1164936.32,1,1,2,4,1,Potential Loyalists,South,Bronze,58
+CUST01686,11,53,1171769.65,3,4,2,9,2,Loyal Customers,South,Silver,22
+CUST01687,11,62,2958321.25,3,5,5,13,0,Champions,South,Silver,30
+CUST01688,18,47,1200237.41,2,2,2,6,2,Loyal Customers,North,Bronze,40
+CUST01689,32,51,1929563.94,1,3,5,9,1,Potential Loyalists,North,Bronze,67
+CUST01690,6,52,2430810.26,4,4,5,13,0,Champions,Central,Silver,47
+CUST01691,7,47,1016254.53,4,2,1,7,2,Loyal Customers,East,Bronze,54
+CUST01692,3,46,1360710.06,5,2,3,10,2,Loyal Customers,East,Silver,42
+CUST01693,12,50,1070547.36,3,3,1,7,2,Loyal Customers,West,Silver,65
+CUST01694,1,50,1051405.75,5,3,1,9,2,Loyal Customers,South,Bronze,44
+CUST01695,40,60,1597519.23,1,5,4,10,1,Potential Loyalists,North,Silver,68
+CUST01696,7,49,1533237.44,4,3,3,10,2,Loyal Customers,West,Silver,31
+CUST01697,52,47,729680.9,1,2,1,4,1,Potential Loyalists,West,Bronze,65
+CUST01698,18,62,2172865.31,2,5,5,12,0,Champions,North,Bronze,64
+CUST01699,8,59,1468597.08,4,5,3,12,0,Champions,East,Platinum,53
+CUST01700,6,51,1532167.8900000001,4,3,3,10,0,Champions,South,Bronze,56
+CUST01701,21,53,1339531.06,2,4,3,9,2,Loyal Customers,East,Gold,33
+CUST01702,2,61,1834011.8,5,5,4,14,0,Champions,West,Silver,39
+CUST01703,4,49,1732001.2,5,3,4,12,0,Champions,South,Bronze,38
+CUST01704,36,39,902499.14,1,1,1,3,1,Potential Loyalists,Central,Bronze,38
+CUST01705,27,41,658918.17,1,1,1,3,2,Loyal Customers,West,Bronze,25
+CUST01706,2,55,2550016.9,5,4,5,14,0,Champions,East,Bronze,66
+CUST01707,14,38,850892.99,3,1,1,5,2,Loyal Customers,East,Silver,33
+CUST01708,75,42,1562313.26,1,1,3,5,1,Potential Loyalists,East,Gold,48
+CUST01709,23,44,1271188.4,2,2,2,6,2,Loyal Customers,North,Gold,59
+CUST01710,18,51,1725896.4,2,3,4,9,0,Champions,West,Bronze,27
+CUST01711,64,48,933149.7000000001,1,3,1,5,1,Potential Loyalists,South,Gold,49
+CUST01712,32,56,1336538.28,1,5,2,8,1,Potential Loyalists,East,Gold,51
+CUST01713,30,47,2287574.96,1,2,5,8,0,Champions,East,Gold,26
+CUST01714,1,62,2709269.18,5,5,5,15,0,Champions,North,Bronze,34
+CUST01715,24,42,1312051.33,2,1,2,5,2,Loyal Customers,South,Silver,28
+CUST01716,17,57,2291766.15,2,5,5,12,0,Champions,West,Silver,49
+CUST01717,11,51,1050023.98,3,3,1,7,2,Loyal Customers,Central,Bronze,27
+CUST01718,16,53,1008616.1,2,4,1,7,2,Loyal Customers,North,Platinum,39
+CUST01719,2,58,1933006.1300000001,5,5,5,15,0,Champions,West,Bronze,34
+CUST01720,3,63,1274770.02,5,5,2,12,0,Champions,Central,Bronze,21
+CUST01721,37,60,2024837.96,1,5,5,11,0,Champions,East,Gold,65
+CUST01722,26,47,475142.67,1,2,1,4,2,Loyal Customers,East,Bronze,69
+CUST01723,14,47,1526140.06,3,2,3,8,2,Loyal Customers,South,Gold,64
+CUST01724,5,50,2057101.5,4,3,5,12,0,Champions,Central,Silver,42
+CUST01725,1,52,2096856.94,5,4,5,14,0,Champions,East,Bronze,38
+CUST01726,24,63,1787885.93,2,5,4,11,0,Champions,East,Bronze,54
+CUST01727,31,45,826043.54,1,2,1,4,2,Loyal Customers,South,Silver,55
+CUST01728,54,42,1433562.3900000001,1,1,3,5,1,Potential Loyalists,West,Silver,66
+CUST01729,10,56,1787269.11,3,5,4,12,0,Champions,East,Gold,18
+CUST01730,2,54,1829377.45,5,4,4,13,0,Champions,North,Gold,42
+CUST01731,17,23,955620.3,2,1,1,4,2,Loyal Customers,North,Bronze,68
+CUST01732,35,38,714322.01,1,1,1,3,2,Loyal Customers,West,Bronze,53
+CUST01733,6,60,1104760.42,4,5,2,11,0,Champions,Central,Gold,34
+CUST01734,7,41,1147611.44,4,1,2,7,2,Loyal Customers,South,Silver,58
+CUST01735,10,54,1949545.4,3,4,5,12,0,Champions,North,Bronze,41
+CUST01736,1,52,1445174.52,5,4,3,12,2,Loyal Customers,North,Gold,19
+CUST01737,42,55,2212450.81,1,4,5,10,1,Potential Loyalists,West,Gold,57
+CUST01738,12,50,1518681.9000000001,3,3,3,9,2,Loyal Customers,Central,Silver,32
+CUST01739,2,52,2792860.78,5,4,5,14,0,Champions,Central,Bronze,49
+CUST01740,47,59,1692530.65,1,5,4,10,1,Potential Loyalists,West,Silver,56
+CUST01741,2,52,1618828.02,5,4,4,13,0,Champions,North,Silver,23
+CUST01742,4,56,1500316.56,5,5,3,13,0,Champions,South,Gold,18
+CUST01743,20,42,1854208.66,2,1,4,7,2,Loyal Customers,North,Platinum,64
+CUST01744,19,55,1452663.1199999999,2,4,3,9,0,Champions,Central,Silver,40
+CUST01745,9,58,1899592.57,4,5,5,14,0,Champions,North,Silver,56
+CUST01746,19,54,2304988.5100000002,2,4,5,11,0,Champions,South,Platinum,34
+CUST01747,38,54,1475390.8599999999,1,4,3,8,1,Potential Loyalists,East,Bronze,51
+CUST01748,12,56,2141137.12,3,5,5,13,0,Champions,North,Bronze,58
+CUST01749,24,52,1537107.6199999999,2,4,3,9,0,Champions,West,Gold,46
+CUST01750,9,47,995666.66,4,2,1,7,2,Loyal Customers,East,Bronze,26
+CUST01751,6,44,920162.84,4,2,1,7,2,Loyal Customers,West,Bronze,30
+CUST01752,18,32,877478.5,2,1,1,4,2,Loyal Customers,West,Bronze,23
+CUST01753,6,47,1742795.49,4,2,4,10,2,Loyal Customers,West,Bronze,23
+CUST01754,7,55,1201505.28,4,4,2,10,2,Loyal Customers,North,Bronze,37
+CUST01755,4,54,1524163.3399999999,5,4,3,12,0,Champions,Central,Bronze,69
+CUST01756,2,48,2303385.48,5,3,5,13,0,Champions,East,Platinum,20
+CUST01757,30,55,1656102.1199999999,1,4,4,9,0,Champions,South,Silver,34
+CUST01758,11,44,906611.76,3,2,1,6,2,Loyal Customers,Central,Silver,66
+CUST01759,13,49,2410926.78,3,3,5,11,0,Champions,North,Bronze,29
+CUST01760,57,50,1512719.99,1,3,3,7,1,Potential Loyalists,West,Silver,65
+CUST01761,1,54,1701902.14,5,4,4,13,0,Champions,South,Silver,64
+CUST01762,17,49,1440784.97,2,3,3,8,2,Loyal Customers,East,Silver,62
+CUST01763,10,46,1281396.44,3,2,2,7,2,Loyal Customers,Central,Bronze,18
+CUST01764,6,49,711015.88,4,3,1,8,2,Loyal Customers,Central,Bronze,34
+CUST01765,2,45,1795597.98,5,2,4,11,2,Loyal Customers,South,Gold,20
+CUST01766,20,52,1071270.23,2,4,1,7,2,Loyal Customers,North,Silver,43
+CUST01767,36,55,1502937.77,1,4,3,8,1,Potential Loyalists,East,Silver,32
+CUST01768,15,51,1927467.03,2,3,5,10,0,Champions,South,Silver,53
+CUST01769,12,52,2022223.9600000002,3,4,5,12,0,Champions,West,Bronze,49
+CUST01770,10,51,1286837.67,3,3,2,8,2,Loyal Customers,East,Silver,49
+CUST01771,10,39,1087432.72,3,1,2,6,2,Loyal Customers,Central,Bronze,21
+CUST01772,2,44,1324797.44,5,2,2,9,2,Loyal Customers,South,Silver,35
+CUST01773,19,54,1904427.33,2,4,5,11,0,Champions,Central,Platinum,66
+CUST01774,3,60,2362180.73,5,5,5,15,0,Champions,Central,Silver,36
+CUST01775,2,62,1433462.02,5,5,3,13,0,Champions,Central,Bronze,60
+CUST01776,23,47,1382766.1300000001,2,2,3,7,2,Loyal Customers,North,Bronze,69
+CUST01777,8,55,1658244.53,4,4,4,12,0,Champions,Central,Silver,52
+CUST01778,7,53,1993642.8800000001,4,4,5,13,0,Champions,West,Gold,57
+CUST01779,4,56,867054.24,5,5,1,11,2,Loyal Customers,West,Silver,31
+CUST01780,6,48,1616308.1300000001,4,3,4,11,2,Loyal Customers,East,Silver,50
+CUST01781,25,44,1505912.34,2,2,3,7,2,Loyal Customers,Central,Bronze,31
+CUST01782,7,49,1293972.6400000001,4,3,2,9,2,Loyal Customers,Central,Silver,51
+CUST01783,23,39,668256.23,2,1,1,4,2,Loyal Customers,South,Silver,21
+CUST01784,1,48,1104835.7,5,3,2,10,2,Loyal Customers,North,Platinum,41
+CUST01785,8,55,1305228.66,4,4,2,10,0,Champions,East,Bronze,46
+CUST01786,15,45,1789322.78,2,2,4,8,2,Loyal Customers,Central,Silver,36
+CUST01787,26,54,1448315.25,1,4,3,8,0,Champions,South,Bronze,23
+CUST01788,3,51,1242111.44,5,3,2,10,2,Loyal Customers,North,Silver,50
+CUST01789,3,41,1805832.77,5,1,4,10,2,Loyal Customers,East,Gold,66
+CUST01790,9,41,960505.98,4,1,1,6,2,Loyal Customers,East,Bronze,57
+CUST01791,12,54,1815308.29,3,4,4,11,0,Champions,Central,Bronze,36
+CUST01792,51,50,1737618.7100000002,1,3,4,8,1,Potential Loyalists,East,Silver,18
+CUST01793,1,38,1880855.68,5,1,5,11,2,Loyal Customers,South,Silver,22
+CUST01794,18,45,1750444.22,2,2,4,8,2,Loyal Customers,East,Bronze,44
+CUST01795,12,59,2454219.86,3,5,5,13,0,Champions,West,Bronze,33
+CUST01796,20,35,653840.59,2,1,1,4,2,Loyal Customers,South,Silver,23
+CUST01797,16,43,1410880.3599999999,2,1,3,6,2,Loyal Customers,North,Gold,57
+CUST01798,3,50,1670397.22,5,3,4,12,0,Champions,North,Bronze,30
+CUST01799,29,69,1756188.22,1,5,4,10,0,Champions,Central,Gold,65
+CUST01800,17,48,1632890.0,2,3,4,9,2,Loyal Customers,Central,Bronze,52
+CUST01801,48,47,1442780.49,1,2,3,6,1,Potential Loyalists,West,Bronze,36
+CUST01802,10,43,1200999.91,3,1,2,6,2,Loyal Customers,North,Bronze,29
+CUST01803,12,53,1449619.92,3,4,3,10,0,Champions,North,Gold,33
+CUST01804,3,51,619840.85,5,3,1,9,2,Loyal Customers,North,Bronze,60
+CUST01805,5,44,1357500.09,4,2,3,9,2,Loyal Customers,North,Silver,27
+CUST01806,4,55,1452654.1400000001,5,4,3,12,0,Champions,East,Bronze,42
+CUST01807,5,51,1138492.36,4,3,2,9,2,Loyal Customers,South,Platinum,37
+CUST01808,19,53,2049560.1500000001,2,4,5,11,0,Champions,South,Gold,48
+CUST01809,10,51,1812022.75,3,3,4,10,0,Champions,West,Silver,21
+CUST01810,10,47,1691003.36,3,2,4,9,2,Loyal Customers,East,Gold,61
+CUST01811,17,50,1249355.3,2,3,2,7,2,Loyal Customers,North,Silver,40
+CUST01812,21,50,2018285.41,2,3,5,10,0,Champions,North,Gold,19
+CUST01813,5,50,1212796.23,4,3,2,9,2,Loyal Customers,Central,Bronze,39
+CUST01814,16,54,1570487.24,2,4,3,9,0,Champions,Central,Bronze,68
+CUST01815,17,44,1477198.03,2,2,3,7,2,Loyal Customers,West,Silver,54
+CUST01816,5,55,1859674.01,4,4,4,12,0,Champions,North,Bronze,25
+CUST01817,43,51,1401052.22,1,3,3,7,1,Potential Loyalists,West,Bronze,24
+CUST01818,10,55,1534516.24,3,4,3,10,0,Champions,East,Silver,31
+CUST01819,20,46,822579.42,2,2,1,5,2,Loyal Customers,South,Bronze,20
+CUST01820,3,50,1586036.6400000001,5,3,4,12,2,Loyal Customers,North,Silver,67
+CUST01821,2,48,1382848.23,5,3,3,11,2,Loyal Customers,East,Bronze,33
+CUST01822,18,59,1599501.35,2,5,4,11,0,Champions,North,Platinum,36
+CUST01823,1,55,2178042.98,5,4,5,14,0,Champions,Central,Gold,68
+CUST01824,77,55,1530131.49,1,4,3,8,1,Potential Loyalists,West,Gold,35
+CUST01825,13,39,1097300.83,3,1,2,6,2,Loyal Customers,Central,Bronze,69
+CUST01826,4,67,2392321.39,5,5,5,15,0,Champions,South,Silver,33
+CUST01827,19,59,819655.91,2,5,1,8,2,Loyal Customers,Central,Platinum,25
+CUST01828,12,42,1382282.3,3,1,3,7,2,Loyal Customers,North,Gold,50
+CUST01829,13,47,761483.68,3,2,1,6,2,Loyal Customers,Central,Silver,66
+CUST01830,20,49,1450526.59,2,3,3,8,2,Loyal Customers,North,Bronze,29
+CUST01831,29,47,623874.2,1,2,1,4,2,Loyal Customers,South,Silver,28
+CUST01832,9,49,1374808.09,4,3,3,10,2,Loyal Customers,Central,Silver,22
+CUST01833,4,48,2281405.26,5,3,5,13,0,Champions,West,Bronze,44
+CUST01834,64,47,948671.99,1,2,1,4,1,Potential Loyalists,West,Silver,29
+CUST01835,8,55,1887927.6,4,4,5,13,0,Champions,West,Gold,34
+CUST01836,3,59,1688393.34,5,5,4,14,0,Champions,Central,Silver,23
+CUST01837,41,47,1579872.99,1,2,3,6,1,Potential Loyalists,Central,Bronze,50
+CUST01838,7,46,1501842.98,4,2,3,9,2,Loyal Customers,Central,Silver,22
+CUST01839,10,60,1961292.78,3,5,5,13,0,Champions,North,Platinum,45
+CUST01840,16,50,1118546.51,2,3,2,7,2,Loyal Customers,South,Silver,31
+CUST01841,6,52,2133630.96,4,4,5,13,0,Champions,West,Silver,22
+CUST01842,3,54,1624366.28,5,4,4,13,0,Champions,North,Silver,50
+CUST01843,6,68,2279361.39,4,5,5,14,0,Champions,West,Silver,67
+CUST01844,8,48,1902292.51,4,3,5,12,0,Champions,North,Silver,65
+CUST01845,4,55,1234135.21,5,4,2,11,2,Loyal Customers,Central,Bronze,58
+CUST01846,16,50,1528923.1400000001,2,3,3,8,2,Loyal Customers,West,Bronze,36
+CUST01847,5,47,2310662.68,4,2,5,11,0,Champions,Central,Bronze,39
+CUST01848,4,55,1709853.54,5,4,4,13,0,Champions,West,Bronze,22
+CUST01849,23,56,1295254.49,2,5,2,9,0,Champions,East,Bronze,19
+CUST01850,77,47,1072539.68,1,2,1,4,1,Potential Loyalists,North,Bronze,47
+CUST01851,41,51,1884780.32,1,3,5,9,1,Potential Loyalists,East,Gold,64
+CUST01852,35,64,1463601.52,1,5,3,9,0,Champions,North,Bronze,56
+CUST01853,6,47,1668303.8,4,2,4,10,2,Loyal Customers,South,Bronze,21
+CUST01854,18,41,1708709.76,2,1,4,7,2,Loyal Customers,West,Bronze,50
+CUST01855,14,43,1248401.73,3,1,2,6,2,Loyal Customers,South,Silver,30
+CUST01856,67,49,899524.69,1,3,1,5,1,Potential Loyalists,South,Bronze,37
+CUST01857,11,54,869943.38,3,4,1,8,2,Loyal Customers,North,Bronze,24
+CUST01858,1,58,1367651.05,5,5,3,13,0,Champions,East,Bronze,32
+CUST01859,1,57,2086871.39,5,5,5,15,0,Champions,Central,Gold,40
+CUST01860,9,48,1169543.6,4,3,2,9,2,Loyal Customers,North,Platinum,31
+CUST01861,4,63,1756283.6800000002,5,5,4,14,0,Champions,Central,Platinum,40
+CUST01862,7,43,1093645.98,4,1,2,7,2,Loyal Customers,South,Bronze,36
+CUST01863,21,42,1688475.4000000001,2,1,4,7,2,Loyal Customers,Central,Silver,46
+CUST01864,19,45,1229570.6400000001,2,2,2,6,2,Loyal Customers,East,Silver,37
+CUST01865,4,58,1416420.32,5,5,3,13,0,Champions,North,Bronze,46
+CUST01866,10,58,1844568.27,3,5,4,12,0,Champions,East,Bronze,41
+CUST01867,37,37,1080937.28,1,1,1,3,1,Potential Loyalists,East,Bronze,35
+CUST01868,4,46,1511012.05,5,2,3,10,2,Loyal Customers,North,Silver,27
+CUST01869,10,51,1256015.56,3,3,2,8,2,Loyal Customers,East,Bronze,58
+CUST01870,3,40,1288703.44,5,1,2,8,2,Loyal Customers,West,Bronze,25
+CUST01871,9,41,851295.2100000001,4,1,1,6,2,Loyal Customers,West,Bronze,43
+CUST01872,1,51,2195170.3899999997,5,3,5,13,0,Champions,West,Silver,46
+CUST01873,4,54,1653911.6400000001,5,4,4,13,0,Champions,Central,Gold,27
+CUST01874,16,39,1289140.77,2,1,2,5,2,Loyal Customers,East,Silver,34
+CUST01875,5,52,1550356.0,4,4,3,11,0,Champions,North,Silver,19
+CUST01876,16,44,1437912.14,2,2,3,7,2,Loyal Customers,North,Silver,23
+CUST01877,9,49,1148033.6400000001,4,3,2,9,2,Loyal Customers,Central,Bronze,22
+CUST01878,8,50,2801651.77,4,3,5,12,0,Champions,North,Bronze,45
+CUST01879,29,42,1110794.76,1,1,2,4,2,Loyal Customers,West,Platinum,58
+CUST01880,37,51,1906810.2,1,3,5,9,1,Potential Loyalists,East,Platinum,22
+CUST01881,1,59,2168204.4899999998,5,5,5,15,0,Champions,North,Silver,35
+CUST01882,3,54,1028987.69,5,4,1,10,2,Loyal Customers,North,Bronze,43
+CUST01883,11,61,1581419.69,3,5,3,11,0,Champions,South,Bronze,37
+CUST01884,7,65,2060936.8900000001,4,5,5,14,0,Champions,South,Bronze,58
+CUST01885,21,40,1510588.97,2,1,3,6,2,Loyal Customers,South,Gold,66
+CUST01886,52,48,993526.7999999999,1,3,1,5,1,Potential Loyalists,East,Silver,44
+CUST01887,14,48,2123261.71,3,3,5,11,0,Champions,West,Gold,66
+CUST01888,19,45,2175943.02,2,2,5,9,0,Champions,West,Silver,29
+CUST01889,15,48,1544484.31,2,3,3,8,2,Loyal Customers,West,Bronze,24
+CUST01890,11,44,1748666.6199999999,3,2,4,9,2,Loyal Customers,East,Bronze,20
+CUST01891,35,49,1526767.77,1,3,3,7,1,Potential Loyalists,East,Bronze,27
+CUST01892,48,42,1199553.65,1,1,2,4,1,Potential Loyalists,South,Silver,51
+CUST01893,45,47,1798860.76,1,2,4,7,1,Potential Loyalists,North,Bronze,42
+CUST01894,3,61,1744216.06,5,5,4,14,0,Champions,Central,Silver,52
+CUST01895,30,40,1661603.87,1,1,4,6,1,Potential Loyalists,Central,Silver,33
+CUST01896,8,50,1224499.3499999999,4,3,2,9,2,Loyal Customers,North,Bronze,19
+CUST01897,2,45,1155445.26,5,2,2,9,2,Loyal Customers,South,Bronze,41
+CUST01898,2,45,1299912.76,5,2,2,9,2,Loyal Customers,North,Bronze,27
+CUST01899,36,49,1192004.45,1,3,2,6,1,Potential Loyalists,North,Silver,55
+CUST01900,8,54,1441880.19,4,4,3,11,0,Champions,Central,Bronze,39
+CUST01901,14,48,1392475.05,3,3,3,9,2,Loyal Customers,South,Bronze,43
+CUST01902,6,44,625950.69,4,2,1,7,2,Loyal Customers,East,Gold,60
+CUST01903,5,47,1918009.61,4,2,5,11,0,Champions,Central,Silver,56
+CUST01904,7,49,1782737.3,4,3,4,11,0,Champions,East,Silver,44
+CUST01905,3,67,1282906.28,5,5,2,12,0,Champions,South,Silver,46
+CUST01906,25,51,1110486.73,2,3,2,7,2,Loyal Customers,North,Gold,64
+CUST01907,5,52,1749893.73,4,4,4,12,0,Champions,West,Silver,55
+CUST01908,2,46,1195151.37,5,2,2,9,2,Loyal Customers,West,Bronze,37
+CUST01909,8,44,1363374.99,4,2,3,9,2,Loyal Customers,South,Bronze,44
+CUST01910,17,51,1828938.28,2,3,4,9,0,Champions,West,Silver,58
+CUST01911,13,44,813390.03,3,2,1,6,2,Loyal Customers,East,Silver,37
+CUST01912,1,61,1309642.27,5,5,2,12,0,Champions,West,Silver,61
+CUST01913,3,49,1285027.58,5,3,2,10,2,Loyal Customers,South,Gold,36
+CUST01914,38,52,805157.3099999999,1,4,1,6,1,Potential Loyalists,South,Gold,37
+CUST01915,9,48,1904947.11,4,3,5,12,0,Champions,East,Bronze,52
+CUST01916,8,44,1924306.63,4,2,5,11,2,Loyal Customers,West,Bronze,64
+CUST01917,1,46,946922.59,5,2,1,8,2,Loyal Customers,West,Bronze,19
+CUST01918,11,55,1167739.87,3,4,2,9,2,Loyal Customers,North,Silver,47
+CUST01919,9,54,1364379.71,4,4,3,11,0,Champions,Central,Bronze,51
+CUST01920,2,62,1528559.42,5,5,3,13,0,Champions,South,Bronze,39
+CUST01921,12,57,1744874.47,3,5,4,12,0,Champions,North,Bronze,20
+CUST01922,29,57,1428519.8800000001,1,5,3,9,0,Champions,South,Bronze,23
+CUST01923,15,43,844342.02,2,1,1,4,2,Loyal Customers,North,Bronze,32
+CUST01924,4,44,1143859.81,5,2,2,9,2,Loyal Customers,Central,Bronze,44
+CUST01925,5,55,1677803.94,4,4,4,12,0,Champions,North,Silver,27
+CUST01926,10,48,1267688.52,3,3,2,8,2,Loyal Customers,South,Bronze,26
+CUST01927,16,50,1701655.54,2,3,4,9,0,Champions,West,Bronze,50
+CUST01928,7,45,1317618.99,4,2,2,8,2,Loyal Customers,South,Gold,49
+CUST01929,1,62,1374690.47,5,5,3,13,0,Champions,East,Gold,65
+CUST01930,13,42,1830565.13,3,1,4,8,2,Loyal Customers,East,Bronze,23
+CUST01931,27,44,1081324.49,1,2,1,4,2,Loyal Customers,East,Bronze,58
+CUST01932,7,60,2434808.41,4,5,5,14,0,Champions,East,Silver,53
+CUST01933,15,43,1364714.81,2,1,3,6,2,Loyal Customers,Central,Bronze,19
+CUST01934,29,50,1660170.61,1,3,4,8,1,Potential Loyalists,West,Bronze,46
+CUST01935,3,44,1101613.3599999999,5,2,2,9,2,Loyal Customers,West,Bronze,21
+CUST01936,8,53,1208055.01,4,4,2,10,2,Loyal Customers,South,Bronze,18
+CUST01937,13,48,1228368.51,3,3,2,8,2,Loyal Customers,North,Silver,36
+CUST01938,8,57,1757986.26,4,5,4,13,0,Champions,South,Gold,43
+CUST01939,24,50,819711.18,2,3,1,6,2,Loyal Customers,South,Silver,42
+CUST01940,10,58,2404067.45,3,5,5,13,0,Champions,South,Silver,27
+CUST01941,1,37,1724671.1400000001,5,1,4,10,2,Loyal Customers,South,Bronze,32
+CUST01942,49,58,2216129.25,1,5,5,11,1,Potential Loyalists,West,Silver,39
+CUST01943,68,46,874843.12,1,2,1,4,1,Potential Loyalists,North,Bronze,68
+CUST01944,25,40,1241758.6,2,1,2,5,2,Loyal Customers,South,Bronze,65
+CUST01945,4,41,1055190.6199999999,5,1,1,7,2,Loyal Customers,West,Silver,38
+CUST01946,31,45,1294652.52,1,2,2,5,1,Potential Loyalists,South,Gold,39
+CUST01947,4,45,1501655.61,5,2,3,10,2,Loyal Customers,East,Bronze,53
+CUST01948,3,62,2179840.78,5,5,5,15,0,Champions,South,Gold,51
+CUST01949,4,68,2140134.23,5,5,5,15,0,Champions,South,Bronze,47
+CUST01950,5,41,1623886.63,4,1,4,9,2,Loyal Customers,Central,Bronze,42
+CUST01951,16,47,902840.3899999999,2,2,1,5,2,Loyal Customers,East,Bronze,62
+CUST01952,48,49,1704687.1199999999,1,3,4,8,1,Potential Loyalists,North,Silver,45
+CUST01953,1,47,1064684.41,5,2,1,8,2,Loyal Customers,South,Gold,18
+CUST01954,18,54,1177846.6,2,4,2,8,2,Loyal Customers,North,Silver,66
+CUST01955,58,48,1996625.83,1,3,5,9,1,Potential Loyalists,East,Bronze,62
+CUST01956,21,55,1445628.77,2,4,3,9,0,Champions,South,Bronze,21
+CUST01957,7,45,1698542.4,4,2,4,10,2,Loyal Customers,Central,Silver,24
+CUST01958,3,49,1750372.93,5,3,4,12,0,Champions,West,Bronze,66
+CUST01959,7,39,1167434.7,4,1,2,7,2,Loyal Customers,Central,Bronze,26
+CUST01960,19,59,1752290.22,2,5,4,11,0,Champions,Central,Platinum,53
+CUST01961,9,50,1339657.79,4,3,3,10,2,Loyal Customers,West,Silver,36
+CUST01962,41,37,1331525.03,1,1,2,4,1,Potential Loyalists,West,Bronze,18
+CUST01963,10,47,1576395.56,3,2,3,8,2,Loyal Customers,West,Bronze,27
+CUST01964,34,51,1571954.18,1,3,3,7,1,Potential Loyalists,South,Bronze,53
+CUST01965,24,60,1822767.73,2,5,4,11,0,Champions,North,Silver,26
+CUST01966,5,45,1470492.95,4,2,3,9,2,Loyal Customers,North,Gold,62
+CUST01967,25,52,1127746.71,2,4,2,8,2,Loyal Customers,West,Silver,63
+CUST01968,1,51,1217369.54,5,3,2,10,2,Loyal Customers,Central,Bronze,59
+CUST01969,29,60,2356910.58,1,5,5,11,0,Champions,East,Bronze,49
+CUST01970,12,51,2055431.07,3,3,5,11,0,Champions,West,Platinum,49
+CUST01971,37,45,1300130.23,1,2,2,5,1,Potential Loyalists,Central,Platinum,23
+CUST01972,11,48,1648663.24,3,3,4,10,2,Loyal Customers,Central,Silver,65
+CUST01973,10,60,1153356.77,3,5,2,10,0,Champions,South,Bronze,55
+CUST01974,22,58,2208058.28,2,5,5,12,0,Champions,South,Silver,34
+CUST01975,29,44,1228358.23,1,2,2,5,2,Loyal Customers,North,Gold,27
+CUST01976,77,46,984175.24,1,2,1,4,1,Potential Loyalists,North,Silver,67
+CUST01977,34,44,1189317.7,1,2,2,5,1,Potential Loyalists,East,Silver,44
+CUST01978,7,52,1634201.39,4,4,4,12,0,Champions,East,Bronze,67
+CUST01979,42,46,2052197.58,1,2,5,8,1,Potential Loyalists,East,Bronze,52
+CUST01980,16,51,2447910.19,2,3,5,10,0,Champions,East,Bronze,69
+CUST01981,28,54,1452369.58,1,4,3,8,1,Potential Loyalists,Central,Gold,38
+CUST01982,59,60,2211416.4,1,5,5,11,1,Potential Loyalists,Central,Silver,42
+CUST01983,5,57,1851656.2000000002,4,5,4,13,0,Champions,North,Silver,45
+CUST01984,13,51,2404790.31,3,3,5,11,0,Champions,South,Bronze,64
+CUST01985,3,51,1610894.57,5,3,4,12,0,Champions,South,Gold,32
+CUST01986,18,46,1228777.19,2,2,2,6,2,Loyal Customers,West,Gold,21
+CUST01987,6,60,1398057.92,4,5,3,12,0,Champions,Central,Bronze,46
+CUST01988,3,52,922009.53,5,4,1,10,2,Loyal Customers,East,Gold,26
+CUST01989,5,61,1767471.26,4,5,4,13,0,Champions,East,Bronze,44
+CUST01990,6,50,1485044.8900000001,4,3,3,10,2,Loyal Customers,West,Bronze,43
+CUST01991,9,60,1145163.98,4,5,2,11,0,Champions,South,Bronze,36
+CUST01992,34,46,1970065.56,1,2,5,8,1,Potential Loyalists,East,Gold,45
+CUST01993,25,60,2096773.46,2,5,5,12,0,Champions,South,Gold,34
+CUST01994,9,48,1266734.06,4,3,2,9,2,Loyal Customers,West,Bronze,60
+CUST01995,31,47,1112977.35,1,2,2,5,1,Potential Loyalists,South,Silver,58
+CUST01996,22,55,1277950.62,2,4,2,8,0,Champions,South,Silver,59
+CUST01997,6,51,1916816.7,4,3,5,12,0,Champions,South,Gold,67
+CUST01998,34,49,940461.59,1,3,1,5,1,Potential Loyalists,East,Bronze,37
+CUST01999,5,49,1599473.53,4,3,4,11,2,Loyal Customers,North,Silver,62
+CUST02000,10,47,1693241.6,3,2,4,9,2,Loyal Customers,Central,Silver,57

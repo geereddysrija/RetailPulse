@@ -1,0 +1,2001 @@
+customer_id,signup_date,age,gender,region,preferred_category,email_opt_in,loyalty_tier
+CUST00001,2023-05-11,30,F,North,Clothing,True,Bronze
+CUST00002,2023-11-11,39,F,West,Clothing,False,Silver
+CUST00003,2021-05-02,60,M,South,Clothing,False,Bronze
+CUST00004,2022-04-12,54,F,East,Electronics,True,Bronze
+CUST00005,2021-11-27,50,M,South,Beauty,True,Silver
+CUST00006,2021-03-29,20,M,Central,Home & Garden,True,Platinum
+CUST00007,2023-05-22,36,M,East,Food,False,Silver
+CUST00008,2021-05-11,40,M,South,Electronics,False,Gold
+CUST00009,2023-02-09,46,F,East,Beauty,False,Platinum
+CUST00010,2021-12-10,47,M,North,Clothing,False,Bronze
+CUST00011,2023-03-17,56,M,West,Beauty,True,Bronze
+CUST00012,2022-01-21,61,M,South,Electronics,False,Silver
+CUST00013,2023-08-14,64,F,Central,Electronics,True,Gold
+CUST00014,2021-10-04,42,F,North,Electronics,True,Silver
+CUST00015,2022-04-05,54,M,South,Home & Garden,True,Platinum
+CUST00016,2021-01-22,64,M,North,Sports,False,Bronze
+CUST00017,2021-09-10,25,F,Central,Food,False,Bronze
+CUST00018,2023-01-18,59,M,South,Home & Garden,True,Silver
+CUST00019,2023-05-07,33,F,Central,Home & Garden,False,Bronze
+CUST00020,2022-04-20,25,M,East,Sports,False,Bronze
+CUST00021,2023-12-19,18,F,Central,Home & Garden,True,Bronze
+CUST00022,2022-05-26,61,M,East,Electronics,True,Bronze
+CUST00023,2022-12-01,22,F,South,Electronics,False,Silver
+CUST00024,2023-09-03,20,M,East,Beauty,True,Gold
+CUST00025,2021-07-09,18,Other,South,Clothing,True,Gold
+CUST00026,2023-08-16,21,M,South,Home & Garden,False,Silver
+CUST00027,2022-11-18,57,F,West,Clothing,False,Bronze
+CUST00028,2023-08-16,52,M,South,Food,True,Silver
+CUST00029,2022-07-17,49,M,East,Electronics,False,Bronze
+CUST00030,2023-04-12,59,F,West,Beauty,True,Bronze
+CUST00031,2022-10-09,51,M,West,Food,True,Bronze
+CUST00032,2021-01-21,60,F,South,Beauty,True,Gold
+CUST00033,2023-04-21,42,F,Central,Sports,True,Gold
+CUST00034,2021-06-16,27,F,Central,Electronics,False,Silver
+CUST00035,2022-01-23,38,M,West,Food,True,Silver
+CUST00036,2022-08-24,63,F,South,Sports,True,Bronze
+CUST00037,2021-11-12,56,M,Central,Food,True,Silver
+CUST00038,2021-01-14,44,F,South,Beauty,False,Silver
+CUST00039,2021-08-30,44,F,South,Sports,True,Bronze
+CUST00040,2023-02-16,19,F,West,Sports,True,Bronze
+CUST00041,2022-07-19,58,F,West,Electronics,True,Gold
+CUST00042,2023-06-17,65,F,North,Clothing,False,Silver
+CUST00043,2021-04-02,30,M,Central,Beauty,True,Gold
+CUST00044,2023-08-14,26,F,Central,Beauty,True,Gold
+CUST00045,2022-05-24,69,M,Central,Sports,True,Platinum
+CUST00046,2023-02-15,53,F,East,Sports,False,Bronze
+CUST00047,2021-02-04,39,F,South,Electronics,True,Bronze
+CUST00048,2021-07-25,59,F,West,Clothing,True,Bronze
+CUST00049,2023-10-23,43,M,Central,Beauty,True,Bronze
+CUST00050,2023-10-19,29,F,North,Home & Garden,True,Silver
+CUST00051,2022-07-20,34,M,Central,Home & Garden,False,Silver
+CUST00052,2022-12-04,31,M,South,Clothing,True,Silver
+CUST00053,2022-02-06,31,M,South,Food,False,Bronze
+CUST00054,2022-12-31,51,M,West,Electronics,False,Gold
+CUST00055,2021-06-11,37,M,East,Clothing,True,Bronze
+CUST00056,2021-07-21,28,F,West,Home & Garden,False,Bronze
+CUST00057,2023-09-23,33,M,Central,Sports,False,Silver
+CUST00058,2021-09-27,68,M,North,Home & Garden,False,Silver
+CUST00059,2023-03-27,48,F,West,Sports,True,Bronze
+CUST00060,2022-04-01,23,M,East,Electronics,True,Bronze
+CUST00061,2023-10-14,36,F,West,Sports,True,Silver
+CUST00062,2021-10-23,54,F,South,Clothing,False,Bronze
+CUST00063,2022-12-21,21,F,Central,Sports,True,Bronze
+CUST00064,2021-12-04,64,F,Central,Food,True,Silver
+CUST00065,2023-05-29,21,F,Central,Clothing,True,Bronze
+CUST00066,2023-12-13,37,F,Central,Electronics,True,Bronze
+CUST00067,2023-03-03,27,M,Central,Clothing,True,Bronze
+CUST00068,2021-08-05,41,F,Central,Food,True,Platinum
+CUST00069,2023-02-03,52,M,North,Electronics,True,Platinum
+CUST00070,2021-07-07,43,F,East,Home & Garden,False,Bronze
+CUST00071,2022-01-15,54,M,Central,Food,True,Bronze
+CUST00072,2022-05-08,55,F,East,Electronics,False,Bronze
+CUST00073,2023-12-01,38,M,Central,Sports,True,Bronze
+CUST00074,2021-01-15,57,F,West,Clothing,True,Silver
+CUST00075,2021-03-06,56,M,Central,Electronics,False,Silver
+CUST00076,2022-06-05,38,F,South,Clothing,False,Bronze
+CUST00077,2022-10-10,27,F,North,Sports,True,Bronze
+CUST00078,2023-12-23,55,M,West,Electronics,False,Bronze
+CUST00079,2022-08-16,63,F,West,Home & Garden,False,Bronze
+CUST00080,2022-01-27,21,F,South,Food,False,Bronze
+CUST00081,2022-02-23,62,F,Central,Electronics,True,Silver
+CUST00082,2021-10-16,37,M,North,Sports,True,Silver
+CUST00083,2022-01-14,34,M,West,Electronics,True,Silver
+CUST00084,2021-08-19,24,M,North,Clothing,True,Bronze
+CUST00085,2023-10-15,21,M,West,Beauty,True,Silver
+CUST00086,2021-02-10,46,F,Central,Electronics,False,Bronze
+CUST00087,2023-11-18,31,M,West,Home & Garden,True,Bronze
+CUST00088,2021-05-15,20,F,West,Electronics,True,Silver
+CUST00089,2021-07-20,41,M,East,Food,True,Bronze
+CUST00090,2023-02-19,54,F,Central,Electronics,False,Silver
+CUST00091,2023-07-19,33,F,South,Beauty,True,Silver
+CUST00092,2023-11-23,69,F,South,Clothing,False,Gold
+CUST00093,2023-12-08,21,M,Central,Electronics,True,Platinum
+CUST00094,2022-05-18,41,M,South,Home & Garden,False,Bronze
+CUST00095,2022-02-11,51,M,Central,Sports,False,Platinum
+CUST00096,2023-03-16,47,M,South,Electronics,True,Silver
+CUST00097,2021-04-09,35,M,East,Electronics,False,Silver
+CUST00098,2022-11-15,36,M,South,Food,True,Bronze
+CUST00099,2022-12-27,48,M,West,Home & Garden,True,Gold
+CUST00100,2023-08-19,36,F,Central,Beauty,True,Bronze
+CUST00101,2022-09-05,66,M,North,Sports,True,Gold
+CUST00102,2022-10-05,63,F,North,Clothing,False,Bronze
+CUST00103,2023-10-26,36,M,Central,Electronics,True,Silver
+CUST00104,2022-05-18,39,F,East,Beauty,True,Bronze
+CUST00105,2023-02-06,41,F,South,Sports,True,Bronze
+CUST00106,2022-02-02,62,F,East,Clothing,True,Bronze
+CUST00107,2023-05-21,29,F,North,Beauty,True,Bronze
+CUST00108,2023-03-06,47,M,Central,Home & Garden,False,Bronze
+CUST00109,2022-01-28,55,F,Central,Home & Garden,True,Bronze
+CUST00110,2021-07-26,48,M,East,Sports,True,Silver
+CUST00111,2023-11-05,53,M,East,Clothing,True,Gold
+CUST00112,2023-06-11,36,F,South,Home & Garden,True,Silver
+CUST00113,2023-05-14,65,F,West,Sports,True,Bronze
+CUST00114,2023-01-13,62,M,West,Home & Garden,False,Bronze
+CUST00115,2022-07-18,53,F,South,Home & Garden,True,Bronze
+CUST00116,2023-10-18,47,F,West,Beauty,True,Gold
+CUST00117,2021-04-06,66,M,North,Beauty,True,Gold
+CUST00118,2022-04-30,50,M,West,Home & Garden,True,Bronze
+CUST00119,2021-08-19,35,M,South,Food,False,Bronze
+CUST00120,2023-01-19,69,M,West,Beauty,True,Gold
+CUST00121,2022-06-25,66,M,Central,Clothing,True,Gold
+CUST00122,2023-11-26,45,M,East,Sports,False,Gold
+CUST00123,2022-06-09,64,M,North,Sports,True,Gold
+CUST00124,2022-08-01,28,F,Central,Clothing,True,Bronze
+CUST00125,2022-11-13,62,F,Central,Clothing,True,Bronze
+CUST00126,2022-07-11,50,Other,South,Clothing,True,Bronze
+CUST00127,2023-10-10,34,M,East,Clothing,False,Bronze
+CUST00128,2022-10-08,23,F,East,Electronics,True,Bronze
+CUST00129,2023-03-07,21,F,North,Sports,False,Silver
+CUST00130,2023-11-18,37,F,South,Electronics,True,Bronze
+CUST00131,2021-07-09,65,M,North,Home & Garden,False,Bronze
+CUST00132,2022-09-25,64,F,West,Home & Garden,True,Bronze
+CUST00133,2022-09-20,44,M,Central,Sports,True,Bronze
+CUST00134,2023-08-31,32,M,North,Home & Garden,True,Bronze
+CUST00135,2022-12-11,23,F,Central,Clothing,True,Gold
+CUST00136,2022-10-11,64,F,South,Electronics,True,Gold
+CUST00137,2021-11-14,31,M,West,Clothing,False,Bronze
+CUST00138,2022-11-15,28,F,South,Home & Garden,False,Silver
+CUST00139,2022-10-26,56,F,West,Beauty,True,Bronze
+CUST00140,2022-03-18,26,F,West,Electronics,True,Silver
+CUST00141,2022-07-18,43,F,Central,Clothing,False,Bronze
+CUST00142,2023-08-10,33,M,South,Sports,True,Bronze
+CUST00143,2022-11-30,22,Other,South,Clothing,False,Gold
+CUST00144,2021-04-23,69,F,North,Beauty,True,Bronze
+CUST00145,2021-01-02,27,M,South,Home & Garden,True,Bronze
+CUST00146,2022-10-04,67,F,North,Electronics,True,Bronze
+CUST00147,2021-08-08,20,F,East,Sports,True,Bronze
+CUST00148,2023-05-05,30,F,East,Electronics,True,Bronze
+CUST00149,2022-01-20,60,F,East,Sports,False,Gold
+CUST00150,2023-12-13,66,F,South,Electronics,False,Silver
+CUST00151,2022-12-31,47,F,South,Home & Garden,True,Silver
+CUST00152,2021-09-04,62,F,North,Sports,True,Bronze
+CUST00153,2023-04-16,23,F,West,Food,True,Bronze
+CUST00154,2021-07-22,34,M,North,Electronics,False,Bronze
+CUST00155,2021-05-03,62,F,East,Electronics,True,Bronze
+CUST00156,2022-02-05,68,M,North,Clothing,True,Silver
+CUST00157,2023-02-06,36,F,West,Sports,True,Bronze
+CUST00158,2021-10-21,59,F,South,Beauty,True,Gold
+CUST00159,2021-10-07,52,F,North,Food,False,Bronze
+CUST00160,2023-06-03,63,F,East,Home & Garden,True,Bronze
+CUST00161,2021-07-17,43,F,East,Clothing,True,Bronze
+CUST00162,2023-09-09,68,M,South,Food,True,Bronze
+CUST00163,2023-01-22,22,F,North,Sports,True,Bronze
+CUST00164,2021-05-24,46,M,West,Food,True,Bronze
+CUST00165,2022-09-01,54,M,South,Electronics,True,Bronze
+CUST00166,2021-07-06,37,M,North,Electronics,True,Silver
+CUST00167,2022-04-09,66,F,Central,Clothing,True,Silver
+CUST00168,2022-10-22,38,F,East,Sports,True,Bronze
+CUST00169,2023-02-03,27,F,West,Sports,True,Bronze
+CUST00170,2023-08-13,22,M,West,Food,False,Silver
+CUST00171,2022-02-07,53,F,West,Clothing,True,Platinum
+CUST00172,2021-05-27,23,M,East,Sports,True,Silver
+CUST00173,2023-05-14,43,M,North,Beauty,True,Bronze
+CUST00174,2022-05-04,21,F,South,Beauty,True,Silver
+CUST00175,2023-07-18,56,M,North,Electronics,True,Silver
+CUST00176,2022-07-05,56,M,South,Food,False,Bronze
+CUST00177,2021-12-04,67,M,West,Home & Garden,True,Gold
+CUST00178,2023-05-22,52,M,North,Electronics,True,Bronze
+CUST00179,2022-10-03,18,M,West,Clothing,False,Platinum
+CUST00180,2022-04-18,41,M,Central,Sports,True,Silver
+CUST00181,2021-05-31,53,F,West,Electronics,False,Silver
+CUST00182,2021-09-20,23,F,West,Home & Garden,True,Silver
+CUST00183,2021-05-24,58,F,South,Home & Garden,False,Bronze
+CUST00184,2021-12-12,63,Other,Central,Beauty,False,Silver
+CUST00185,2022-09-16,61,M,West,Clothing,False,Gold
+CUST00186,2023-10-14,48,F,West,Electronics,False,Silver
+CUST00187,2023-05-31,37,Other,Central,Food,False,Gold
+CUST00188,2021-01-02,41,M,Central,Electronics,False,Gold
+CUST00189,2023-06-16,42,F,North,Beauty,True,Platinum
+CUST00190,2021-09-11,53,M,South,Home & Garden,True,Silver
+CUST00191,2022-03-29,38,M,Central,Clothing,True,Silver
+CUST00192,2023-11-27,47,M,Central,Clothing,False,Bronze
+CUST00193,2023-10-12,41,F,East,Food,False,Silver
+CUST00194,2021-01-09,61,F,Central,Clothing,False,Bronze
+CUST00195,2023-03-27,59,F,South,Beauty,False,Bronze
+CUST00196,2021-07-27,47,M,West,Beauty,True,Bronze
+CUST00197,2022-02-08,39,M,West,Beauty,True,Gold
+CUST00198,2021-06-01,45,M,West,Clothing,True,Gold
+CUST00199,2021-02-23,24,M,West,Clothing,True,Silver
+CUST00200,2022-09-20,52,F,East,Beauty,True,Bronze
+CUST00201,2022-08-10,45,M,Central,Clothing,False,Silver
+CUST00202,2021-04-14,31,F,West,Clothing,False,Silver
+CUST00203,2021-09-11,27,F,North,Home & Garden,True,Bronze
+CUST00204,2022-05-25,33,M,West,Electronics,True,Bronze
+CUST00205,2021-04-09,33,F,Central,Sports,True,Bronze
+CUST00206,2021-06-02,48,M,West,Clothing,True,Silver
+CUST00207,2023-07-03,59,M,East,Sports,True,Silver
+CUST00208,2023-05-28,42,M,South,Sports,True,Bronze
+CUST00209,2021-12-04,30,F,South,Home & Garden,True,Platinum
+CUST00210,2023-04-02,23,M,Central,Clothing,True,Bronze
+CUST00211,2023-08-15,61,F,South,Beauty,False,Bronze
+CUST00212,2021-06-10,26,F,South,Sports,True,Bronze
+CUST00213,2023-03-12,62,M,North,Clothing,True,Bronze
+CUST00214,2022-02-02,53,F,Central,Food,True,Bronze
+CUST00215,2023-03-27,60,F,Central,Beauty,True,Bronze
+CUST00216,2022-02-05,37,M,South,Food,True,Silver
+CUST00217,2022-10-02,35,M,South,Food,False,Bronze
+CUST00218,2023-11-23,60,F,South,Sports,True,Silver
+CUST00219,2022-11-19,38,M,East,Food,True,Silver
+CUST00220,2022-04-05,21,F,West,Home & Garden,True,Bronze
+CUST00221,2023-08-13,67,M,East,Home & Garden,True,Silver
+CUST00222,2022-04-15,50,M,Central,Sports,True,Bronze
+CUST00223,2023-11-12,44,M,North,Clothing,True,Gold
+CUST00224,2023-01-20,24,M,West,Electronics,False,Gold
+CUST00225,2021-02-07,23,F,North,Clothing,False,Bronze
+CUST00226,2021-08-18,32,M,Central,Clothing,False,Gold
+CUST00227,2022-07-17,35,F,Central,Clothing,True,Silver
+CUST00228,2022-03-14,49,F,North,Clothing,True,Gold
+CUST00229,2021-01-27,28,F,North,Beauty,False,Silver
+CUST00230,2021-08-14,37,F,North,Electronics,True,Bronze
+CUST00231,2023-03-09,41,M,Central,Beauty,True,Gold
+CUST00232,2021-10-11,32,M,South,Food,True,Bronze
+CUST00233,2023-05-29,65,F,North,Clothing,True,Bronze
+CUST00234,2023-08-18,24,M,West,Home & Garden,True,Bronze
+CUST00235,2022-03-29,38,F,Central,Sports,True,Bronze
+CUST00236,2023-10-17,59,M,East,Sports,True,Silver
+CUST00237,2023-03-27,43,F,East,Beauty,False,Silver
+CUST00238,2022-10-21,61,F,West,Beauty,True,Gold
+CUST00239,2022-07-01,31,F,South,Home & Garden,True,Bronze
+CUST00240,2023-12-09,54,F,North,Clothing,True,Platinum
+CUST00241,2021-01-17,38,F,Central,Electronics,True,Gold
+CUST00242,2021-06-07,35,F,North,Food,True,Bronze
+CUST00243,2022-04-22,22,F,Central,Sports,False,Bronze
+CUST00244,2023-12-06,20,M,East,Food,True,Gold
+CUST00245,2022-06-02,40,M,North,Electronics,False,Silver
+CUST00246,2021-04-09,43,M,West,Beauty,True,Silver
+CUST00247,2023-11-27,54,F,South,Sports,True,Silver
+CUST00248,2021-10-07,41,M,West,Food,False,Bronze
+CUST00249,2022-05-12,66,F,South,Beauty,True,Bronze
+CUST00250,2021-10-29,36,F,North,Electronics,True,Silver
+CUST00251,2021-06-30,68,F,North,Food,True,Bronze
+CUST00252,2022-08-30,42,F,South,Clothing,True,Silver
+CUST00253,2022-12-01,38,M,East,Beauty,True,Gold
+CUST00254,2023-09-20,29,F,Central,Electronics,True,Silver
+CUST00255,2021-07-10,58,F,West,Food,True,Platinum
+CUST00256,2021-09-10,50,M,West,Clothing,True,Bronze
+CUST00257,2023-09-08,67,M,West,Clothing,False,Silver
+CUST00258,2023-07-17,21,F,North,Electronics,False,Silver
+CUST00259,2021-05-08,59,F,West,Home & Garden,False,Platinum
+CUST00260,2021-01-18,24,M,Central,Sports,True,Silver
+CUST00261,2022-07-20,39,F,Central,Electronics,False,Bronze
+CUST00262,2022-07-24,50,F,South,Clothing,True,Platinum
+CUST00263,2022-11-17,34,M,North,Clothing,False,Silver
+CUST00264,2022-09-18,41,Other,Central,Electronics,True,Bronze
+CUST00265,2023-05-04,51,F,East,Home & Garden,True,Silver
+CUST00266,2023-08-20,45,F,North,Sports,False,Gold
+CUST00267,2021-06-04,60,F,North,Food,True,Silver
+CUST00268,2022-05-05,58,M,Central,Electronics,True,Bronze
+CUST00269,2023-02-24,56,M,East,Sports,False,Gold
+CUST00270,2021-09-03,39,M,South,Sports,False,Silver
+CUST00271,2023-11-29,66,M,Central,Beauty,False,Silver
+CUST00272,2023-01-29,34,M,East,Clothing,True,Bronze
+CUST00273,2022-06-22,51,F,North,Food,True,Bronze
+CUST00274,2023-07-10,23,F,East,Electronics,True,Silver
+CUST00275,2022-02-12,63,F,North,Clothing,True,Gold
+CUST00276,2022-06-09,23,F,Central,Beauty,True,Bronze
+CUST00277,2023-04-08,51,F,Central,Beauty,True,Bronze
+CUST00278,2023-06-22,18,M,West,Clothing,True,Bronze
+CUST00279,2021-02-05,27,M,West,Home & Garden,True,Silver
+CUST00280,2022-11-16,38,F,West,Sports,False,Bronze
+CUST00281,2021-01-20,22,F,Central,Electronics,False,Bronze
+CUST00282,2021-11-17,19,M,South,Electronics,False,Bronze
+CUST00283,2022-05-27,39,F,Central,Electronics,False,Silver
+CUST00284,2022-02-04,65,M,East,Clothing,True,Bronze
+CUST00285,2022-10-16,19,F,Central,Home & Garden,False,Bronze
+CUST00286,2023-08-30,27,F,Central,Food,True,Gold
+CUST00287,2022-04-16,51,F,North,Beauty,False,Bronze
+CUST00288,2023-04-14,33,Other,North,Clothing,False,Bronze
+CUST00289,2022-12-28,65,F,North,Food,False,Gold
+CUST00290,2023-05-04,68,F,Central,Beauty,True,Bronze
+CUST00291,2021-02-20,56,F,South,Beauty,True,Silver
+CUST00292,2022-07-29,39,F,East,Home & Garden,True,Bronze
+CUST00293,2021-05-30,29,F,East,Sports,True,Silver
+CUST00294,2021-11-10,41,M,South,Electronics,True,Bronze
+CUST00295,2022-07-24,64,M,South,Food,True,Gold
+CUST00296,2021-11-01,57,F,East,Clothing,True,Bronze
+CUST00297,2022-11-13,55,M,West,Food,True,Bronze
+CUST00298,2023-04-18,27,M,North,Sports,False,Silver
+CUST00299,2023-12-14,52,Other,North,Electronics,True,Platinum
+CUST00300,2023-09-30,68,F,East,Food,True,Bronze
+CUST00301,2022-03-20,66,F,South,Sports,False,Gold
+CUST00302,2022-09-05,49,M,West,Clothing,True,Bronze
+CUST00303,2023-09-20,24,M,East,Home & Garden,False,Silver
+CUST00304,2021-09-21,38,M,North,Beauty,True,Bronze
+CUST00305,2023-12-13,37,M,Central,Clothing,True,Silver
+CUST00306,2023-10-01,43,M,South,Electronics,True,Bronze
+CUST00307,2021-01-05,21,M,Central,Beauty,True,Bronze
+CUST00308,2023-02-13,63,F,East,Clothing,True,Bronze
+CUST00309,2023-05-27,69,F,North,Clothing,True,Bronze
+CUST00310,2023-09-19,39,M,West,Clothing,True,Gold
+CUST00311,2023-06-03,32,M,Central,Clothing,True,Platinum
+CUST00312,2021-02-16,57,F,West,Beauty,True,Silver
+CUST00313,2023-05-17,38,M,North,Electronics,True,Bronze
+CUST00314,2023-04-03,32,F,Central,Sports,True,Bronze
+CUST00315,2023-07-25,39,M,West,Food,True,Silver
+CUST00316,2022-10-18,69,M,West,Home & Garden,True,Platinum
+CUST00317,2021-09-26,45,M,Central,Food,True,Bronze
+CUST00318,2022-01-05,31,M,North,Food,True,Gold
+CUST00319,2022-09-28,44,F,West,Home & Garden,False,Platinum
+CUST00320,2022-10-19,58,F,East,Beauty,True,Gold
+CUST00321,2021-04-30,57,F,Central,Electronics,False,Bronze
+CUST00322,2023-04-11,45,M,South,Home & Garden,False,Bronze
+CUST00323,2023-12-18,43,F,South,Electronics,True,Bronze
+CUST00324,2023-01-11,66,F,North,Beauty,True,Silver
+CUST00325,2021-04-27,19,F,East,Food,False,Bronze
+CUST00326,2023-03-02,42,M,West,Electronics,False,Bronze
+CUST00327,2023-10-10,20,M,South,Beauty,True,Silver
+CUST00328,2023-12-18,25,F,North,Beauty,False,Bronze
+CUST00329,2022-09-26,61,F,East,Sports,False,Bronze
+CUST00330,2022-05-28,50,M,East,Home & Garden,True,Silver
+CUST00331,2023-03-13,59,M,North,Sports,False,Silver
+CUST00332,2022-07-14,69,F,North,Food,True,Silver
+CUST00333,2022-05-03,52,F,West,Home & Garden,True,Bronze
+CUST00334,2023-06-16,23,M,North,Food,False,Silver
+CUST00335,2022-12-05,56,F,West,Sports,False,Silver
+CUST00336,2022-08-04,69,F,West,Beauty,True,Bronze
+CUST00337,2023-03-01,40,F,Central,Food,True,Silver
+CUST00338,2023-05-11,42,F,East,Home & Garden,True,Bronze
+CUST00339,2021-09-04,67,M,East,Home & Garden,False,Bronze
+CUST00340,2021-06-03,60,F,East,Food,True,Bronze
+CUST00341,2023-09-24,36,M,Central,Home & Garden,False,Bronze
+CUST00342,2022-11-28,22,F,West,Beauty,False,Bronze
+CUST00343,2023-12-29,68,F,West,Beauty,True,Gold
+CUST00344,2023-12-07,28,M,North,Home & Garden,True,Bronze
+CUST00345,2023-10-06,29,F,Central,Food,True,Platinum
+CUST00346,2021-04-04,27,Other,North,Sports,True,Silver
+CUST00347,2023-08-16,25,M,Central,Home & Garden,True,Bronze
+CUST00348,2023-10-09,41,F,North,Home & Garden,True,Bronze
+CUST00349,2022-03-29,45,F,South,Home & Garden,True,Silver
+CUST00350,2023-07-01,58,F,East,Home & Garden,True,Silver
+CUST00351,2021-08-06,53,M,East,Food,True,Bronze
+CUST00352,2022-04-19,54,M,West,Sports,True,Bronze
+CUST00353,2022-03-08,38,M,South,Sports,True,Silver
+CUST00354,2021-12-07,25,F,East,Electronics,True,Bronze
+CUST00355,2022-07-05,26,M,West,Home & Garden,True,Gold
+CUST00356,2021-12-23,64,F,South,Home & Garden,True,Silver
+CUST00357,2021-01-23,32,M,East,Electronics,True,Bronze
+CUST00358,2022-06-06,65,F,North,Sports,False,Bronze
+CUST00359,2023-03-13,63,M,Central,Clothing,True,Bronze
+CUST00360,2023-02-01,57,M,South,Beauty,True,Gold
+CUST00361,2022-03-18,35,M,West,Clothing,False,Bronze
+CUST00362,2023-02-08,59,M,South,Sports,True,Bronze
+CUST00363,2023-10-13,37,F,West,Home & Garden,True,Silver
+CUST00364,2022-05-31,23,F,South,Clothing,False,Bronze
+CUST00365,2023-11-06,29,F,West,Food,False,Bronze
+CUST00366,2023-03-03,19,F,East,Food,False,Gold
+CUST00367,2021-12-02,24,F,North,Electronics,False,Bronze
+CUST00368,2021-09-15,33,F,East,Sports,True,Gold
+CUST00369,2022-05-12,20,F,North,Sports,True,Gold
+CUST00370,2023-06-15,62,F,East,Clothing,True,Bronze
+CUST00371,2021-06-09,20,M,East,Home & Garden,True,Bronze
+CUST00372,2023-05-02,44,F,South,Sports,True,Bronze
+CUST00373,2022-11-21,67,M,Central,Clothing,False,Silver
+CUST00374,2022-01-15,60,F,West,Clothing,True,Bronze
+CUST00375,2023-08-15,57,F,West,Beauty,True,Platinum
+CUST00376,2022-11-22,55,M,West,Beauty,False,Silver
+CUST00377,2023-12-03,50,M,North,Sports,False,Bronze
+CUST00378,2021-10-12,45,F,West,Clothing,True,Silver
+CUST00379,2022-02-01,18,F,West,Electronics,False,Bronze
+CUST00380,2021-01-12,25,M,South,Electronics,False,Gold
+CUST00381,2022-05-14,54,F,East,Beauty,True,Silver
+CUST00382,2023-01-24,49,F,West,Sports,True,Bronze
+CUST00383,2021-02-04,65,F,Central,Home & Garden,True,Bronze
+CUST00384,2022-12-28,60,Other,West,Electronics,True,Gold
+CUST00385,2023-04-29,54,F,North,Electronics,True,Silver
+CUST00386,2021-03-31,21,M,North,Beauty,False,Platinum
+CUST00387,2023-02-15,47,F,North,Beauty,False,Bronze
+CUST00388,2022-08-28,23,F,West,Sports,False,Bronze
+CUST00389,2023-08-28,63,M,South,Beauty,False,Bronze
+CUST00390,2023-10-19,36,M,Central,Food,False,Silver
+CUST00391,2022-02-22,49,M,West,Clothing,True,Bronze
+CUST00392,2021-04-25,26,F,South,Electronics,True,Bronze
+CUST00393,2022-09-09,29,F,South,Food,False,Silver
+CUST00394,2023-04-06,28,F,West,Home & Garden,True,Silver
+CUST00395,2022-02-17,63,F,West,Food,True,Bronze
+CUST00396,2022-12-30,33,F,South,Sports,True,Bronze
+CUST00397,2023-10-18,18,M,South,Home & Garden,False,Silver
+CUST00398,2023-01-31,62,M,South,Home & Garden,True,Bronze
+CUST00399,2022-11-07,38,M,West,Beauty,False,Bronze
+CUST00400,2022-04-02,47,M,South,Food,True,Bronze
+CUST00401,2023-07-09,30,F,North,Sports,True,Silver
+CUST00402,2021-07-11,51,F,West,Electronics,True,Gold
+CUST00403,2023-01-09,21,M,North,Beauty,False,Bronze
+CUST00404,2023-09-05,45,F,East,Food,True,Bronze
+CUST00405,2023-10-06,55,F,West,Electronics,False,Gold
+CUST00406,2021-04-06,48,M,East,Food,True,Platinum
+CUST00407,2022-10-25,44,M,South,Beauty,True,Silver
+CUST00408,2021-02-06,22,M,South,Electronics,True,Platinum
+CUST00409,2021-10-06,42,M,Central,Beauty,True,Silver
+CUST00410,2021-08-05,20,F,South,Food,True,Silver
+CUST00411,2023-05-17,50,M,East,Home & Garden,True,Bronze
+CUST00412,2023-05-23,21,M,South,Clothing,False,Bronze
+CUST00413,2021-03-03,42,F,West,Home & Garden,True,Bronze
+CUST00414,2022-08-19,37,Other,South,Beauty,True,Gold
+CUST00415,2022-12-30,51,M,Central,Beauty,False,Gold
+CUST00416,2022-02-01,43,M,South,Beauty,True,Silver
+CUST00417,2022-11-30,22,M,East,Electronics,True,Bronze
+CUST00418,2023-11-09,52,M,East,Sports,True,Bronze
+CUST00419,2021-06-26,45,M,South,Beauty,True,Bronze
+CUST00420,2022-01-31,46,F,East,Home & Garden,True,Bronze
+CUST00421,2022-03-21,26,M,East,Clothing,False,Silver
+CUST00422,2021-03-17,69,M,Central,Beauty,True,Gold
+CUST00423,2021-09-22,55,F,West,Beauty,True,Bronze
+CUST00424,2022-03-31,67,M,Central,Beauty,True,Bronze
+CUST00425,2022-12-19,23,M,North,Electronics,False,Silver
+CUST00426,2023-01-05,36,M,Central,Beauty,True,Bronze
+CUST00427,2023-05-01,61,Other,South,Home & Garden,False,Gold
+CUST00428,2021-05-24,28,M,West,Food,False,Bronze
+CUST00429,2023-06-04,19,F,South,Sports,False,Bronze
+CUST00430,2023-12-29,64,F,North,Beauty,False,Bronze
+CUST00431,2022-01-31,61,M,West,Electronics,True,Bronze
+CUST00432,2023-11-15,61,Other,East,Home & Garden,False,Silver
+CUST00433,2023-08-06,26,M,Central,Beauty,True,Bronze
+CUST00434,2023-06-10,38,M,South,Electronics,False,Bronze
+CUST00435,2022-07-23,41,F,North,Food,True,Bronze
+CUST00436,2023-11-29,51,F,East,Clothing,False,Bronze
+CUST00437,2021-04-19,39,F,Central,Beauty,True,Bronze
+CUST00438,2023-12-02,20,M,East,Home & Garden,True,Silver
+CUST00439,2023-07-24,29,M,Central,Electronics,False,Silver
+CUST00440,2022-02-02,45,F,West,Electronics,True,Gold
+CUST00441,2022-09-26,47,M,East,Beauty,True,Bronze
+CUST00442,2023-01-03,43,M,East,Electronics,True,Bronze
+CUST00443,2021-08-23,65,M,East,Clothing,False,Bronze
+CUST00444,2022-10-20,38,M,West,Electronics,True,Bronze
+CUST00445,2023-01-21,45,F,North,Sports,True,Silver
+CUST00446,2022-08-11,43,M,Central,Sports,True,Gold
+CUST00447,2023-10-30,50,Other,East,Electronics,True,Silver
+CUST00448,2023-08-12,38,M,West,Beauty,False,Bronze
+CUST00449,2022-05-07,52,F,North,Sports,False,Bronze
+CUST00450,2023-07-02,69,M,Central,Home & Garden,True,Gold
+CUST00451,2021-06-19,51,M,West,Sports,True,Bronze
+CUST00452,2023-08-04,58,M,Central,Electronics,False,Bronze
+CUST00453,2023-03-06,68,M,East,Beauty,True,Platinum
+CUST00454,2022-09-26,64,F,North,Food,True,Silver
+CUST00455,2021-01-29,35,Other,West,Beauty,True,Silver
+CUST00456,2021-12-05,28,F,North,Beauty,True,Bronze
+CUST00457,2022-05-15,40,M,East,Beauty,True,Bronze
+CUST00458,2022-05-26,65,M,North,Home & Garden,True,Bronze
+CUST00459,2021-08-05,39,M,North,Clothing,True,Silver
+CUST00460,2023-12-30,34,F,South,Electronics,True,Bronze
+CUST00461,2022-03-21,22,F,North,Clothing,False,Gold
+CUST00462,2023-05-26,61,F,Central,Food,True,Gold
+CUST00463,2021-06-16,28,M,West,Clothing,False,Silver
+CUST00464,2021-04-01,47,F,South,Electronics,True,Bronze
+CUST00465,2022-12-15,32,M,West,Electronics,False,Bronze
+CUST00466,2021-02-08,44,F,West,Food,False,Silver
+CUST00467,2021-06-22,52,F,East,Electronics,False,Silver
+CUST00468,2022-10-15,50,F,East,Food,False,Silver
+CUST00469,2023-01-24,37,F,South,Food,True,Bronze
+CUST00470,2023-12-18,33,M,East,Electronics,True,Silver
+CUST00471,2022-04-21,51,F,East,Sports,True,Silver
+CUST00472,2022-04-01,19,M,East,Food,True,Bronze
+CUST00473,2023-04-09,52,F,West,Electronics,True,Silver
+CUST00474,2023-06-14,57,M,South,Sports,False,Silver
+CUST00475,2023-10-22,45,F,West,Food,True,Bronze
+CUST00476,2022-01-22,64,F,Central,Sports,True,Bronze
+CUST00477,2021-12-14,56,F,West,Home & Garden,False,Silver
+CUST00478,2021-07-09,23,F,Central,Beauty,True,Bronze
+CUST00479,2022-05-20,26,F,North,Home & Garden,True,Silver
+CUST00480,2023-04-04,37,F,North,Sports,False,Silver
+CUST00481,2023-07-18,18,F,Central,Food,True,Gold
+CUST00482,2023-07-23,25,F,Central,Electronics,True,Silver
+CUST00483,2021-05-14,40,M,West,Clothing,False,Bronze
+CUST00484,2021-02-27,20,Other,Central,Electronics,False,Bronze
+CUST00485,2022-11-16,21,F,South,Clothing,False,Gold
+CUST00486,2022-11-03,42,F,North,Clothing,True,Bronze
+CUST00487,2021-06-22,64,M,North,Food,False,Silver
+CUST00488,2023-03-26,55,M,Central,Sports,True,Silver
+CUST00489,2021-03-21,32,F,East,Electronics,True,Bronze
+CUST00490,2023-06-05,38,M,East,Sports,True,Bronze
+CUST00491,2021-07-22,52,F,Central,Home & Garden,True,Silver
+CUST00492,2023-02-03,63,F,South,Food,True,Gold
+CUST00493,2021-02-16,69,M,East,Food,True,Bronze
+CUST00494,2022-10-18,31,F,Central,Home & Garden,True,Gold
+CUST00495,2022-04-16,53,F,South,Electronics,True,Silver
+CUST00496,2023-08-29,29,F,South,Beauty,False,Platinum
+CUST00497,2023-11-02,34,F,West,Home & Garden,True,Bronze
+CUST00498,2023-01-06,56,M,South,Electronics,True,Bronze
+CUST00499,2023-02-23,26,F,East,Clothing,True,Gold
+CUST00500,2023-08-26,52,M,East,Food,True,Gold
+CUST00501,2021-12-24,30,F,Central,Electronics,True,Bronze
+CUST00502,2023-08-30,32,F,Central,Sports,True,Silver
+CUST00503,2022-10-30,35,M,South,Sports,True,Gold
+CUST00504,2022-01-08,68,F,North,Food,False,Bronze
+CUST00505,2023-10-29,50,F,West,Home & Garden,True,Silver
+CUST00506,2022-11-07,23,M,North,Beauty,True,Gold
+CUST00507,2021-03-31,44,Other,South,Home & Garden,True,Bronze
+CUST00508,2022-11-29,40,M,South,Electronics,True,Bronze
+CUST00509,2022-06-24,44,M,North,Home & Garden,True,Silver
+CUST00510,2023-01-02,51,F,West,Food,True,Bronze
+CUST00511,2023-05-19,63,F,North,Electronics,True,Bronze
+CUST00512,2021-02-10,55,F,Central,Clothing,False,Platinum
+CUST00513,2023-01-10,31,F,East,Home & Garden,False,Silver
+CUST00514,2022-05-17,53,F,Central,Home & Garden,True,Gold
+CUST00515,2023-08-17,25,F,East,Beauty,False,Gold
+CUST00516,2023-07-18,52,M,South,Electronics,True,Bronze
+CUST00517,2022-04-06,36,M,West,Sports,False,Bronze
+CUST00518,2023-01-02,47,M,North,Home & Garden,True,Bronze
+CUST00519,2023-01-22,31,M,West,Food,True,Bronze
+CUST00520,2023-07-14,37,F,North,Home & Garden,False,Silver
+CUST00521,2023-06-28,66,M,Central,Beauty,False,Silver
+CUST00522,2022-01-25,42,M,Central,Clothing,False,Bronze
+CUST00523,2023-06-02,57,M,North,Beauty,True,Bronze
+CUST00524,2021-09-13,41,F,West,Home & Garden,False,Bronze
+CUST00525,2022-12-10,31,F,North,Sports,False,Silver
+CUST00526,2022-03-26,43,F,South,Home & Garden,True,Bronze
+CUST00527,2021-01-10,55,F,Central,Electronics,True,Bronze
+CUST00528,2023-04-04,40,F,South,Home & Garden,True,Silver
+CUST00529,2023-03-09,39,F,Central,Sports,False,Bronze
+CUST00530,2023-05-27,65,M,Central,Electronics,True,Bronze
+CUST00531,2023-10-26,36,F,East,Food,True,Silver
+CUST00532,2023-10-13,63,F,South,Electronics,True,Bronze
+CUST00533,2022-01-09,68,F,South,Beauty,True,Silver
+CUST00534,2023-12-25,20,F,East,Clothing,True,Bronze
+CUST00535,2021-05-26,59,F,West,Beauty,True,Bronze
+CUST00536,2021-08-12,36,F,South,Electronics,False,Bronze
+CUST00537,2021-06-26,26,F,North,Food,True,Gold
+CUST00538,2023-05-03,45,M,East,Home & Garden,False,Silver
+CUST00539,2021-03-04,37,F,South,Electronics,True,Platinum
+CUST00540,2023-04-07,62,M,West,Beauty,True,Silver
+CUST00541,2023-03-06,24,F,South,Electronics,True,Silver
+CUST00542,2022-11-20,31,F,Central,Electronics,True,Bronze
+CUST00543,2021-04-15,26,M,North,Electronics,True,Bronze
+CUST00544,2022-05-26,36,F,East,Food,False,Bronze
+CUST00545,2022-01-20,64,M,Central,Sports,True,Bronze
+CUST00546,2022-02-09,69,F,West,Sports,True,Bronze
+CUST00547,2023-04-03,31,M,Central,Electronics,True,Bronze
+CUST00548,2022-06-02,55,F,Central,Food,True,Bronze
+CUST00549,2022-04-21,53,M,West,Food,False,Bronze
+CUST00550,2022-12-10,57,F,Central,Electronics,True,Bronze
+CUST00551,2023-02-10,34,M,East,Beauty,True,Silver
+CUST00552,2023-11-13,47,F,South,Beauty,True,Gold
+CUST00553,2023-09-24,26,F,Central,Clothing,True,Bronze
+CUST00554,2022-11-08,50,Other,East,Electronics,True,Bronze
+CUST00555,2022-12-15,69,F,South,Clothing,True,Bronze
+CUST00556,2021-03-24,42,F,South,Beauty,True,Gold
+CUST00557,2022-04-02,31,M,Central,Beauty,True,Bronze
+CUST00558,2021-01-01,28,M,East,Electronics,True,Silver
+CUST00559,2021-02-20,52,M,Central,Clothing,False,Bronze
+CUST00560,2022-11-16,58,F,West,Clothing,True,Bronze
+CUST00561,2022-12-18,31,F,South,Electronics,False,Bronze
+CUST00562,2022-03-25,47,M,Central,Clothing,False,Bronze
+CUST00563,2023-05-31,58,F,South,Home & Garden,True,Gold
+CUST00564,2022-05-03,21,F,East,Beauty,True,Bronze
+CUST00565,2021-02-03,21,F,North,Sports,True,Silver
+CUST00566,2021-04-05,45,M,Central,Food,False,Silver
+CUST00567,2021-06-03,25,M,Central,Clothing,True,Silver
+CUST00568,2021-09-07,19,F,South,Clothing,True,Bronze
+CUST00569,2022-11-05,58,F,East,Food,True,Bronze
+CUST00570,2022-03-14,63,M,West,Clothing,False,Bronze
+CUST00571,2021-04-28,39,F,East,Food,True,Bronze
+CUST00572,2023-02-10,58,F,Central,Electronics,True,Silver
+CUST00573,2021-09-25,33,F,West,Home & Garden,True,Bronze
+CUST00574,2023-12-14,46,F,East,Home & Garden,True,Silver
+CUST00575,2021-08-24,66,M,North,Beauty,True,Bronze
+CUST00576,2022-01-24,65,M,South,Sports,False,Gold
+CUST00577,2023-09-17,47,F,East,Clothing,False,Bronze
+CUST00578,2023-02-02,29,M,East,Sports,False,Bronze
+CUST00579,2022-02-05,52,M,North,Electronics,True,Gold
+CUST00580,2022-09-16,28,M,Central,Home & Garden,True,Bronze
+CUST00581,2023-02-06,63,M,South,Electronics,True,Platinum
+CUST00582,2023-07-08,67,M,East,Electronics,True,Bronze
+CUST00583,2023-05-03,38,M,West,Clothing,True,Bronze
+CUST00584,2022-08-01,38,M,East,Electronics,True,Silver
+CUST00585,2021-03-16,22,M,South,Home & Garden,True,Gold
+CUST00586,2022-03-11,65,F,East,Sports,True,Bronze
+CUST00587,2021-04-13,37,F,North,Home & Garden,True,Gold
+CUST00588,2023-02-03,54,F,East,Clothing,False,Silver
+CUST00589,2023-01-08,20,M,East,Home & Garden,True,Gold
+CUST00590,2023-03-17,61,M,West,Food,False,Bronze
+CUST00591,2021-04-08,50,F,North,Sports,False,Bronze
+CUST00592,2023-03-09,26,F,North,Food,True,Gold
+CUST00593,2023-05-09,26,F,East,Food,True,Gold
+CUST00594,2022-03-11,21,M,West,Beauty,True,Bronze
+CUST00595,2022-03-23,52,F,East,Clothing,False,Bronze
+CUST00596,2021-09-06,34,M,East,Electronics,True,Bronze
+CUST00597,2021-06-15,51,M,South,Food,False,Silver
+CUST00598,2023-09-11,41,F,South,Home & Garden,True,Bronze
+CUST00599,2023-10-17,49,F,West,Electronics,False,Bronze
+CUST00600,2022-06-26,18,M,Central,Home & Garden,False,Bronze
+CUST00601,2023-01-29,25,M,South,Home & Garden,True,Silver
+CUST00602,2021-03-22,62,F,Central,Electronics,True,Bronze
+CUST00603,2021-05-13,40,M,North,Electronics,True,Bronze
+CUST00604,2023-03-08,64,M,South,Home & Garden,True,Silver
+CUST00605,2023-06-19,57,M,South,Clothing,True,Silver
+CUST00606,2021-05-18,29,F,West,Sports,False,Bronze
+CUST00607,2021-07-03,29,M,Central,Beauty,True,Bronze
+CUST00608,2023-02-24,63,Other,South,Sports,False,Silver
+CUST00609,2023-09-11,64,F,South,Clothing,False,Gold
+CUST00610,2021-03-10,32,Other,West,Beauty,True,Silver
+CUST00611,2022-06-30,58,F,West,Electronics,False,Gold
+CUST00612,2021-02-22,36,M,Central,Beauty,True,Silver
+CUST00613,2021-07-24,43,M,North,Home & Garden,False,Silver
+CUST00614,2021-05-06,69,M,North,Sports,True,Bronze
+CUST00615,2021-02-12,46,M,East,Beauty,True,Bronze
+CUST00616,2021-04-21,39,F,South,Home & Garden,True,Bronze
+CUST00617,2023-01-31,57,M,Central,Clothing,True,Bronze
+CUST00618,2023-04-28,38,M,South,Beauty,True,Silver
+CUST00619,2021-04-05,68,M,Central,Home & Garden,True,Bronze
+CUST00620,2023-06-19,55,F,Central,Clothing,True,Silver
+CUST00621,2021-12-26,37,M,Central,Electronics,False,Bronze
+CUST00622,2023-06-19,46,M,South,Clothing,True,Bronze
+CUST00623,2021-10-08,68,M,West,Clothing,True,Platinum
+CUST00624,2022-10-29,21,F,South,Sports,True,Bronze
+CUST00625,2021-04-03,24,F,Central,Home & Garden,False,Bronze
+CUST00626,2022-11-03,45,M,East,Beauty,False,Bronze
+CUST00627,2021-03-02,45,M,North,Sports,True,Gold
+CUST00628,2022-09-26,21,M,Central,Food,True,Bronze
+CUST00629,2023-12-11,39,M,East,Clothing,True,Silver
+CUST00630,2023-10-26,29,F,West,Food,True,Bronze
+CUST00631,2022-08-27,62,F,Central,Sports,False,Silver
+CUST00632,2022-11-13,20,M,East,Home & Garden,True,Bronze
+CUST00633,2022-06-18,39,F,Central,Sports,False,Silver
+CUST00634,2023-04-18,61,M,South,Home & Garden,True,Gold
+CUST00635,2022-10-07,19,F,East,Home & Garden,False,Silver
+CUST00636,2021-08-21,41,F,South,Electronics,True,Silver
+CUST00637,2022-06-08,51,M,South,Clothing,False,Silver
+CUST00638,2021-12-12,44,F,East,Sports,False,Silver
+CUST00639,2023-12-06,58,M,North,Home & Garden,False,Bronze
+CUST00640,2022-06-30,18,M,East,Sports,True,Silver
+CUST00641,2023-03-05,25,M,North,Sports,True,Bronze
+CUST00642,2021-09-06,40,M,Central,Home & Garden,True,Bronze
+CUST00643,2021-02-16,55,F,Central,Beauty,True,Bronze
+CUST00644,2021-08-02,23,F,East,Food,True,Bronze
+CUST00645,2021-08-27,39,F,Central,Clothing,True,Bronze
+CUST00646,2023-12-16,42,F,West,Clothing,True,Silver
+CUST00647,2021-12-16,35,F,South,Beauty,True,Bronze
+CUST00648,2021-04-17,34,M,South,Electronics,True,Bronze
+CUST00649,2023-04-11,29,F,North,Beauty,True,Silver
+CUST00650,2021-02-17,23,M,Central,Electronics,True,Bronze
+CUST00651,2021-12-03,43,F,North,Electronics,True,Silver
+CUST00652,2023-11-16,44,F,South,Beauty,True,Silver
+CUST00653,2023-03-15,25,M,South,Clothing,True,Platinum
+CUST00654,2021-01-08,36,F,Central,Food,False,Silver
+CUST00655,2022-09-17,59,F,West,Clothing,False,Bronze
+CUST00656,2022-12-20,18,F,West,Clothing,False,Bronze
+CUST00657,2021-10-30,46,M,Central,Clothing,False,Bronze
+CUST00658,2022-10-01,62,M,Central,Beauty,True,Gold
+CUST00659,2021-02-25,66,M,North,Beauty,True,Bronze
+CUST00660,2022-12-27,52,M,Central,Beauty,True,Bronze
+CUST00661,2022-06-10,57,M,West,Clothing,True,Bronze
+CUST00662,2022-04-19,31,F,Central,Food,True,Gold
+CUST00663,2021-01-28,52,M,North,Electronics,True,Bronze
+CUST00664,2021-03-19,65,F,North,Sports,True,Platinum
+CUST00665,2021-12-31,62,F,North,Electronics,True,Bronze
+CUST00666,2022-10-28,37,F,North,Electronics,False,Bronze
+CUST00667,2022-06-10,66,M,East,Sports,True,Bronze
+CUST00668,2022-11-30,30,F,Central,Clothing,True,Gold
+CUST00669,2023-06-02,55,F,South,Food,True,Gold
+CUST00670,2023-10-28,66,M,Central,Food,True,Bronze
+CUST00671,2023-10-24,63,M,East,Electronics,True,Bronze
+CUST00672,2023-07-08,66,F,North,Sports,False,Silver
+CUST00673,2023-01-20,25,M,East,Home & Garden,True,Bronze
+CUST00674,2021-12-29,60,M,West,Clothing,True,Bronze
+CUST00675,2023-03-17,37,M,West,Electronics,True,Bronze
+CUST00676,2023-01-09,50,M,Central,Food,True,Bronze
+CUST00677,2023-11-05,43,F,Central,Beauty,False,Bronze
+CUST00678,2022-04-30,56,M,South,Beauty,True,Bronze
+CUST00679,2021-01-28,38,F,South,Sports,False,Bronze
+CUST00680,2022-12-15,66,F,West,Sports,False,Gold
+CUST00681,2023-11-29,59,F,North,Electronics,False,Bronze
+CUST00682,2021-03-27,60,F,East,Home & Garden,True,Silver
+CUST00683,2021-05-06,58,F,South,Food,True,Bronze
+CUST00684,2023-03-23,26,M,South,Electronics,True,Silver
+CUST00685,2022-06-21,41,F,North,Home & Garden,True,Bronze
+CUST00686,2021-05-25,54,F,North,Sports,False,Silver
+CUST00687,2021-01-25,66,F,Central,Beauty,False,Bronze
+CUST00688,2021-03-08,58,F,East,Clothing,False,Gold
+CUST00689,2021-08-21,34,M,North,Beauty,False,Bronze
+CUST00690,2021-04-19,41,M,South,Food,True,Bronze
+CUST00691,2021-04-21,38,F,South,Food,True,Platinum
+CUST00692,2021-08-16,68,M,West,Beauty,True,Silver
+CUST00693,2021-04-21,56,F,North,Beauty,False,Bronze
+CUST00694,2021-02-03,58,M,Central,Home & Garden,False,Gold
+CUST00695,2022-09-15,56,M,East,Electronics,True,Bronze
+CUST00696,2023-01-18,30,M,Central,Sports,False,Bronze
+CUST00697,2022-08-18,28,M,South,Home & Garden,False,Platinum
+CUST00698,2022-03-01,63,F,Central,Clothing,False,Bronze
+CUST00699,2022-09-05,36,M,South,Beauty,False,Gold
+CUST00700,2022-11-23,28,Other,South,Clothing,True,Bronze
+CUST00701,2021-11-11,30,F,South,Clothing,True,Silver
+CUST00702,2023-05-27,63,M,South,Home & Garden,True,Silver
+CUST00703,2022-10-24,62,F,South,Sports,True,Platinum
+CUST00704,2021-10-04,18,F,West,Food,True,Silver
+CUST00705,2022-09-16,57,F,Central,Electronics,True,Bronze
+CUST00706,2022-05-31,61,M,West,Food,False,Silver
+CUST00707,2023-04-23,36,F,West,Sports,True,Bronze
+CUST00708,2021-12-16,29,F,North,Food,False,Silver
+CUST00709,2023-04-03,25,M,North,Beauty,True,Gold
+CUST00710,2023-01-29,25,M,North,Beauty,True,Bronze
+CUST00711,2023-06-18,62,F,East,Home & Garden,True,Silver
+CUST00712,2021-08-31,29,M,North,Clothing,True,Bronze
+CUST00713,2022-06-27,65,F,Central,Sports,True,Bronze
+CUST00714,2023-11-30,50,M,West,Sports,True,Bronze
+CUST00715,2021-08-17,62,F,Central,Food,True,Silver
+CUST00716,2022-07-02,43,F,North,Home & Garden,True,Bronze
+CUST00717,2023-07-09,56,M,East,Food,True,Silver
+CUST00718,2021-01-06,45,M,East,Food,False,Bronze
+CUST00719,2022-04-13,22,F,West,Sports,True,Silver
+CUST00720,2021-03-16,25,F,Central,Food,True,Bronze
+CUST00721,2021-01-04,42,F,South,Clothing,False,Gold
+CUST00722,2022-10-08,44,M,Central,Food,True,Bronze
+CUST00723,2021-04-28,63,M,North,Clothing,False,Silver
+CUST00724,2023-05-31,40,M,South,Sports,False,Bronze
+CUST00725,2022-05-19,47,F,East,Home & Garden,False,Silver
+CUST00726,2023-08-05,62,M,West,Beauty,True,Bronze
+CUST00727,2022-07-28,64,M,West,Clothing,False,Silver
+CUST00728,2021-07-13,40,F,East,Home & Garden,False,Bronze
+CUST00729,2023-04-27,66,F,North,Home & Garden,True,Silver
+CUST00730,2022-12-16,64,M,East,Clothing,True,Bronze
+CUST00731,2023-11-16,37,M,North,Sports,True,Bronze
+CUST00732,2021-06-22,35,F,South,Electronics,False,Bronze
+CUST00733,2021-11-22,35,F,East,Home & Garden,True,Bronze
+CUST00734,2023-04-16,19,M,North,Home & Garden,False,Bronze
+CUST00735,2022-12-25,21,F,South,Sports,True,Gold
+CUST00736,2021-08-13,47,F,East,Sports,False,Platinum
+CUST00737,2022-06-16,50,M,West,Food,True,Silver
+CUST00738,2021-04-23,53,M,East,Sports,True,Bronze
+CUST00739,2021-05-20,35,F,Central,Home & Garden,True,Bronze
+CUST00740,2022-07-13,54,F,East,Clothing,True,Silver
+CUST00741,2021-01-01,36,M,Central,Electronics,True,Bronze
+CUST00742,2021-03-31,64,F,South,Food,True,Gold
+CUST00743,2022-10-16,45,F,East,Clothing,True,Bronze
+CUST00744,2021-11-16,57,M,South,Electronics,False,Platinum
+CUST00745,2021-05-19,37,F,South,Electronics,False,Bronze
+CUST00746,2023-04-25,66,F,North,Electronics,True,Silver
+CUST00747,2021-09-16,50,M,South,Beauty,True,Bronze
+CUST00748,2023-06-21,29,M,South,Clothing,True,Gold
+CUST00749,2022-11-21,68,M,East,Food,False,Bronze
+CUST00750,2021-01-10,32,F,East,Food,True,Silver
+CUST00751,2021-09-18,58,Other,West,Electronics,True,Gold
+CUST00752,2021-06-21,56,M,North,Clothing,True,Bronze
+CUST00753,2023-06-17,19,F,South,Beauty,False,Bronze
+CUST00754,2021-01-13,46,F,North,Electronics,True,Bronze
+CUST00755,2021-11-17,58,F,Central,Sports,False,Bronze
+CUST00756,2021-11-25,27,M,South,Food,True,Bronze
+CUST00757,2023-02-24,19,M,North,Home & Garden,True,Bronze
+CUST00758,2023-02-16,68,M,West,Electronics,True,Bronze
+CUST00759,2023-06-30,28,F,West,Sports,True,Silver
+CUST00760,2021-11-14,30,M,South,Food,True,Silver
+CUST00761,2021-08-24,27,F,Central,Beauty,True,Bronze
+CUST00762,2021-11-30,31,M,West,Clothing,True,Gold
+CUST00763,2022-01-11,35,M,West,Food,True,Gold
+CUST00764,2022-08-11,68,F,Central,Clothing,True,Silver
+CUST00765,2022-05-28,26,F,North,Clothing,False,Bronze
+CUST00766,2023-07-07,56,M,West,Beauty,True,Bronze
+CUST00767,2023-05-23,45,M,East,Beauty,True,Silver
+CUST00768,2021-09-27,20,Other,West,Electronics,True,Silver
+CUST00769,2023-03-09,37,M,North,Electronics,True,Bronze
+CUST00770,2022-12-26,23,M,North,Food,True,Silver
+CUST00771,2021-01-05,44,F,South,Beauty,True,Bronze
+CUST00772,2023-05-01,19,M,East,Sports,True,Bronze
+CUST00773,2021-03-19,46,M,North,Food,True,Silver
+CUST00774,2022-07-28,55,M,Central,Home & Garden,False,Silver
+CUST00775,2021-05-12,20,M,East,Clothing,True,Bronze
+CUST00776,2022-08-24,33,M,East,Clothing,True,Silver
+CUST00777,2023-12-02,47,M,Central,Electronics,True,Gold
+CUST00778,2021-03-30,57,M,West,Sports,True,Silver
+CUST00779,2022-02-06,19,M,Central,Beauty,False,Silver
+CUST00780,2021-10-23,34,F,Central,Beauty,True,Bronze
+CUST00781,2022-09-08,58,M,West,Electronics,True,Bronze
+CUST00782,2023-03-11,29,M,West,Home & Garden,True,Bronze
+CUST00783,2022-02-26,52,F,West,Food,True,Silver
+CUST00784,2023-11-13,60,F,West,Food,True,Silver
+CUST00785,2022-07-29,18,M,West,Sports,True,Bronze
+CUST00786,2021-05-23,62,F,Central,Electronics,True,Bronze
+CUST00787,2023-09-20,32,M,South,Electronics,True,Bronze
+CUST00788,2022-10-27,43,M,South,Home & Garden,True,Bronze
+CUST00789,2021-05-25,54,F,North,Food,True,Gold
+CUST00790,2023-10-04,38,F,South,Electronics,True,Silver
+CUST00791,2022-05-18,66,M,South,Beauty,False,Bronze
+CUST00792,2023-04-01,48,M,Central,Sports,True,Silver
+CUST00793,2021-04-14,42,F,West,Food,True,Silver
+CUST00794,2023-11-29,40,M,West,Home & Garden,True,Silver
+CUST00795,2021-07-17,41,F,Central,Sports,True,Bronze
+CUST00796,2022-08-02,55,M,South,Clothing,True,Bronze
+CUST00797,2022-01-26,45,F,Central,Beauty,False,Bronze
+CUST00798,2022-07-08,38,F,North,Home & Garden,False,Gold
+CUST00799,2023-11-05,60,F,West,Sports,True,Silver
+CUST00800,2022-04-23,35,F,East,Electronics,True,Silver
+CUST00801,2023-07-12,53,F,North,Clothing,True,Bronze
+CUST00802,2022-02-24,52,M,North,Home & Garden,True,Bronze
+CUST00803,2021-06-06,62,M,Central,Electronics,False,Bronze
+CUST00804,2022-07-04,26,M,South,Beauty,True,Platinum
+CUST00805,2023-10-18,55,F,West,Clothing,True,Bronze
+CUST00806,2023-09-24,47,F,East,Food,True,Bronze
+CUST00807,2023-08-09,61,M,North,Electronics,True,Platinum
+CUST00808,2021-10-16,51,M,East,Sports,False,Silver
+CUST00809,2021-07-15,49,M,South,Home & Garden,True,Silver
+CUST00810,2022-08-21,20,F,South,Clothing,True,Bronze
+CUST00811,2022-06-01,20,M,East,Electronics,True,Silver
+CUST00812,2023-05-15,45,F,West,Food,False,Bronze
+CUST00813,2023-03-17,61,Other,South,Home & Garden,False,Silver
+CUST00814,2023-03-26,32,M,East,Home & Garden,True,Bronze
+CUST00815,2021-08-16,58,M,North,Electronics,True,Bronze
+CUST00816,2021-08-04,40,M,East,Food,True,Silver
+CUST00817,2023-08-06,57,M,East,Beauty,True,Silver
+CUST00818,2021-01-15,28,M,Central,Beauty,True,Silver
+CUST00819,2021-02-16,65,M,South,Clothing,True,Bronze
+CUST00820,2021-11-20,49,F,West,Electronics,True,Bronze
+CUST00821,2023-04-24,53,M,West,Clothing,True,Silver
+CUST00822,2021-05-10,50,F,Central,Beauty,False,Silver
+CUST00823,2021-04-05,41,F,West,Home & Garden,True,Platinum
+CUST00824,2022-09-19,56,F,East,Clothing,True,Silver
+CUST00825,2023-01-25,51,M,Central,Food,True,Bronze
+CUST00826,2023-03-05,45,F,North,Sports,True,Gold
+CUST00827,2021-03-10,54,M,South,Beauty,True,Bronze
+CUST00828,2021-01-11,24,F,South,Beauty,False,Bronze
+CUST00829,2023-05-22,21,F,South,Food,True,Bronze
+CUST00830,2022-07-04,54,F,East,Clothing,False,Bronze
+CUST00831,2022-12-13,18,M,North,Electronics,True,Silver
+CUST00832,2021-01-23,18,F,Central,Home & Garden,True,Silver
+CUST00833,2023-03-26,64,M,Central,Sports,True,Silver
+CUST00834,2021-12-12,37,M,South,Electronics,True,Bronze
+CUST00835,2021-10-29,36,M,North,Electronics,True,Bronze
+CUST00836,2021-12-29,46,M,North,Food,False,Bronze
+CUST00837,2022-01-31,27,M,North,Clothing,False,Silver
+CUST00838,2021-08-06,35,F,West,Beauty,False,Bronze
+CUST00839,2021-05-21,45,F,West,Beauty,False,Gold
+CUST00840,2023-08-16,52,M,South,Food,False,Bronze
+CUST00841,2023-09-12,60,M,North,Clothing,True,Bronze
+CUST00842,2023-09-20,64,M,North,Food,True,Silver
+CUST00843,2023-04-08,48,M,Central,Beauty,True,Gold
+CUST00844,2022-11-14,44,M,Central,Electronics,True,Bronze
+CUST00845,2023-10-01,28,F,South,Home & Garden,False,Silver
+CUST00846,2021-12-22,66,M,North,Clothing,True,Platinum
+CUST00847,2023-10-05,66,M,South,Sports,True,Platinum
+CUST00848,2023-06-07,55,M,Central,Sports,False,Silver
+CUST00849,2021-05-07,22,F,Central,Electronics,True,Silver
+CUST00850,2023-10-06,25,F,West,Food,True,Bronze
+CUST00851,2022-08-27,51,F,South,Food,False,Gold
+CUST00852,2023-10-11,65,F,South,Beauty,False,Bronze
+CUST00853,2021-02-20,69,M,North,Electronics,True,Platinum
+CUST00854,2023-11-19,29,M,North,Beauty,False,Bronze
+CUST00855,2023-02-18,55,F,West,Beauty,False,Bronze
+CUST00856,2023-03-25,18,M,East,Sports,False,Silver
+CUST00857,2022-02-24,48,F,East,Beauty,False,Bronze
+CUST00858,2023-09-10,21,M,East,Beauty,True,Bronze
+CUST00859,2023-04-05,66,M,South,Sports,True,Silver
+CUST00860,2023-10-22,62,F,South,Food,True,Silver
+CUST00861,2022-07-21,67,F,Central,Clothing,True,Silver
+CUST00862,2022-01-06,22,F,South,Home & Garden,True,Bronze
+CUST00863,2023-07-25,47,M,South,Beauty,True,Silver
+CUST00864,2022-10-23,41,F,South,Clothing,True,Bronze
+CUST00865,2023-08-27,20,M,West,Sports,True,Bronze
+CUST00866,2021-07-21,28,M,South,Clothing,True,Silver
+CUST00867,2021-11-09,62,M,North,Home & Garden,False,Gold
+CUST00868,2021-04-27,21,M,North,Clothing,True,Bronze
+CUST00869,2023-07-26,43,M,Central,Clothing,True,Silver
+CUST00870,2022-07-29,44,M,West,Clothing,True,Bronze
+CUST00871,2021-09-01,63,M,North,Clothing,True,Bronze
+CUST00872,2022-06-21,60,M,West,Electronics,False,Bronze
+CUST00873,2021-03-16,44,M,West,Beauty,True,Platinum
+CUST00874,2022-01-21,59,M,Central,Sports,True,Gold
+CUST00875,2022-04-20,68,M,West,Home & Garden,True,Silver
+CUST00876,2022-02-22,67,F,South,Sports,True,Silver
+CUST00877,2021-12-13,23,M,West,Electronics,True,Silver
+CUST00878,2022-10-02,32,M,Central,Electronics,True,Bronze
+CUST00879,2023-07-28,47,M,Central,Electronics,True,Bronze
+CUST00880,2023-08-13,59,F,Central,Beauty,False,Bronze
+CUST00881,2023-05-26,54,F,North,Electronics,True,Silver
+CUST00882,2023-02-02,54,F,South,Clothing,True,Gold
+CUST00883,2022-10-26,59,F,North,Sports,True,Bronze
+CUST00884,2021-01-25,54,F,East,Food,True,Bronze
+CUST00885,2022-12-11,52,F,South,Home & Garden,True,Bronze
+CUST00886,2021-06-26,40,F,West,Electronics,True,Gold
+CUST00887,2021-10-12,23,M,Central,Sports,False,Bronze
+CUST00888,2021-03-04,21,M,East,Electronics,True,Bronze
+CUST00889,2023-09-30,35,M,South,Beauty,False,Silver
+CUST00890,2022-10-24,26,F,North,Electronics,True,Silver
+CUST00891,2022-10-28,66,F,Central,Electronics,False,Bronze
+CUST00892,2021-06-05,46,F,North,Electronics,True,Bronze
+CUST00893,2023-12-09,30,M,South,Electronics,False,Silver
+CUST00894,2023-08-25,64,M,South,Home & Garden,True,Bronze
+CUST00895,2023-04-29,69,M,East,Sports,False,Platinum
+CUST00896,2022-11-20,34,M,West,Beauty,False,Silver
+CUST00897,2021-05-28,62,F,North,Electronics,True,Bronze
+CUST00898,2021-12-08,49,F,East,Electronics,True,Bronze
+CUST00899,2022-04-21,65,M,Central,Electronics,False,Bronze
+CUST00900,2023-12-23,39,F,West,Electronics,True,Bronze
+CUST00901,2022-07-15,21,M,East,Clothing,True,Gold
+CUST00902,2021-11-23,22,Other,North,Clothing,False,Gold
+CUST00903,2023-09-17,54,M,South,Food,True,Bronze
+CUST00904,2021-08-03,58,M,Central,Electronics,True,Bronze
+CUST00905,2022-03-11,66,M,North,Food,True,Bronze
+CUST00906,2023-08-10,30,M,West,Home & Garden,False,Bronze
+CUST00907,2022-12-24,51,M,West,Food,True,Silver
+CUST00908,2021-02-01,62,F,South,Sports,True,Bronze
+CUST00909,2022-11-01,39,F,South,Clothing,True,Platinum
+CUST00910,2021-10-12,40,F,Central,Clothing,False,Bronze
+CUST00911,2022-03-05,68,M,Central,Electronics,True,Silver
+CUST00912,2021-10-13,20,F,South,Electronics,True,Gold
+CUST00913,2023-11-09,59,M,South,Home & Garden,True,Bronze
+CUST00914,2021-01-18,51,M,West,Beauty,False,Bronze
+CUST00915,2023-02-08,49,F,South,Home & Garden,False,Bronze
+CUST00916,2022-08-13,62,F,East,Sports,True,Bronze
+CUST00917,2023-10-07,68,M,North,Electronics,True,Platinum
+CUST00918,2021-07-13,66,M,South,Electronics,False,Gold
+CUST00919,2022-05-17,38,Other,Central,Home & Garden,True,Gold
+CUST00920,2023-09-15,63,M,East,Home & Garden,True,Gold
+CUST00921,2021-04-24,61,M,Central,Home & Garden,False,Bronze
+CUST00922,2023-08-05,38,F,East,Clothing,False,Gold
+CUST00923,2023-04-11,61,M,South,Food,True,Platinum
+CUST00924,2023-07-14,28,M,North,Food,True,Bronze
+CUST00925,2021-02-24,56,M,Central,Electronics,True,Bronze
+CUST00926,2023-03-11,21,F,East,Clothing,True,Silver
+CUST00927,2023-02-17,68,F,West,Home & Garden,False,Bronze
+CUST00928,2021-06-11,18,F,South,Electronics,False,Bronze
+CUST00929,2021-03-28,45,Other,North,Clothing,False,Gold
+CUST00930,2021-02-24,41,F,South,Sports,True,Gold
+CUST00931,2023-10-29,52,M,West,Beauty,True,Bronze
+CUST00932,2023-04-13,30,M,North,Clothing,True,Bronze
+CUST00933,2021-11-09,64,F,West,Electronics,True,Gold
+CUST00934,2023-01-29,51,F,South,Food,False,Silver
+CUST00935,2022-03-19,28,F,East,Home & Garden,True,Bronze
+CUST00936,2021-11-24,53,F,South,Beauty,True,Silver
+CUST00937,2023-12-14,68,M,South,Sports,True,Gold
+CUST00938,2023-01-31,34,M,South,Beauty,False,Gold
+CUST00939,2022-08-02,52,M,Central,Beauty,False,Bronze
+CUST00940,2023-12-11,35,M,West,Clothing,False,Bronze
+CUST00941,2023-10-04,57,M,West,Electronics,True,Gold
+CUST00942,2021-04-06,39,F,West,Electronics,True,Bronze
+CUST00943,2023-03-25,41,F,Central,Beauty,True,Silver
+CUST00944,2022-05-06,36,M,East,Home & Garden,True,Bronze
+CUST00945,2022-03-28,54,M,South,Electronics,True,Bronze
+CUST00946,2021-06-14,56,F,East,Beauty,True,Bronze
+CUST00947,2021-07-01,38,M,Central,Electronics,True,Bronze
+CUST00948,2022-04-14,25,F,West,Home & Garden,True,Gold
+CUST00949,2023-06-29,45,F,South,Sports,True,Bronze
+CUST00950,2023-01-05,22,F,North,Beauty,True,Gold
+CUST00951,2023-04-03,34,F,North,Food,True,Gold
+CUST00952,2023-08-02,54,F,East,Food,True,Bronze
+CUST00953,2021-01-07,53,M,West,Beauty,True,Silver
+CUST00954,2021-11-26,36,M,North,Clothing,True,Bronze
+CUST00955,2023-02-14,44,M,East,Sports,False,Silver
+CUST00956,2021-05-31,51,Other,Central,Clothing,False,Silver
+CUST00957,2021-05-27,28,M,East,Food,True,Bronze
+CUST00958,2023-07-04,62,M,East,Home & Garden,True,Bronze
+CUST00959,2022-12-01,64,F,East,Beauty,True,Silver
+CUST00960,2021-03-23,29,F,South,Electronics,False,Gold
+CUST00961,2022-05-29,38,F,East,Food,False,Bronze
+CUST00962,2023-03-26,28,M,East,Sports,True,Silver
+CUST00963,2022-12-10,56,M,South,Food,True,Bronze
+CUST00964,2023-01-16,45,M,South,Sports,True,Gold
+CUST00965,2023-10-20,22,M,Central,Sports,True,Bronze
+CUST00966,2022-12-08,34,M,West,Beauty,True,Silver
+CUST00967,2022-04-16,37,M,North,Sports,True,Bronze
+CUST00968,2022-01-31,58,F,North,Clothing,True,Silver
+CUST00969,2021-09-18,63,M,East,Home & Garden,True,Gold
+CUST00970,2023-03-16,29,F,Central,Food,False,Silver
+CUST00971,2023-07-23,23,F,East,Home & Garden,False,Silver
+CUST00972,2023-06-24,34,M,North,Electronics,True,Silver
+CUST00973,2023-12-13,68,F,South,Food,True,Gold
+CUST00974,2023-07-29,36,M,West,Home & Garden,True,Silver
+CUST00975,2023-05-04,43,M,Central,Home & Garden,True,Gold
+CUST00976,2022-08-16,65,F,South,Beauty,True,Silver
+CUST00977,2022-12-15,61,M,West,Beauty,True,Silver
+CUST00978,2022-09-24,61,Other,Central,Electronics,False,Bronze
+CUST00979,2021-02-28,69,M,Central,Sports,True,Silver
+CUST00980,2021-05-08,49,F,North,Food,True,Bronze
+CUST00981,2023-01-06,23,M,South,Beauty,True,Gold
+CUST00982,2022-12-22,53,M,Central,Food,True,Silver
+CUST00983,2022-06-10,55,M,Central,Electronics,True,Platinum
+CUST00984,2022-06-05,28,F,West,Beauty,False,Bronze
+CUST00985,2022-07-06,50,F,North,Beauty,False,Bronze
+CUST00986,2021-08-25,41,F,East,Sports,True,Gold
+CUST00987,2022-05-09,40,F,North,Food,True,Bronze
+CUST00988,2021-01-04,32,F,East,Food,False,Bronze
+CUST00989,2022-10-28,44,F,South,Food,True,Gold
+CUST00990,2022-03-18,28,F,South,Sports,False,Silver
+CUST00991,2021-01-29,68,F,Central,Beauty,True,Bronze
+CUST00992,2022-09-02,67,F,South,Electronics,True,Gold
+CUST00993,2023-03-16,34,F,Central,Food,True,Bronze
+CUST00994,2021-03-16,68,M,North,Home & Garden,True,Gold
+CUST00995,2023-04-18,31,F,South,Sports,False,Bronze
+CUST00996,2021-05-08,44,F,North,Clothing,True,Silver
+CUST00997,2021-02-11,35,M,North,Electronics,True,Bronze
+CUST00998,2021-02-10,45,M,South,Home & Garden,True,Silver
+CUST00999,2023-07-23,68,M,North,Food,False,Bronze
+CUST01000,2021-02-03,64,F,South,Clothing,True,Gold
+CUST01001,2023-11-07,64,F,South,Electronics,False,Bronze
+CUST01002,2023-09-25,21,M,South,Sports,True,Bronze
+CUST01003,2022-08-11,24,F,East,Clothing,True,Silver
+CUST01004,2021-12-08,62,F,North,Beauty,True,Bronze
+CUST01005,2021-01-27,52,M,West,Clothing,True,Bronze
+CUST01006,2022-10-08,65,F,South,Home & Garden,True,Bronze
+CUST01007,2023-01-01,26,Other,North,Electronics,True,Bronze
+CUST01008,2021-06-17,25,F,Central,Home & Garden,True,Bronze
+CUST01009,2022-09-02,69,F,South,Home & Garden,True,Bronze
+CUST01010,2021-09-25,62,Other,South,Food,True,Bronze
+CUST01011,2023-04-01,34,F,West,Sports,True,Silver
+CUST01012,2022-03-31,34,M,East,Clothing,False,Silver
+CUST01013,2023-06-25,66,F,East,Electronics,True,Bronze
+CUST01014,2023-07-11,50,F,South,Beauty,False,Platinum
+CUST01015,2023-09-08,49,F,North,Sports,True,Gold
+CUST01016,2022-12-03,25,M,Central,Sports,True,Bronze
+CUST01017,2022-09-26,36,F,Central,Electronics,True,Bronze
+CUST01018,2021-05-10,55,M,North,Sports,True,Gold
+CUST01019,2023-10-17,20,F,South,Food,True,Bronze
+CUST01020,2023-03-30,22,M,Central,Sports,True,Bronze
+CUST01021,2022-11-24,30,M,East,Food,True,Bronze
+CUST01022,2023-03-05,64,M,North,Clothing,True,Silver
+CUST01023,2021-01-29,63,M,West,Clothing,False,Bronze
+CUST01024,2021-05-29,48,F,South,Home & Garden,False,Silver
+CUST01025,2021-01-11,33,F,North,Food,True,Silver
+CUST01026,2022-11-07,67,F,Central,Beauty,True,Silver
+CUST01027,2021-07-06,49,M,South,Clothing,False,Gold
+CUST01028,2023-03-18,39,M,East,Sports,False,Bronze
+CUST01029,2023-01-14,46,F,South,Electronics,True,Silver
+CUST01030,2021-04-08,39,F,South,Electronics,True,Bronze
+CUST01031,2021-02-24,60,M,East,Food,False,Bronze
+CUST01032,2022-09-15,20,F,East,Beauty,False,Bronze
+CUST01033,2022-10-26,27,M,South,Home & Garden,True,Bronze
+CUST01034,2023-01-28,59,F,East,Sports,True,Bronze
+CUST01035,2022-02-10,38,F,North,Food,False,Bronze
+CUST01036,2021-03-10,33,M,East,Electronics,False,Bronze
+CUST01037,2023-01-21,29,M,East,Food,False,Silver
+CUST01038,2023-08-16,19,F,South,Sports,False,Bronze
+CUST01039,2021-12-31,58,M,North,Beauty,True,Silver
+CUST01040,2022-04-27,41,M,West,Beauty,False,Bronze
+CUST01041,2021-07-20,52,F,West,Clothing,True,Bronze
+CUST01042,2021-06-03,47,M,Central,Sports,False,Bronze
+CUST01043,2021-03-14,47,M,East,Clothing,True,Bronze
+CUST01044,2022-12-14,64,F,East,Clothing,False,Silver
+CUST01045,2021-10-23,52,F,North,Clothing,True,Bronze
+CUST01046,2023-11-07,36,F,West,Food,True,Platinum
+CUST01047,2021-03-02,67,F,Central,Electronics,True,Platinum
+CUST01048,2023-07-28,25,F,North,Beauty,True,Bronze
+CUST01049,2021-02-11,43,F,East,Food,False,Silver
+CUST01050,2021-01-25,66,M,West,Electronics,False,Bronze
+CUST01051,2023-11-29,57,F,Central,Beauty,True,Silver
+CUST01052,2021-05-11,24,Other,South,Sports,True,Silver
+CUST01053,2021-04-18,47,M,West,Beauty,False,Bronze
+CUST01054,2021-06-21,24,M,Central,Beauty,False,Bronze
+CUST01055,2021-04-12,20,F,North,Beauty,False,Bronze
+CUST01056,2023-05-16,18,M,South,Home & Garden,False,Bronze
+CUST01057,2022-06-08,53,M,Central,Sports,False,Silver
+CUST01058,2021-10-02,42,F,Central,Food,True,Bronze
+CUST01059,2023-12-04,54,Other,East,Food,False,Bronze
+CUST01060,2023-03-28,18,M,West,Electronics,True,Bronze
+CUST01061,2023-08-15,32,M,East,Food,False,Silver
+CUST01062,2023-11-07,54,M,South,Clothing,False,Bronze
+CUST01063,2021-11-26,30,F,Central,Beauty,True,Silver
+CUST01064,2021-01-12,57,M,East,Food,True,Silver
+CUST01065,2021-08-04,25,M,West,Electronics,True,Silver
+CUST01066,2021-12-05,22,M,South,Electronics,True,Silver
+CUST01067,2022-10-23,26,M,North,Clothing,True,Bronze
+CUST01068,2022-01-09,18,F,East,Electronics,False,Bronze
+CUST01069,2023-09-03,53,F,South,Home & Garden,True,Silver
+CUST01070,2022-12-11,52,F,North,Beauty,True,Platinum
+CUST01071,2022-04-11,19,F,East,Beauty,False,Silver
+CUST01072,2022-05-04,57,M,South,Beauty,False,Bronze
+CUST01073,2021-02-16,40,F,South,Sports,True,Bronze
+CUST01074,2023-02-17,26,F,East,Food,False,Platinum
+CUST01075,2023-11-06,51,M,South,Home & Garden,True,Bronze
+CUST01076,2022-12-12,63,F,Central,Food,True,Bronze
+CUST01077,2022-02-05,31,M,East,Home & Garden,True,Bronze
+CUST01078,2023-09-08,21,F,South,Food,True,Platinum
+CUST01079,2021-09-07,47,M,North,Clothing,True,Bronze
+CUST01080,2022-01-26,48,Other,North,Electronics,False,Bronze
+CUST01081,2021-12-01,55,M,Central,Electronics,False,Silver
+CUST01082,2022-09-21,28,F,East,Clothing,True,Bronze
+CUST01083,2021-05-17,52,F,South,Home & Garden,True,Gold
+CUST01084,2023-06-02,25,F,South,Sports,True,Silver
+CUST01085,2022-11-19,20,M,North,Home & Garden,False,Bronze
+CUST01086,2023-04-07,31,F,Central,Electronics,False,Gold
+CUST01087,2022-12-28,30,F,North,Sports,True,Platinum
+CUST01088,2022-08-17,62,M,North,Food,True,Bronze
+CUST01089,2023-09-17,49,M,Central,Sports,True,Bronze
+CUST01090,2022-01-07,51,F,East,Home & Garden,True,Gold
+CUST01091,2023-07-24,62,F,South,Clothing,True,Bronze
+CUST01092,2023-09-22,36,M,East,Food,True,Gold
+CUST01093,2022-02-06,55,M,West,Home & Garden,True,Gold
+CUST01094,2022-09-07,33,M,West,Food,True,Bronze
+CUST01095,2023-09-22,19,F,West,Sports,True,Platinum
+CUST01096,2022-09-12,57,F,Central,Electronics,True,Bronze
+CUST01097,2021-07-07,34,F,North,Home & Garden,False,Silver
+CUST01098,2021-05-11,51,Other,East,Clothing,False,Bronze
+CUST01099,2023-03-16,59,M,South,Sports,False,Gold
+CUST01100,2023-07-25,33,M,West,Home & Garden,False,Silver
+CUST01101,2023-09-13,55,M,East,Clothing,True,Silver
+CUST01102,2021-07-02,19,M,West,Home & Garden,True,Gold
+CUST01103,2023-09-10,19,F,West,Sports,False,Silver
+CUST01104,2021-12-30,43,F,South,Home & Garden,True,Bronze
+CUST01105,2021-02-08,30,M,Central,Food,True,Gold
+CUST01106,2022-05-12,64,M,North,Sports,True,Silver
+CUST01107,2023-09-09,48,F,Central,Home & Garden,True,Gold
+CUST01108,2023-07-10,51,F,East,Electronics,True,Gold
+CUST01109,2022-12-23,56,M,Central,Home & Garden,True,Bronze
+CUST01110,2021-01-16,20,Other,East,Food,False,Bronze
+CUST01111,2022-05-08,25,F,East,Clothing,True,Bronze
+CUST01112,2023-06-13,40,M,North,Clothing,False,Silver
+CUST01113,2021-11-07,31,F,South,Clothing,True,Bronze
+CUST01114,2023-01-09,44,M,North,Electronics,False,Silver
+CUST01115,2022-06-30,46,F,Central,Food,True,Bronze
+CUST01116,2022-02-18,56,Other,East,Sports,True,Bronze
+CUST01117,2021-09-08,56,F,West,Clothing,True,Bronze
+CUST01118,2023-01-29,18,F,West,Food,True,Bronze
+CUST01119,2023-11-29,34,M,East,Home & Garden,True,Silver
+CUST01120,2023-03-25,58,F,North,Electronics,True,Bronze
+CUST01121,2021-01-29,47,F,South,Food,True,Bronze
+CUST01122,2023-08-16,30,F,North,Food,True,Bronze
+CUST01123,2022-04-22,38,F,East,Sports,False,Silver
+CUST01124,2021-11-14,36,Other,East,Food,False,Gold
+CUST01125,2021-09-02,36,F,South,Sports,True,Bronze
+CUST01126,2023-01-18,42,M,Central,Electronics,True,Silver
+CUST01127,2022-11-28,39,Other,Central,Electronics,False,Bronze
+CUST01128,2021-09-29,48,F,South,Home & Garden,True,Bronze
+CUST01129,2022-01-12,34,F,Central,Sports,True,Silver
+CUST01130,2021-09-23,40,F,West,Sports,True,Bronze
+CUST01131,2023-07-15,49,M,Central,Clothing,True,Silver
+CUST01132,2023-07-10,27,M,Central,Clothing,True,Bronze
+CUST01133,2021-12-06,27,F,Central,Home & Garden,True,Platinum
+CUST01134,2022-01-24,53,F,West,Electronics,True,Bronze
+CUST01135,2022-07-31,25,M,Central,Beauty,True,Silver
+CUST01136,2021-01-03,69,F,West,Clothing,False,Gold
+CUST01137,2022-01-11,37,M,South,Food,True,Bronze
+CUST01138,2021-11-20,49,F,North,Electronics,True,Bronze
+CUST01139,2021-05-26,67,M,South,Beauty,True,Bronze
+CUST01140,2021-10-20,31,M,North,Food,True,Silver
+CUST01141,2022-03-08,67,M,South,Sports,True,Bronze
+CUST01142,2022-12-06,45,M,North,Electronics,True,Bronze
+CUST01143,2023-08-07,63,F,North,Home & Garden,True,Silver
+CUST01144,2022-08-08,69,M,East,Sports,True,Bronze
+CUST01145,2022-02-03,41,M,North,Sports,True,Silver
+CUST01146,2023-03-28,32,F,North,Food,True,Bronze
+CUST01147,2023-08-22,39,F,East,Sports,False,Bronze
+CUST01148,2021-07-06,47,M,Central,Clothing,True,Silver
+CUST01149,2021-03-02,21,Other,Central,Electronics,True,Silver
+CUST01150,2023-07-28,30,M,East,Clothing,True,Bronze
+CUST01151,2022-12-11,40,F,West,Food,True,Bronze
+CUST01152,2023-03-18,25,F,North,Beauty,False,Bronze
+CUST01153,2021-01-11,35,M,North,Food,True,Bronze
+CUST01154,2023-12-22,29,M,East,Electronics,True,Bronze
+CUST01155,2021-08-14,48,M,East,Sports,True,Bronze
+CUST01156,2022-07-18,31,M,West,Home & Garden,True,Silver
+CUST01157,2023-02-11,51,F,Central,Food,True,Silver
+CUST01158,2023-06-04,35,M,South,Electronics,True,Bronze
+CUST01159,2021-08-14,51,M,Central,Home & Garden,True,Bronze
+CUST01160,2023-04-05,28,M,North,Sports,False,Bronze
+CUST01161,2021-08-06,58,M,East,Beauty,True,Silver
+CUST01162,2023-07-26,29,F,West,Food,True,Gold
+CUST01163,2023-01-23,66,M,Central,Beauty,False,Silver
+CUST01164,2022-05-21,32,F,West,Electronics,False,Silver
+CUST01165,2021-09-16,48,M,Central,Beauty,True,Gold
+CUST01166,2021-02-23,66,M,North,Beauty,True,Bronze
+CUST01167,2023-12-07,46,F,South,Electronics,False,Bronze
+CUST01168,2022-12-28,43,M,West,Electronics,True,Silver
+CUST01169,2022-11-20,35,F,West,Food,True,Bronze
+CUST01170,2023-11-10,49,F,South,Beauty,False,Silver
+CUST01171,2022-02-23,39,M,West,Home & Garden,True,Silver
+CUST01172,2022-11-21,55,M,West,Electronics,True,Silver
+CUST01173,2023-04-30,34,M,Central,Sports,True,Bronze
+CUST01174,2021-03-03,40,M,Central,Beauty,True,Silver
+CUST01175,2021-08-04,41,M,South,Electronics,False,Silver
+CUST01176,2021-01-03,67,M,North,Home & Garden,True,Gold
+CUST01177,2021-06-09,25,M,West,Food,False,Silver
+CUST01178,2023-02-20,58,F,North,Beauty,True,Platinum
+CUST01179,2023-06-12,23,F,South,Electronics,True,Bronze
+CUST01180,2021-11-25,22,F,South,Electronics,True,Bronze
+CUST01181,2022-08-03,61,M,Central,Sports,False,Bronze
+CUST01182,2023-08-10,46,M,West,Sports,False,Bronze
+CUST01183,2022-09-27,45,F,East,Beauty,True,Gold
+CUST01184,2023-09-15,28,F,South,Electronics,True,Platinum
+CUST01185,2023-07-10,18,F,West,Beauty,True,Bronze
+CUST01186,2023-01-08,60,M,North,Electronics,False,Bronze
+CUST01187,2021-06-19,36,F,Central,Sports,True,Bronze
+CUST01188,2022-06-05,26,F,North,Home & Garden,True,Gold
+CUST01189,2021-02-09,44,M,South,Clothing,True,Bronze
+CUST01190,2023-08-13,51,M,South,Clothing,True,Bronze
+CUST01191,2023-09-11,61,F,North,Electronics,True,Bronze
+CUST01192,2023-09-02,21,M,South,Sports,True,Bronze
+CUST01193,2021-02-07,53,M,West,Food,False,Gold
+CUST01194,2021-11-24,35,F,South,Food,True,Bronze
+CUST01195,2023-07-03,32,F,Central,Clothing,True,Bronze
+CUST01196,2022-03-30,68,M,West,Home & Garden,True,Bronze
+CUST01197,2021-02-06,30,M,East,Clothing,True,Bronze
+CUST01198,2023-08-31,36,M,South,Electronics,False,Silver
+CUST01199,2023-03-07,66,F,South,Home & Garden,True,Bronze
+CUST01200,2023-08-31,23,M,Central,Food,True,Bronze
+CUST01201,2022-08-16,65,Other,Central,Sports,True,Gold
+CUST01202,2023-11-30,29,M,North,Sports,True,Bronze
+CUST01203,2021-08-12,68,M,North,Electronics,True,Silver
+CUST01204,2021-11-14,54,F,North,Clothing,True,Bronze
+CUST01205,2021-12-15,34,F,Central,Electronics,True,Bronze
+CUST01206,2021-04-25,40,M,North,Sports,False,Silver
+CUST01207,2022-11-29,43,M,North,Food,True,Gold
+CUST01208,2023-11-30,46,Other,East,Sports,True,Silver
+CUST01209,2021-02-09,50,M,North,Home & Garden,False,Bronze
+CUST01210,2021-08-04,44,F,South,Beauty,True,Bronze
+CUST01211,2021-12-02,42,M,Central,Sports,True,Bronze
+CUST01212,2021-04-02,27,F,West,Sports,True,Silver
+CUST01213,2021-12-19,64,F,East,Beauty,True,Silver
+CUST01214,2022-07-25,40,M,Central,Home & Garden,True,Bronze
+CUST01215,2023-03-27,38,F,Central,Clothing,True,Silver
+CUST01216,2023-02-20,38,M,South,Sports,False,Silver
+CUST01217,2021-12-29,60,M,North,Electronics,True,Bronze
+CUST01218,2022-07-11,30,F,South,Sports,True,Silver
+CUST01219,2021-12-22,54,M,North,Electronics,True,Bronze
+CUST01220,2021-07-10,50,F,North,Home & Garden,True,Bronze
+CUST01221,2022-02-26,41,M,Central,Sports,True,Platinum
+CUST01222,2022-12-01,61,M,North,Home & Garden,True,Bronze
+CUST01223,2021-01-07,28,M,East,Home & Garden,True,Bronze
+CUST01224,2021-05-13,34,M,East,Clothing,False,Silver
+CUST01225,2022-07-11,21,M,East,Sports,True,Platinum
+CUST01226,2023-04-06,64,F,Central,Electronics,False,Platinum
+CUST01227,2023-01-31,42,F,South,Electronics,False,Silver
+CUST01228,2023-11-21,47,F,West,Sports,True,Bronze
+CUST01229,2022-06-19,26,M,North,Beauty,False,Gold
+CUST01230,2022-03-02,38,M,West,Clothing,False,Silver
+CUST01231,2022-11-03,37,M,South,Clothing,True,Bronze
+CUST01232,2021-12-29,36,M,South,Clothing,False,Gold
+CUST01233,2021-03-23,36,F,Central,Electronics,True,Bronze
+CUST01234,2021-12-22,29,M,East,Home & Garden,True,Bronze
+CUST01235,2022-08-12,54,M,East,Beauty,False,Gold
+CUST01236,2021-10-22,59,F,South,Clothing,True,Silver
+CUST01237,2023-12-06,34,M,Central,Electronics,True,Bronze
+CUST01238,2021-01-17,54,M,Central,Electronics,True,Bronze
+CUST01239,2021-12-26,65,M,North,Home & Garden,False,Silver
+CUST01240,2023-05-16,56,M,East,Sports,False,Bronze
+CUST01241,2022-12-01,45,F,South,Sports,True,Bronze
+CUST01242,2022-03-24,58,M,West,Clothing,False,Silver
+CUST01243,2023-05-06,52,M,East,Clothing,True,Gold
+CUST01244,2021-12-31,64,M,North,Beauty,True,Silver
+CUST01245,2022-11-06,65,M,Central,Home & Garden,True,Silver
+CUST01246,2023-10-05,35,M,South,Clothing,False,Silver
+CUST01247,2022-04-12,31,F,East,Home & Garden,True,Silver
+CUST01248,2022-02-18,52,F,West,Electronics,True,Bronze
+CUST01249,2022-08-09,61,F,North,Clothing,False,Gold
+CUST01250,2023-09-21,58,M,North,Electronics,False,Bronze
+CUST01251,2022-07-26,24,F,East,Food,True,Bronze
+CUST01252,2021-12-01,58,F,West,Home & Garden,True,Bronze
+CUST01253,2021-02-06,30,M,North,Food,False,Silver
+CUST01254,2023-09-16,35,F,South,Clothing,False,Bronze
+CUST01255,2021-10-05,54,M,North,Electronics,True,Bronze
+CUST01256,2023-07-05,30,M,West,Clothing,False,Silver
+CUST01257,2022-04-29,53,F,Central,Food,False,Gold
+CUST01258,2023-01-01,48,M,Central,Clothing,False,Silver
+CUST01259,2021-07-11,19,F,East,Beauty,False,Bronze
+CUST01260,2023-11-07,33,M,West,Sports,True,Bronze
+CUST01261,2022-06-08,26,F,North,Food,True,Silver
+CUST01262,2023-07-07,26,F,North,Clothing,True,Bronze
+CUST01263,2022-02-05,55,F,Central,Electronics,True,Silver
+CUST01264,2023-06-05,28,M,Central,Clothing,False,Bronze
+CUST01265,2022-12-06,39,M,South,Electronics,False,Gold
+CUST01266,2021-01-22,50,M,Central,Sports,True,Bronze
+CUST01267,2022-04-19,53,M,South,Clothing,True,Bronze
+CUST01268,2021-07-29,62,M,North,Sports,True,Gold
+CUST01269,2021-11-02,40,F,South,Food,True,Bronze
+CUST01270,2022-12-05,62,F,South,Electronics,True,Bronze
+CUST01271,2022-11-18,62,Other,East,Beauty,True,Gold
+CUST01272,2021-10-12,51,M,Central,Food,True,Bronze
+CUST01273,2022-12-17,26,M,South,Electronics,True,Bronze
+CUST01274,2023-02-02,41,M,North,Sports,True,Bronze
+CUST01275,2023-08-06,25,F,West,Home & Garden,False,Bronze
+CUST01276,2022-01-16,24,F,South,Clothing,True,Bronze
+CUST01277,2022-04-05,53,F,Central,Sports,True,Silver
+CUST01278,2023-10-28,35,F,East,Electronics,True,Silver
+CUST01279,2021-01-29,20,F,North,Electronics,True,Bronze
+CUST01280,2023-06-26,45,M,East,Electronics,False,Bronze
+CUST01281,2023-11-23,23,M,West,Electronics,True,Gold
+CUST01282,2023-05-29,61,F,South,Clothing,False,Platinum
+CUST01283,2021-03-20,61,M,South,Food,True,Bronze
+CUST01284,2023-08-05,38,M,Central,Beauty,True,Gold
+CUST01285,2022-04-04,45,F,South,Home & Garden,True,Silver
+CUST01286,2022-07-24,57,Other,North,Clothing,False,Bronze
+CUST01287,2023-01-08,18,F,West,Electronics,True,Bronze
+CUST01288,2022-05-31,53,F,East,Clothing,False,Bronze
+CUST01289,2022-02-01,38,F,West,Sports,True,Gold
+CUST01290,2021-02-08,60,M,South,Beauty,True,Silver
+CUST01291,2023-06-06,52,M,East,Electronics,False,Silver
+CUST01292,2023-03-08,30,F,Central,Home & Garden,False,Bronze
+CUST01293,2021-06-06,66,F,West,Electronics,True,Silver
+CUST01294,2023-06-03,27,M,East,Beauty,True,Silver
+CUST01295,2023-09-01,61,F,East,Home & Garden,True,Gold
+CUST01296,2023-11-12,64,M,East,Beauty,True,Bronze
+CUST01297,2023-04-29,27,M,North,Home & Garden,False,Silver
+CUST01298,2023-01-18,63,F,West,Food,True,Bronze
+CUST01299,2023-09-16,30,M,East,Food,True,Silver
+CUST01300,2021-01-21,54,M,West,Clothing,False,Silver
+CUST01301,2021-10-30,55,M,East,Clothing,False,Bronze
+CUST01302,2023-05-19,41,F,Central,Home & Garden,True,Silver
+CUST01303,2021-03-25,19,M,Central,Electronics,False,Bronze
+CUST01304,2022-07-24,39,F,Central,Sports,True,Gold
+CUST01305,2023-07-23,34,F,South,Sports,True,Bronze
+CUST01306,2023-10-06,53,M,East,Electronics,False,Silver
+CUST01307,2023-03-04,31,Other,South,Electronics,True,Gold
+CUST01308,2023-03-03,27,M,West,Food,True,Bronze
+CUST01309,2022-05-07,52,Other,South,Sports,True,Silver
+CUST01310,2021-07-27,42,F,West,Home & Garden,False,Bronze
+CUST01311,2023-12-20,20,Other,West,Beauty,True,Bronze
+CUST01312,2022-03-06,64,M,West,Clothing,True,Silver
+CUST01313,2023-09-12,55,F,South,Beauty,True,Silver
+CUST01314,2022-06-04,34,M,East,Food,True,Gold
+CUST01315,2022-08-14,29,M,South,Sports,True,Gold
+CUST01316,2023-11-17,69,F,East,Electronics,False,Silver
+CUST01317,2021-07-18,41,M,East,Sports,True,Silver
+CUST01318,2022-01-22,46,F,West,Home & Garden,True,Gold
+CUST01319,2021-12-15,60,M,South,Food,True,Bronze
+CUST01320,2023-08-18,42,M,East,Electronics,True,Bronze
+CUST01321,2022-11-24,53,F,Central,Beauty,False,Bronze
+CUST01322,2022-01-13,43,M,East,Home & Garden,True,Gold
+CUST01323,2023-06-18,55,F,Central,Beauty,True,Silver
+CUST01324,2023-07-05,18,F,South,Clothing,True,Silver
+CUST01325,2022-06-11,37,F,South,Food,True,Bronze
+CUST01326,2023-01-04,45,M,South,Home & Garden,True,Platinum
+CUST01327,2021-07-25,33,F,East,Home & Garden,False,Bronze
+CUST01328,2022-03-31,64,Other,North,Beauty,True,Silver
+CUST01329,2022-06-05,34,F,East,Electronics,False,Bronze
+CUST01330,2023-10-14,57,F,East,Clothing,True,Bronze
+CUST01331,2023-08-14,45,F,West,Beauty,True,Silver
+CUST01332,2022-12-27,29,F,West,Home & Garden,True,Platinum
+CUST01333,2023-10-11,44,F,East,Food,False,Bronze
+CUST01334,2022-05-16,59,M,Central,Home & Garden,True,Bronze
+CUST01335,2021-04-27,64,M,West,Sports,True,Bronze
+CUST01336,2022-01-21,47,F,East,Food,True,Bronze
+CUST01337,2022-08-07,58,M,North,Food,False,Bronze
+CUST01338,2022-01-30,51,F,Central,Home & Garden,True,Silver
+CUST01339,2023-12-24,54,M,South,Electronics,True,Gold
+CUST01340,2022-12-22,23,F,East,Food,False,Bronze
+CUST01341,2021-03-13,24,M,East,Sports,False,Silver
+CUST01342,2021-10-01,49,M,Central,Beauty,True,Bronze
+CUST01343,2021-12-04,49,F,West,Electronics,True,Bronze
+CUST01344,2022-08-30,42,F,West,Electronics,True,Bronze
+CUST01345,2021-06-15,50,F,West,Electronics,True,Silver
+CUST01346,2021-01-11,24,M,South,Food,False,Bronze
+CUST01347,2022-12-30,69,F,Central,Electronics,True,Bronze
+CUST01348,2023-03-12,29,F,Central,Home & Garden,False,Bronze
+CUST01349,2021-04-12,33,F,West,Electronics,True,Bronze
+CUST01350,2023-02-18,33,M,West,Sports,True,Bronze
+CUST01351,2021-08-02,60,F,North,Clothing,True,Gold
+CUST01352,2022-02-05,53,F,North,Sports,False,Silver
+CUST01353,2022-08-11,30,Other,East,Food,True,Gold
+CUST01354,2023-06-08,24,M,East,Electronics,True,Bronze
+CUST01355,2023-12-06,53,F,Central,Electronics,True,Bronze
+CUST01356,2022-08-15,64,F,Central,Home & Garden,False,Bronze
+CUST01357,2021-04-02,68,M,South,Beauty,False,Bronze
+CUST01358,2022-11-04,26,M,South,Electronics,True,Silver
+CUST01359,2022-12-15,49,M,North,Sports,True,Bronze
+CUST01360,2023-07-25,28,M,East,Food,False,Bronze
+CUST01361,2021-08-30,25,M,North,Clothing,False,Silver
+CUST01362,2021-01-02,50,F,North,Electronics,True,Bronze
+CUST01363,2021-08-13,40,F,East,Clothing,True,Platinum
+CUST01364,2023-03-12,42,F,South,Electronics,True,Bronze
+CUST01365,2022-08-12,25,F,East,Food,True,Silver
+CUST01366,2021-04-26,62,M,West,Beauty,False,Bronze
+CUST01367,2023-07-07,39,M,West,Sports,True,Platinum
+CUST01368,2021-07-13,21,F,West,Food,True,Bronze
+CUST01369,2023-05-21,57,M,Central,Clothing,True,Silver
+CUST01370,2021-03-31,20,M,South,Electronics,False,Bronze
+CUST01371,2021-05-02,46,M,South,Clothing,True,Silver
+CUST01372,2021-05-23,58,M,Central,Sports,True,Bronze
+CUST01373,2023-09-21,46,F,North,Food,True,Bronze
+CUST01374,2021-04-16,51,M,West,Clothing,True,Gold
+CUST01375,2023-06-06,51,M,West,Clothing,True,Platinum
+CUST01376,2022-03-04,45,M,North,Sports,False,Bronze
+CUST01377,2021-11-13,30,F,East,Electronics,True,Gold
+CUST01378,2022-09-27,32,M,East,Clothing,True,Bronze
+CUST01379,2021-01-09,40,F,South,Sports,True,Gold
+CUST01380,2023-02-13,61,M,Central,Electronics,True,Silver
+CUST01381,2021-08-11,43,M,South,Beauty,True,Bronze
+CUST01382,2022-07-07,21,F,East,Electronics,True,Gold
+CUST01383,2022-12-17,43,M,North,Beauty,True,Gold
+CUST01384,2021-04-21,57,M,South,Food,True,Bronze
+CUST01385,2021-09-08,26,M,West,Sports,False,Silver
+CUST01386,2022-01-18,22,F,West,Electronics,True,Bronze
+CUST01387,2021-01-07,49,M,North,Beauty,True,Gold
+CUST01388,2022-04-04,37,F,East,Beauty,True,Silver
+CUST01389,2021-07-27,67,M,West,Food,False,Bronze
+CUST01390,2023-06-19,28,M,West,Home & Garden,True,Silver
+CUST01391,2021-01-22,32,M,Central,Sports,False,Silver
+CUST01392,2022-02-14,49,F,South,Home & Garden,True,Silver
+CUST01393,2023-06-14,45,M,East,Electronics,False,Bronze
+CUST01394,2022-05-30,39,M,South,Sports,True,Bronze
+CUST01395,2023-03-20,58,M,East,Food,True,Silver
+CUST01396,2023-05-24,34,M,West,Electronics,True,Bronze
+CUST01397,2021-01-14,43,M,Central,Sports,True,Bronze
+CUST01398,2023-08-29,61,F,South,Sports,False,Silver
+CUST01399,2023-09-05,24,M,West,Home & Garden,True,Bronze
+CUST01400,2023-10-11,59,M,East,Electronics,False,Silver
+CUST01401,2023-11-02,43,F,South,Food,True,Silver
+CUST01402,2021-03-28,42,M,South,Food,True,Silver
+CUST01403,2023-06-28,27,M,West,Electronics,True,Bronze
+CUST01404,2021-05-02,62,M,South,Electronics,True,Bronze
+CUST01405,2023-01-20,36,F,Central,Beauty,False,Bronze
+CUST01406,2022-11-16,28,M,Central,Clothing,True,Gold
+CUST01407,2021-11-05,30,F,West,Home & Garden,True,Bronze
+CUST01408,2022-11-26,25,M,East,Electronics,False,Platinum
+CUST01409,2021-10-15,57,F,West,Electronics,True,Silver
+CUST01410,2021-11-03,21,M,Central,Clothing,True,Gold
+CUST01411,2023-07-03,64,F,North,Clothing,True,Bronze
+CUST01412,2022-10-24,48,F,North,Sports,True,Bronze
+CUST01413,2022-07-03,45,F,South,Food,True,Gold
+CUST01414,2021-11-08,28,M,South,Home & Garden,True,Bronze
+CUST01415,2023-05-23,60,M,North,Sports,True,Bronze
+CUST01416,2023-12-19,18,M,Central,Electronics,False,Bronze
+CUST01417,2023-07-13,66,M,South,Clothing,True,Platinum
+CUST01418,2023-01-25,64,M,West,Beauty,False,Silver
+CUST01419,2021-02-04,69,F,West,Food,True,Silver
+CUST01420,2022-03-21,55,M,Central,Sports,True,Silver
+CUST01421,2021-04-03,41,M,South,Beauty,True,Bronze
+CUST01422,2021-12-19,64,F,West,Food,True,Silver
+CUST01423,2023-06-22,48,F,South,Beauty,True,Bronze
+CUST01424,2023-05-12,58,M,South,Clothing,False,Gold
+CUST01425,2021-06-08,63,F,West,Sports,False,Bronze
+CUST01426,2023-08-15,67,M,North,Sports,True,Bronze
+CUST01427,2021-01-24,43,F,West,Food,True,Silver
+CUST01428,2022-02-08,66,F,Central,Beauty,True,Bronze
+CUST01429,2023-03-16,67,F,East,Clothing,True,Silver
+CUST01430,2022-05-31,22,F,West,Electronics,True,Bronze
+CUST01431,2023-01-02,37,M,South,Sports,False,Bronze
+CUST01432,2022-06-16,69,M,South,Electronics,True,Bronze
+CUST01433,2023-08-14,58,F,West,Clothing,False,Silver
+CUST01434,2021-06-01,28,M,East,Sports,True,Bronze
+CUST01435,2023-08-05,50,F,West,Sports,True,Silver
+CUST01436,2022-08-31,67,M,East,Beauty,True,Bronze
+CUST01437,2022-02-24,55,M,East,Electronics,True,Bronze
+CUST01438,2023-05-16,44,M,Central,Beauty,True,Bronze
+CUST01439,2022-08-01,51,M,South,Home & Garden,True,Gold
+CUST01440,2021-12-01,32,F,South,Electronics,False,Silver
+CUST01441,2023-07-21,49,F,East,Electronics,False,Bronze
+CUST01442,2021-10-22,38,F,South,Home & Garden,True,Silver
+CUST01443,2023-01-25,63,F,North,Clothing,False,Gold
+CUST01444,2021-07-05,22,F,East,Clothing,True,Bronze
+CUST01445,2022-09-29,23,F,South,Sports,False,Gold
+CUST01446,2022-06-14,55,M,North,Food,True,Bronze
+CUST01447,2021-01-21,39,F,Central,Beauty,True,Gold
+CUST01448,2023-06-30,35,M,South,Food,True,Silver
+CUST01449,2023-05-17,31,M,North,Sports,True,Bronze
+CUST01450,2023-03-05,27,F,West,Food,True,Bronze
+CUST01451,2021-04-10,63,M,West,Electronics,True,Platinum
+CUST01452,2023-01-22,30,M,North,Electronics,True,Silver
+CUST01453,2022-04-23,48,M,East,Home & Garden,True,Silver
+CUST01454,2023-07-29,47,M,East,Home & Garden,True,Bronze
+CUST01455,2022-06-10,20,F,South,Sports,True,Bronze
+CUST01456,2021-11-30,47,M,West,Sports,True,Bronze
+CUST01457,2021-01-02,23,M,East,Sports,True,Bronze
+CUST01458,2022-01-10,46,M,East,Electronics,False,Silver
+CUST01459,2021-10-20,25,M,West,Food,True,Gold
+CUST01460,2023-04-17,61,F,Central,Beauty,True,Silver
+CUST01461,2023-10-02,62,M,East,Sports,True,Bronze
+CUST01462,2022-07-07,60,F,North,Sports,True,Silver
+CUST01463,2021-11-14,61,F,South,Electronics,True,Gold
+CUST01464,2022-01-16,50,F,East,Beauty,True,Silver
+CUST01465,2021-01-14,34,F,East,Electronics,True,Silver
+CUST01466,2022-05-19,65,F,Central,Beauty,False,Platinum
+CUST01467,2021-08-19,28,M,North,Electronics,True,Silver
+CUST01468,2021-05-10,30,M,South,Food,False,Bronze
+CUST01469,2023-04-18,67,M,East,Sports,True,Bronze
+CUST01470,2023-06-10,28,F,South,Clothing,True,Platinum
+CUST01471,2021-01-28,48,M,West,Clothing,True,Bronze
+CUST01472,2021-03-07,45,M,East,Sports,True,Bronze
+CUST01473,2021-09-18,61,M,East,Sports,True,Bronze
+CUST01474,2022-04-05,23,M,West,Sports,True,Silver
+CUST01475,2021-10-28,58,M,Central,Sports,True,Platinum
+CUST01476,2023-07-08,33,Other,East,Beauty,False,Bronze
+CUST01477,2021-10-14,21,M,South,Food,False,Silver
+CUST01478,2023-10-31,52,F,North,Clothing,True,Gold
+CUST01479,2022-09-22,65,F,South,Home & Garden,False,Bronze
+CUST01480,2021-09-27,43,M,Central,Clothing,True,Bronze
+CUST01481,2022-08-15,29,M,North,Clothing,True,Gold
+CUST01482,2023-04-24,28,M,South,Electronics,True,Bronze
+CUST01483,2023-05-12,54,M,South,Sports,True,Silver
+CUST01484,2021-05-13,42,F,West,Sports,True,Silver
+CUST01485,2023-08-30,35,M,Central,Sports,False,Bronze
+CUST01486,2022-05-28,36,M,West,Electronics,True,Gold
+CUST01487,2021-11-09,40,F,North,Food,True,Bronze
+CUST01488,2022-07-30,55,F,West,Food,False,Bronze
+CUST01489,2023-06-05,35,F,Central,Home & Garden,True,Bronze
+CUST01490,2022-11-18,43,F,East,Food,True,Bronze
+CUST01491,2021-06-14,23,F,East,Food,True,Gold
+CUST01492,2021-11-01,21,M,North,Sports,True,Silver
+CUST01493,2021-06-05,61,F,East,Beauty,True,Gold
+CUST01494,2022-09-12,68,M,West,Clothing,True,Bronze
+CUST01495,2023-08-15,46,F,North,Food,True,Silver
+CUST01496,2021-11-30,51,F,Central,Food,False,Silver
+CUST01497,2023-08-27,34,M,North,Electronics,False,Gold
+CUST01498,2022-05-26,60,F,North,Home & Garden,True,Silver
+CUST01499,2023-11-10,60,F,South,Beauty,True,Bronze
+CUST01500,2021-10-09,33,M,South,Electronics,True,Bronze
+CUST01501,2023-03-08,19,F,North,Sports,False,Bronze
+CUST01502,2023-10-22,51,M,East,Clothing,True,Silver
+CUST01503,2021-04-29,25,F,South,Home & Garden,True,Platinum
+CUST01504,2023-11-25,30,F,Central,Electronics,False,Bronze
+CUST01505,2021-07-17,59,F,West,Food,False,Bronze
+CUST01506,2022-04-30,25,F,South,Food,True,Bronze
+CUST01507,2023-12-19,47,F,North,Home & Garden,True,Silver
+CUST01508,2023-04-17,49,F,East,Food,True,Bronze
+CUST01509,2023-10-06,53,M,West,Electronics,True,Bronze
+CUST01510,2022-11-22,64,F,South,Electronics,True,Bronze
+CUST01511,2023-11-02,47,M,East,Food,True,Silver
+CUST01512,2022-05-05,18,F,East,Food,True,Silver
+CUST01513,2021-10-03,60,M,East,Sports,True,Silver
+CUST01514,2022-11-24,56,M,North,Clothing,True,Bronze
+CUST01515,2021-08-30,34,F,Central,Home & Garden,True,Bronze
+CUST01516,2021-05-06,37,M,East,Electronics,True,Bronze
+CUST01517,2021-08-05,41,M,West,Home & Garden,False,Bronze
+CUST01518,2023-11-29,67,M,South,Sports,True,Bronze
+CUST01519,2022-05-10,39,M,West,Electronics,True,Bronze
+CUST01520,2022-03-03,46,M,North,Sports,True,Silver
+CUST01521,2023-07-08,39,M,North,Sports,True,Bronze
+CUST01522,2021-05-31,61,M,West,Beauty,True,Bronze
+CUST01523,2022-01-19,26,M,Central,Food,False,Gold
+CUST01524,2021-11-04,54,F,North,Beauty,True,Silver
+CUST01525,2023-01-16,27,M,North,Home & Garden,False,Silver
+CUST01526,2023-06-11,53,F,West,Home & Garden,True,Gold
+CUST01527,2022-01-10,54,F,North,Food,True,Bronze
+CUST01528,2023-10-29,45,M,Central,Beauty,False,Silver
+CUST01529,2021-05-09,45,F,Central,Home & Garden,True,Silver
+CUST01530,2023-10-12,59,F,Central,Beauty,True,Bronze
+CUST01531,2022-10-31,60,Other,South,Food,True,Bronze
+CUST01532,2022-06-01,38,F,Central,Electronics,True,Bronze
+CUST01533,2021-03-27,41,M,Central,Sports,False,Bronze
+CUST01534,2021-11-07,59,F,South,Sports,False,Bronze
+CUST01535,2022-03-03,57,F,East,Beauty,False,Bronze
+CUST01536,2021-04-24,19,F,North,Home & Garden,True,Bronze
+CUST01537,2021-10-30,25,M,Central,Beauty,True,Bronze
+CUST01538,2023-01-14,65,F,North,Beauty,True,Bronze
+CUST01539,2022-08-11,44,F,West,Clothing,False,Bronze
+CUST01540,2023-09-14,39,M,North,Sports,True,Bronze
+CUST01541,2021-12-11,54,M,South,Food,True,Silver
+CUST01542,2023-03-25,44,M,North,Beauty,False,Bronze
+CUST01543,2023-03-12,46,F,North,Clothing,True,Gold
+CUST01544,2023-10-22,20,F,North,Clothing,True,Gold
+CUST01545,2023-12-13,61,F,East,Sports,False,Silver
+CUST01546,2023-12-29,30,M,East,Sports,True,Silver
+CUST01547,2021-12-27,62,F,West,Sports,True,Bronze
+CUST01548,2023-10-07,27,M,South,Food,True,Bronze
+CUST01549,2022-12-05,53,M,North,Clothing,True,Gold
+CUST01550,2022-07-29,26,F,North,Home & Garden,False,Bronze
+CUST01551,2022-11-19,44,Other,North,Food,True,Gold
+CUST01552,2023-02-20,51,F,North,Electronics,True,Silver
+CUST01553,2022-08-08,68,F,East,Beauty,True,Bronze
+CUST01554,2022-08-12,18,M,West,Sports,False,Bronze
+CUST01555,2022-05-04,49,M,Central,Clothing,True,Silver
+CUST01556,2023-08-29,42,F,South,Beauty,True,Bronze
+CUST01557,2022-05-09,46,F,North,Food,True,Bronze
+CUST01558,2021-01-19,24,M,West,Electronics,True,Silver
+CUST01559,2022-02-01,66,M,Central,Food,True,Silver
+CUST01560,2023-09-28,20,M,West,Food,True,Bronze
+CUST01561,2023-05-01,37,F,East,Home & Garden,True,Bronze
+CUST01562,2023-04-02,37,M,Central,Beauty,True,Gold
+CUST01563,2022-03-31,47,M,West,Home & Garden,False,Silver
+CUST01564,2022-12-26,52,M,East,Food,True,Silver
+CUST01565,2023-12-25,52,M,West,Electronics,True,Platinum
+CUST01566,2022-12-12,66,F,West,Clothing,True,Bronze
+CUST01567,2021-05-23,56,M,Central,Clothing,False,Bronze
+CUST01568,2023-07-06,44,F,East,Beauty,False,Gold
+CUST01569,2023-04-08,43,F,North,Sports,True,Silver
+CUST01570,2022-08-28,31,F,South,Sports,False,Bronze
+CUST01571,2021-11-01,34,M,Central,Clothing,True,Bronze
+CUST01572,2023-01-06,35,Other,East,Food,True,Silver
+CUST01573,2021-10-18,62,F,West,Food,True,Bronze
+CUST01574,2021-04-12,69,Other,East,Home & Garden,False,Gold
+CUST01575,2023-05-17,46,F,South,Beauty,True,Bronze
+CUST01576,2023-08-26,37,M,South,Home & Garden,False,Bronze
+CUST01577,2023-09-01,44,M,North,Sports,True,Bronze
+CUST01578,2023-04-22,35,M,North,Clothing,True,Silver
+CUST01579,2023-08-20,21,F,South,Food,True,Gold
+CUST01580,2023-07-31,18,M,Central,Clothing,False,Silver
+CUST01581,2023-10-24,67,M,Central,Electronics,True,Gold
+CUST01582,2021-03-26,18,M,West,Clothing,True,Bronze
+CUST01583,2021-11-24,43,M,North,Electronics,True,Bronze
+CUST01584,2023-03-27,62,M,West,Home & Garden,False,Gold
+CUST01585,2022-03-30,37,M,North,Home & Garden,True,Gold
+CUST01586,2022-09-21,69,M,South,Sports,True,Gold
+CUST01587,2022-10-27,40,M,Central,Clothing,True,Silver
+CUST01588,2021-01-12,27,M,Central,Clothing,False,Bronze
+CUST01589,2021-10-31,28,M,South,Electronics,False,Bronze
+CUST01590,2023-09-02,58,F,West,Home & Garden,False,Gold
+CUST01591,2023-02-22,58,F,West,Electronics,True,Bronze
+CUST01592,2021-02-12,22,M,East,Home & Garden,True,Bronze
+CUST01593,2023-08-02,18,M,North,Electronics,False,Silver
+CUST01594,2021-12-09,34,F,West,Home & Garden,True,Bronze
+CUST01595,2022-05-13,39,F,South,Electronics,True,Gold
+CUST01596,2021-12-30,51,F,West,Home & Garden,True,Bronze
+CUST01597,2023-06-10,62,F,Central,Beauty,False,Silver
+CUST01598,2022-03-03,58,M,North,Electronics,True,Silver
+CUST01599,2023-10-02,46,M,East,Clothing,True,Silver
+CUST01600,2021-01-21,21,M,North,Sports,False,Bronze
+CUST01601,2022-02-11,22,F,Central,Beauty,True,Bronze
+CUST01602,2022-09-11,28,F,Central,Beauty,True,Bronze
+CUST01603,2023-10-12,68,F,Central,Electronics,False,Bronze
+CUST01604,2021-12-02,38,M,Central,Sports,False,Silver
+CUST01605,2022-02-03,52,F,South,Clothing,False,Bronze
+CUST01606,2023-03-04,29,M,East,Beauty,True,Bronze
+CUST01607,2022-12-16,43,M,Central,Clothing,True,Bronze
+CUST01608,2021-02-20,68,M,Central,Home & Garden,False,Silver
+CUST01609,2021-11-20,36,F,West,Sports,True,Bronze
+CUST01610,2023-02-28,62,M,East,Food,False,Gold
+CUST01611,2021-05-21,24,F,North,Home & Garden,False,Silver
+CUST01612,2022-04-15,64,M,East,Sports,True,Silver
+CUST01613,2023-02-26,24,F,East,Electronics,False,Gold
+CUST01614,2023-08-22,43,F,East,Electronics,False,Bronze
+CUST01615,2023-10-05,57,M,Central,Clothing,True,Gold
+CUST01616,2022-01-08,22,F,Central,Beauty,True,Silver
+CUST01617,2022-05-09,38,F,South,Food,True,Gold
+CUST01618,2023-01-21,31,F,North,Electronics,True,Gold
+CUST01619,2021-10-18,21,F,West,Sports,True,Bronze
+CUST01620,2021-04-16,40,F,East,Beauty,True,Bronze
+CUST01621,2022-11-01,59,M,North,Beauty,False,Silver
+CUST01622,2021-01-02,37,F,North,Sports,False,Silver
+CUST01623,2022-08-12,32,M,South,Beauty,True,Bronze
+CUST01624,2022-10-06,67,M,West,Electronics,True,Bronze
+CUST01625,2021-03-31,69,M,East,Sports,True,Bronze
+CUST01626,2021-12-16,62,F,West,Sports,False,Silver
+CUST01627,2023-11-29,46,F,South,Clothing,True,Platinum
+CUST01628,2023-06-28,25,M,Central,Food,True,Silver
+CUST01629,2021-06-08,58,F,North,Clothing,False,Bronze
+CUST01630,2023-08-17,65,F,East,Food,True,Bronze
+CUST01631,2021-11-08,36,M,Central,Sports,False,Bronze
+CUST01632,2022-03-21,65,M,South,Beauty,False,Bronze
+CUST01633,2021-10-25,56,F,West,Food,False,Gold
+CUST01634,2023-08-10,63,M,North,Sports,True,Bronze
+CUST01635,2021-02-05,45,F,East,Sports,True,Silver
+CUST01636,2022-07-13,63,M,Central,Clothing,False,Gold
+CUST01637,2023-06-10,44,M,Central,Clothing,True,Gold
+CUST01638,2021-05-21,21,F,North,Beauty,True,Bronze
+CUST01639,2023-06-06,32,F,West,Home & Garden,True,Bronze
+CUST01640,2022-12-27,52,F,South,Electronics,True,Bronze
+CUST01641,2023-11-16,54,F,West,Home & Garden,True,Silver
+CUST01642,2022-06-05,18,F,West,Home & Garden,True,Platinum
+CUST01643,2021-01-10,20,F,West,Beauty,True,Bronze
+CUST01644,2023-09-11,64,M,North,Food,True,Bronze
+CUST01645,2022-01-13,41,F,North,Beauty,True,Gold
+CUST01646,2022-11-13,44,M,South,Beauty,True,Silver
+CUST01647,2022-08-07,57,F,West,Sports,True,Platinum
+CUST01648,2021-06-01,53,M,North,Sports,True,Bronze
+CUST01649,2022-12-21,51,F,South,Sports,True,Bronze
+CUST01650,2023-12-09,46,M,South,Electronics,True,Bronze
+CUST01651,2023-05-09,41,F,West,Food,True,Bronze
+CUST01652,2021-02-19,41,F,East,Food,True,Silver
+CUST01653,2022-10-26,59,M,West,Sports,True,Bronze
+CUST01654,2022-06-15,21,F,East,Home & Garden,True,Bronze
+CUST01655,2023-12-20,20,M,South,Electronics,False,Gold
+CUST01656,2023-05-07,51,F,North,Home & Garden,True,Bronze
+CUST01657,2021-05-26,66,F,Central,Clothing,False,Silver
+CUST01658,2023-07-04,40,M,South,Food,True,Bronze
+CUST01659,2023-09-20,69,F,North,Food,False,Gold
+CUST01660,2021-08-30,40,M,South,Home & Garden,True,Bronze
+CUST01661,2022-08-04,62,M,West,Electronics,True,Silver
+CUST01662,2022-11-18,22,F,East,Food,True,Bronze
+CUST01663,2022-04-28,48,M,South,Home & Garden,True,Bronze
+CUST01664,2022-11-04,58,Other,North,Beauty,True,Silver
+CUST01665,2022-09-23,23,F,West,Beauty,True,Bronze
+CUST01666,2022-10-23,54,M,Central,Electronics,True,Bronze
+CUST01667,2022-10-24,27,F,West,Home & Garden,True,Gold
+CUST01668,2023-03-16,57,M,East,Beauty,False,Gold
+CUST01669,2022-02-23,24,M,West,Electronics,True,Bronze
+CUST01670,2023-09-15,56,M,Central,Sports,False,Bronze
+CUST01671,2022-10-12,55,M,North,Electronics,True,Bronze
+CUST01672,2023-08-27,38,M,South,Clothing,True,Bronze
+CUST01673,2022-08-13,37,M,East,Sports,True,Platinum
+CUST01674,2022-05-24,20,Other,Central,Home & Garden,True,Silver
+CUST01675,2022-03-17,68,F,East,Sports,True,Bronze
+CUST01676,2023-07-10,39,F,West,Sports,True,Platinum
+CUST01677,2023-02-09,64,F,East,Home & Garden,True,Silver
+CUST01678,2021-09-20,21,F,Central,Home & Garden,False,Silver
+CUST01679,2022-09-29,45,M,South,Beauty,True,Bronze
+CUST01680,2022-04-04,29,F,South,Clothing,False,Bronze
+CUST01681,2023-09-26,55,Other,East,Home & Garden,False,Silver
+CUST01682,2022-12-01,68,M,North,Food,False,Bronze
+CUST01683,2021-10-29,53,F,East,Food,True,Bronze
+CUST01684,2022-07-08,64,F,West,Clothing,True,Bronze
+CUST01685,2021-10-15,58,F,South,Electronics,True,Bronze
+CUST01686,2022-09-13,22,F,South,Electronics,True,Silver
+CUST01687,2023-10-03,30,M,South,Food,True,Silver
+CUST01688,2021-02-05,40,M,North,Home & Garden,True,Bronze
+CUST01689,2023-01-14,67,M,North,Clothing,True,Bronze
+CUST01690,2021-12-19,47,F,Central,Electronics,True,Silver
+CUST01691,2021-03-14,54,M,East,Electronics,False,Bronze
+CUST01692,2022-10-10,42,F,East,Sports,True,Silver
+CUST01693,2023-12-30,65,M,West,Food,True,Silver
+CUST01694,2022-03-01,44,M,South,Home & Garden,False,Bronze
+CUST01695,2023-09-26,68,M,North,Clothing,True,Silver
+CUST01696,2022-12-09,31,F,West,Electronics,True,Silver
+CUST01697,2022-07-15,65,M,West,Sports,False,Bronze
+CUST01698,2023-04-08,64,M,North,Food,True,Bronze
+CUST01699,2023-08-14,53,F,East,Food,True,Platinum
+CUST01700,2022-06-01,56,M,South,Clothing,True,Bronze
+CUST01701,2022-03-04,33,M,East,Electronics,True,Gold
+CUST01702,2021-06-09,39,F,West,Clothing,True,Silver
+CUST01703,2021-05-29,38,F,South,Clothing,True,Bronze
+CUST01704,2023-02-15,38,M,Central,Beauty,True,Bronze
+CUST01705,2021-03-08,25,F,West,Sports,True,Bronze
+CUST01706,2023-10-11,66,Other,East,Food,False,Bronze
+CUST01707,2022-01-16,33,F,East,Beauty,True,Silver
+CUST01708,2021-02-27,48,F,East,Home & Garden,False,Gold
+CUST01709,2021-12-08,59,F,North,Food,True,Gold
+CUST01710,2022-12-28,27,F,West,Food,False,Bronze
+CUST01711,2023-02-09,49,F,South,Sports,True,Gold
+CUST01712,2022-09-06,51,M,East,Home & Garden,True,Gold
+CUST01713,2021-12-20,26,F,East,Electronics,True,Gold
+CUST01714,2021-04-26,34,F,North,Home & Garden,False,Bronze
+CUST01715,2022-10-24,28,M,South,Electronics,True,Silver
+CUST01716,2022-03-29,49,M,West,Home & Garden,True,Silver
+CUST01717,2021-10-14,27,F,Central,Clothing,True,Bronze
+CUST01718,2023-10-14,39,F,North,Home & Garden,False,Platinum
+CUST01719,2021-11-07,34,M,West,Beauty,True,Bronze
+CUST01720,2021-07-27,21,F,Central,Beauty,True,Bronze
+CUST01721,2022-09-10,65,M,East,Sports,True,Gold
+CUST01722,2022-03-22,69,M,East,Electronics,True,Bronze
+CUST01723,2022-11-01,64,F,South,Food,False,Gold
+CUST01724,2022-09-25,42,M,Central,Sports,False,Silver
+CUST01725,2021-02-24,38,M,East,Beauty,True,Bronze
+CUST01726,2023-07-01,54,F,East,Beauty,True,Bronze
+CUST01727,2023-11-02,55,M,South,Electronics,False,Silver
+CUST01728,2022-10-19,66,M,West,Beauty,True,Silver
+CUST01729,2023-09-07,18,Other,East,Beauty,False,Gold
+CUST01730,2022-05-30,42,F,North,Electronics,True,Gold
+CUST01731,2021-08-25,68,F,North,Beauty,True,Bronze
+CUST01732,2021-12-14,53,F,West,Food,True,Bronze
+CUST01733,2022-09-19,34,M,Central,Clothing,True,Gold
+CUST01734,2022-09-22,58,F,South,Sports,False,Silver
+CUST01735,2021-12-30,41,F,North,Food,True,Bronze
+CUST01736,2021-11-17,19,F,North,Food,False,Gold
+CUST01737,2021-10-13,57,F,West,Clothing,True,Gold
+CUST01738,2021-05-29,32,F,Central,Sports,False,Silver
+CUST01739,2022-02-10,49,M,Central,Food,True,Bronze
+CUST01740,2023-09-05,56,M,West,Beauty,False,Silver
+CUST01741,2022-04-01,23,F,North,Clothing,True,Silver
+CUST01742,2023-03-11,18,F,South,Sports,False,Gold
+CUST01743,2023-10-10,64,F,North,Home & Garden,True,Platinum
+CUST01744,2023-02-23,40,M,Central,Electronics,True,Silver
+CUST01745,2022-04-05,56,F,North,Beauty,False,Silver
+CUST01746,2023-01-08,34,F,South,Clothing,True,Platinum
+CUST01747,2022-05-24,51,F,East,Electronics,True,Bronze
+CUST01748,2022-04-26,58,F,North,Home & Garden,True,Bronze
+CUST01749,2021-04-24,46,F,West,Food,True,Gold
+CUST01750,2023-01-19,26,F,East,Food,True,Bronze
+CUST01751,2021-12-27,30,F,West,Sports,True,Bronze
+CUST01752,2021-12-07,23,F,West,Clothing,True,Bronze
+CUST01753,2023-02-09,23,F,West,Clothing,True,Bronze
+CUST01754,2023-01-31,37,F,North,Sports,True,Bronze
+CUST01755,2023-08-27,69,F,Central,Electronics,False,Bronze
+CUST01756,2022-03-25,20,F,East,Food,True,Platinum
+CUST01757,2023-04-15,34,F,South,Food,True,Silver
+CUST01758,2021-11-07,66,M,Central,Clothing,True,Silver
+CUST01759,2021-09-19,29,M,North,Clothing,True,Bronze
+CUST01760,2022-02-10,65,Other,West,Sports,True,Silver
+CUST01761,2021-05-23,64,F,South,Home & Garden,True,Silver
+CUST01762,2021-12-08,62,F,East,Electronics,True,Silver
+CUST01763,2021-09-01,18,F,Central,Beauty,True,Bronze
+CUST01764,2022-05-05,34,F,Central,Home & Garden,True,Bronze
+CUST01765,2021-01-12,20,F,South,Home & Garden,False,Gold
+CUST01766,2022-07-15,43,F,North,Clothing,True,Silver
+CUST01767,2021-02-11,32,F,East,Clothing,True,Silver
+CUST01768,2022-11-09,53,M,South,Clothing,True,Silver
+CUST01769,2022-08-17,49,M,West,Home & Garden,False,Bronze
+CUST01770,2021-05-14,49,M,East,Electronics,False,Silver
+CUST01771,2023-12-27,21,M,Central,Clothing,False,Bronze
+CUST01772,2023-10-28,35,F,South,Food,True,Silver
+CUST01773,2023-08-06,66,M,Central,Electronics,True,Platinum
+CUST01774,2021-03-14,36,M,Central,Food,True,Silver
+CUST01775,2022-02-03,60,M,Central,Electronics,False,Bronze
+CUST01776,2022-08-01,69,M,North,Clothing,False,Bronze
+CUST01777,2023-05-09,52,F,Central,Beauty,True,Silver
+CUST01778,2021-05-10,57,F,West,Sports,True,Gold
+CUST01779,2023-07-20,31,F,West,Clothing,True,Silver
+CUST01780,2021-09-23,50,M,East,Home & Garden,True,Silver
+CUST01781,2023-03-04,31,M,Central,Beauty,True,Bronze
+CUST01782,2021-09-10,51,M,Central,Home & Garden,True,Silver
+CUST01783,2023-04-02,21,F,South,Electronics,True,Silver
+CUST01784,2021-06-13,41,M,North,Home & Garden,True,Platinum
+CUST01785,2021-04-05,46,F,East,Beauty,True,Bronze
+CUST01786,2023-04-13,36,M,Central,Beauty,True,Silver
+CUST01787,2021-12-02,23,F,South,Clothing,True,Bronze
+CUST01788,2023-04-02,50,M,North,Food,True,Silver
+CUST01789,2021-08-26,66,M,East,Clothing,False,Gold
+CUST01790,2022-01-16,57,F,East,Electronics,False,Bronze
+CUST01791,2023-06-18,36,M,Central,Home & Garden,True,Bronze
+CUST01792,2022-04-28,18,M,East,Food,True,Silver
+CUST01793,2023-06-21,22,F,South,Sports,True,Silver
+CUST01794,2023-11-15,44,F,East,Beauty,True,Bronze
+CUST01795,2022-04-27,33,F,West,Food,False,Bronze
+CUST01796,2023-07-06,23,M,South,Food,False,Silver
+CUST01797,2023-09-21,57,M,North,Clothing,True,Gold
+CUST01798,2023-08-22,30,M,North,Sports,False,Bronze
+CUST01799,2022-06-21,65,M,Central,Beauty,False,Gold
+CUST01800,2023-11-02,52,F,Central,Electronics,False,Bronze
+CUST01801,2021-05-08,36,F,West,Electronics,True,Bronze
+CUST01802,2021-04-02,29,M,North,Food,True,Bronze
+CUST01803,2022-06-27,33,F,North,Food,True,Gold
+CUST01804,2023-04-26,60,M,North,Home & Garden,True,Bronze
+CUST01805,2023-09-16,27,F,North,Sports,True,Silver
+CUST01806,2022-03-23,42,M,East,Beauty,False,Bronze
+CUST01807,2022-01-25,37,M,South,Food,True,Platinum
+CUST01808,2022-11-03,48,F,South,Home & Garden,False,Gold
+CUST01809,2021-02-12,21,F,West,Sports,True,Silver
+CUST01810,2021-09-11,61,F,East,Beauty,True,Gold
+CUST01811,2023-12-20,40,M,North,Electronics,False,Silver
+CUST01812,2022-10-25,19,M,North,Home & Garden,True,Gold
+CUST01813,2022-04-12,39,F,Central,Sports,True,Bronze
+CUST01814,2021-10-14,68,M,Central,Home & Garden,False,Bronze
+CUST01815,2023-10-08,54,F,West,Food,False,Silver
+CUST01816,2023-02-17,25,M,North,Clothing,True,Bronze
+CUST01817,2021-12-11,24,F,West,Electronics,False,Bronze
+CUST01818,2022-10-04,31,F,East,Food,True,Silver
+CUST01819,2022-01-17,20,M,South,Food,False,Bronze
+CUST01820,2022-11-21,67,F,North,Sports,False,Silver
+CUST01821,2023-12-16,33,F,East,Home & Garden,True,Bronze
+CUST01822,2022-04-02,36,M,North,Electronics,True,Platinum
+CUST01823,2023-09-10,68,F,Central,Food,True,Gold
+CUST01824,2021-03-24,35,F,West,Sports,True,Gold
+CUST01825,2021-05-29,69,M,Central,Electronics,False,Bronze
+CUST01826,2021-07-09,33,M,South,Home & Garden,True,Silver
+CUST01827,2023-06-02,25,M,Central,Food,False,Platinum
+CUST01828,2021-09-20,50,F,North,Beauty,False,Gold
+CUST01829,2022-02-04,66,F,Central,Food,False,Silver
+CUST01830,2023-02-03,29,F,North,Food,False,Bronze
+CUST01831,2022-09-01,28,Other,South,Electronics,True,Silver
+CUST01832,2023-02-24,22,F,Central,Electronics,True,Silver
+CUST01833,2021-04-11,44,F,West,Electronics,True,Bronze
+CUST01834,2023-03-31,29,M,West,Electronics,True,Silver
+CUST01835,2023-03-31,34,F,West,Sports,True,Gold
+CUST01836,2022-02-24,23,M,Central,Clothing,True,Silver
+CUST01837,2021-05-04,50,F,Central,Sports,True,Bronze
+CUST01838,2022-02-26,22,M,Central,Food,False,Silver
+CUST01839,2023-12-23,45,M,North,Sports,False,Platinum
+CUST01840,2023-02-07,31,M,South,Home & Garden,True,Silver
+CUST01841,2022-04-28,22,M,West,Beauty,True,Silver
+CUST01842,2022-06-03,50,F,North,Electronics,True,Silver
+CUST01843,2021-06-04,67,M,West,Home & Garden,True,Silver
+CUST01844,2021-04-02,65,F,North,Beauty,False,Silver
+CUST01845,2023-09-09,58,F,Central,Home & Garden,True,Bronze
+CUST01846,2022-03-31,36,F,West,Food,False,Bronze
+CUST01847,2022-08-21,39,M,Central,Electronics,True,Bronze
+CUST01848,2022-05-25,22,M,West,Home & Garden,True,Bronze
+CUST01849,2022-01-21,19,F,East,Food,True,Bronze
+CUST01850,2022-02-09,47,F,North,Electronics,True,Bronze
+CUST01851,2021-09-03,64,M,East,Clothing,True,Gold
+CUST01852,2023-01-12,56,M,North,Food,False,Bronze
+CUST01853,2022-10-23,21,M,South,Sports,False,Bronze
+CUST01854,2022-10-12,50,F,West,Electronics,True,Bronze
+CUST01855,2023-06-20,30,M,South,Home & Garden,False,Silver
+CUST01856,2021-03-06,37,F,South,Beauty,True,Bronze
+CUST01857,2023-11-03,24,F,North,Home & Garden,False,Bronze
+CUST01858,2021-08-01,32,M,East,Sports,True,Bronze
+CUST01859,2021-08-30,40,Other,Central,Sports,False,Gold
+CUST01860,2022-05-08,31,F,North,Home & Garden,True,Platinum
+CUST01861,2021-12-04,40,F,Central,Beauty,True,Platinum
+CUST01862,2021-06-22,36,F,South,Electronics,True,Bronze
+CUST01863,2022-11-03,46,F,Central,Food,True,Silver
+CUST01864,2021-06-13,37,F,East,Sports,True,Silver
+CUST01865,2022-04-10,46,M,North,Sports,True,Bronze
+CUST01866,2023-09-22,41,M,East,Sports,False,Bronze
+CUST01867,2022-05-12,35,M,East,Beauty,False,Bronze
+CUST01868,2022-12-01,27,M,North,Clothing,False,Silver
+CUST01869,2022-01-30,58,M,East,Beauty,False,Bronze
+CUST01870,2022-12-04,25,M,West,Electronics,False,Bronze
+CUST01871,2021-11-04,43,M,West,Electronics,True,Bronze
+CUST01872,2021-07-02,46,F,West,Electronics,True,Silver
+CUST01873,2022-09-21,27,F,Central,Electronics,False,Gold
+CUST01874,2022-05-25,34,F,East,Electronics,False,Silver
+CUST01875,2022-06-30,19,F,North,Home & Garden,True,Silver
+CUST01876,2022-09-16,23,F,North,Sports,True,Silver
+CUST01877,2022-08-17,22,F,Central,Beauty,True,Bronze
+CUST01878,2023-01-14,45,M,North,Home & Garden,False,Bronze
+CUST01879,2022-07-08,58,M,West,Beauty,True,Platinum
+CUST01880,2021-01-21,22,F,East,Clothing,False,Platinum
+CUST01881,2022-07-08,35,F,North,Food,False,Silver
+CUST01882,2022-02-01,43,F,North,Sports,True,Bronze
+CUST01883,2022-09-17,37,M,South,Clothing,True,Bronze
+CUST01884,2021-04-15,58,M,South,Home & Garden,True,Bronze
+CUST01885,2021-07-11,66,F,South,Food,True,Gold
+CUST01886,2021-01-17,44,F,East,Clothing,True,Silver
+CUST01887,2022-01-28,66,M,West,Beauty,False,Gold
+CUST01888,2022-03-01,29,M,West,Food,True,Silver
+CUST01889,2021-05-09,24,F,West,Beauty,True,Bronze
+CUST01890,2022-07-26,20,F,East,Clothing,True,Bronze
+CUST01891,2021-01-29,27,M,East,Home & Garden,False,Bronze
+CUST01892,2023-10-31,51,F,South,Beauty,True,Silver
+CUST01893,2021-08-30,42,M,North,Food,False,Bronze
+CUST01894,2021-08-20,52,M,Central,Clothing,True,Silver
+CUST01895,2023-02-28,33,F,Central,Beauty,True,Silver
+CUST01896,2022-12-16,19,M,North,Home & Garden,True,Bronze
+CUST01897,2023-01-29,41,F,South,Sports,True,Bronze
+CUST01898,2023-03-13,27,F,North,Home & Garden,True,Bronze
+CUST01899,2023-02-15,55,F,North,Home & Garden,True,Silver
+CUST01900,2022-12-27,39,M,Central,Sports,True,Bronze
+CUST01901,2021-07-19,43,M,South,Home & Garden,True,Bronze
+CUST01902,2023-08-03,60,M,East,Sports,True,Gold
+CUST01903,2021-03-20,56,F,Central,Sports,False,Silver
+CUST01904,2023-08-14,44,F,East,Beauty,True,Silver
+CUST01905,2023-05-06,46,F,South,Beauty,True,Silver
+CUST01906,2022-04-12,64,F,North,Sports,False,Gold
+CUST01907,2022-08-04,55,F,West,Clothing,False,Silver
+CUST01908,2023-07-29,37,F,West,Food,False,Bronze
+CUST01909,2022-03-25,44,M,South,Clothing,True,Bronze
+CUST01910,2021-03-28,58,M,West,Sports,False,Silver
+CUST01911,2021-04-11,37,F,East,Food,True,Silver
+CUST01912,2023-10-29,61,M,West,Beauty,True,Silver
+CUST01913,2023-04-25,36,M,South,Food,False,Gold
+CUST01914,2021-03-28,37,F,South,Sports,True,Gold
+CUST01915,2021-02-12,52,F,East,Beauty,True,Bronze
+CUST01916,2022-02-12,64,M,West,Food,True,Bronze
+CUST01917,2022-10-26,19,F,West,Food,False,Bronze
+CUST01918,2023-11-07,47,F,North,Clothing,True,Silver
+CUST01919,2021-05-28,51,F,Central,Food,True,Bronze
+CUST01920,2021-10-04,39,M,South,Sports,True,Bronze
+CUST01921,2021-08-20,20,M,North,Electronics,True,Bronze
+CUST01922,2022-01-01,23,F,South,Electronics,False,Bronze
+CUST01923,2022-03-12,32,F,North,Electronics,True,Bronze
+CUST01924,2022-02-03,44,F,Central,Sports,True,Bronze
+CUST01925,2022-05-14,27,F,North,Electronics,False,Silver
+CUST01926,2022-06-24,26,M,South,Clothing,True,Bronze
+CUST01927,2022-07-17,50,M,West,Sports,True,Bronze
+CUST01928,2022-03-18,49,F,South,Beauty,False,Gold
+CUST01929,2023-02-12,65,M,East,Sports,True,Gold
+CUST01930,2021-12-16,23,M,East,Sports,True,Bronze
+CUST01931,2022-06-04,58,F,East,Food,False,Bronze
+CUST01932,2021-05-18,53,M,East,Food,False,Silver
+CUST01933,2023-09-19,19,M,Central,Food,False,Bronze
+CUST01934,2022-01-03,46,M,West,Home & Garden,False,Bronze
+CUST01935,2021-12-26,21,M,West,Clothing,False,Bronze
+CUST01936,2023-07-10,18,M,South,Sports,False,Bronze
+CUST01937,2021-11-25,36,F,North,Sports,False,Silver
+CUST01938,2023-08-20,43,F,South,Food,True,Gold
+CUST01939,2022-04-08,42,M,South,Sports,True,Silver
+CUST01940,2023-08-04,27,F,South,Beauty,False,Silver
+CUST01941,2023-08-21,32,M,South,Sports,True,Bronze
+CUST01942,2023-04-16,39,F,West,Electronics,True,Silver
+CUST01943,2021-06-18,68,F,North,Beauty,True,Bronze
+CUST01944,2021-08-05,65,F,South,Beauty,True,Bronze
+CUST01945,2022-01-13,38,F,West,Sports,True,Silver
+CUST01946,2021-04-29,39,M,South,Home & Garden,False,Gold
+CUST01947,2021-07-09,53,M,East,Food,False,Bronze
+CUST01948,2023-02-06,51,F,South,Clothing,False,Gold
+CUST01949,2022-01-05,47,M,South,Clothing,False,Bronze
+CUST01950,2021-05-29,42,M,Central,Electronics,True,Bronze
+CUST01951,2022-10-14,62,F,East,Clothing,True,Bronze
+CUST01952,2023-02-09,45,F,North,Clothing,True,Silver
+CUST01953,2022-01-09,18,F,South,Food,True,Gold
+CUST01954,2023-02-20,66,M,North,Food,True,Silver
+CUST01955,2021-06-09,62,F,East,Home & Garden,True,Bronze
+CUST01956,2021-12-17,21,M,South,Electronics,True,Bronze
+CUST01957,2023-06-11,24,M,Central,Clothing,True,Silver
+CUST01958,2022-06-07,66,F,West,Home & Garden,False,Bronze
+CUST01959,2022-06-06,26,M,Central,Electronics,True,Bronze
+CUST01960,2023-02-22,53,M,Central,Beauty,True,Platinum
+CUST01961,2021-09-30,36,F,West,Clothing,True,Silver
+CUST01962,2023-07-25,18,M,West,Clothing,True,Bronze
+CUST01963,2021-07-02,27,M,West,Food,True,Bronze
+CUST01964,2022-05-03,53,M,South,Sports,True,Bronze
+CUST01965,2023-04-26,26,M,North,Electronics,True,Silver
+CUST01966,2021-05-04,62,M,North,Clothing,False,Gold
+CUST01967,2023-09-12,63,F,West,Electronics,True,Silver
+CUST01968,2023-03-01,59,F,Central,Home & Garden,False,Bronze
+CUST01969,2022-02-18,49,M,East,Home & Garden,False,Bronze
+CUST01970,2022-11-17,49,F,West,Sports,True,Platinum
+CUST01971,2021-04-23,23,M,Central,Clothing,False,Platinum
+CUST01972,2023-06-07,65,M,Central,Food,True,Silver
+CUST01973,2021-05-02,55,F,South,Clothing,True,Bronze
+CUST01974,2021-02-08,34,M,South,Electronics,True,Silver
+CUST01975,2022-05-12,27,Other,North,Beauty,False,Gold
+CUST01976,2023-02-19,67,M,North,Home & Garden,True,Silver
+CUST01977,2023-08-01,44,F,East,Electronics,False,Silver
+CUST01978,2021-05-29,67,M,East,Sports,False,Bronze
+CUST01979,2023-10-19,52,M,East,Home & Garden,False,Bronze
+CUST01980,2022-10-23,69,M,East,Food,True,Bronze
+CUST01981,2021-10-29,38,F,Central,Home & Garden,False,Gold
+CUST01982,2021-08-26,42,F,Central,Beauty,True,Silver
+CUST01983,2022-10-09,45,F,North,Clothing,True,Silver
+CUST01984,2022-10-25,64,M,South,Beauty,False,Bronze
+CUST01985,2021-08-24,32,M,South,Beauty,False,Gold
+CUST01986,2021-07-22,21,M,West,Clothing,True,Gold
+CUST01987,2021-09-13,46,F,Central,Home & Garden,True,Bronze
+CUST01988,2022-08-21,26,F,East,Sports,True,Gold
+CUST01989,2022-10-24,44,M,East,Clothing,True,Bronze
+CUST01990,2021-08-23,43,F,West,Clothing,True,Bronze
+CUST01991,2022-06-18,36,M,South,Food,True,Bronze
+CUST01992,2023-05-10,45,F,East,Home & Garden,True,Gold
+CUST01993,2023-02-09,34,F,South,Clothing,False,Gold
+CUST01994,2022-06-25,60,M,West,Sports,True,Bronze
+CUST01995,2021-08-01,58,M,South,Electronics,False,Silver
+CUST01996,2022-04-08,59,Other,South,Home & Garden,False,Silver
+CUST01997,2022-03-12,67,F,South,Food,True,Gold
+CUST01998,2021-10-10,37,F,East,Beauty,True,Bronze
+CUST01999,2021-03-29,62,F,North,Clothing,True,Silver
+CUST02000,2023-12-04,57,M,Central,Sports,False,Silver
